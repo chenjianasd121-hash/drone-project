@@ -1,0 +1,510 @@
+[
+  {
+    "file": "badge-alert.png",
+    "sha256": "2dccf6cce7f8252f61f8d3964078bf8effc42419d87872bdf07eb813d13143ed",
+    "source": "export\\用户\\云翼乡递_登录用户配送追踪_导航统一.png",
+    "method": "按参考图可辨轮廓重绘实际 SVG；PNG 由矢量按 4 倍尺寸渲染",
+    "width": 112,
+    "height": 112,
+    "mode": "RGBA",
+    "has_alpha": true
+  },
+  {
+    "file": "badge-alert.svg",
+    "sha256": "25b4c2c70dd6f3a68e28676a725bd083f7daf8c394eb7719146f0b80c3111951",
+    "source": "export\\用户\\云翼乡递_登录用户配送追踪_导航统一.png",
+    "method": "按参考图可辨轮廓重绘实际 SVG；PNG 由矢量按 4 倍尺寸渲染",
+    "real_vector": true,
+    "embedded_raster": false
+  },
+  {
+    "file": "badge-clock.png",
+    "sha256": "ddf0660463ce5618bef3b3c84d851920a0558956426095156f8c34359cef4892",
+    "source": "export\\用户\\云翼乡递_登录用户配送追踪_导航统一.png",
+    "method": "按参考图可辨轮廓重绘实际 SVG；PNG 由矢量按 4 倍尺寸渲染",
+    "width": 112,
+    "height": 112,
+    "mode": "RGBA",
+    "has_alpha": true
+  },
+  {
+    "file": "badge-clock.svg",
+    "sha256": "011ee5988c3a893d1b36b8aaf5c885c989b4ff68a67b31af44daae984a26d2c0",
+    "source": "export\\用户\\云翼乡递_登录用户配送追踪_导航统一.png",
+    "method": "按参考图可辨轮廓重绘实际 SVG；PNG 由矢量按 4 倍尺寸渲染",
+    "real_vector": true,
+    "embedded_raster": false
+  },
+  {
+    "file": "banner-left-base.png",
+    "sha256": "0ce2930aef34b2bc26d9cdf4c8477333d8acfc3b825c7aca67449cd1110502c8",
+    "source": "export\\用户\\云翼乡递_登录用户配送追踪_导航统一.png",
+    "method": "从无界面内容的区域原生提取，未放大",
+    "crop_box": [0, 214, 380, 243],
+    "exact_source_pixels": true,
+    "width": 380,
+    "height": 29,
+    "mode": "RGB",
+    "has_alpha": false
+  },
+  {
+    "file": "banner-route-tail.png",
+    "sha256": "724a2fd31e3510eda7b73fe4a792e1459ef3f8a8a2ef31fb47dbb4ee782f93b9",
+    "source": "export\\用户\\云翼乡递_登录用户配送追踪_导航统一.png",
+    "method": "从无界面内容的区域原生提取，未放大",
+    "crop_box": [1325, 198, 1577, 243],
+    "exact_source_pixels": true,
+    "width": 252,
+    "height": 45,
+    "mode": "RGB",
+    "has_alpha": false
+  },
+  {
+    "file": "brand-logo.png",
+    "sha256": "2f81ba2538e33cf84291d36e34d78f1595161490b19a3860c606aff95bf07da6",
+    "source": "成品\\用户\\普通用户登录页面\\assets\\brand-logo.png",
+    "method": "原样复用公共品牌素材",
+    "exact_copy": true,
+    "width": 1056,
+    "height": 318,
+    "mode": "RGBA",
+    "has_alpha": true
+  },
+  {
+    "file": "brand-logo.svg",
+    "sha256": "4f5ec5a4b6f2ef7010e786ec13ec573e6b907c418b55a68302a1180f557b1b84",
+    "source": "成品\\用户\\普通用户登录页面\\assets\\brand-logo.svg",
+    "method": "原样复用公共品牌素材",
+    "exact_copy": true,
+    "real_vector": true,
+    "embedded_raster": false
+  },
+  {
+    "file": "brand-mark.png",
+    "sha256": "f3b0f16f17dd578a7fd37ba618ed892af80f8a1a0cc905a912f5c6ed412069f0",
+    "source": "成品\\用户\\普通用户登录页面\\assets\\brand-mark.png",
+    "method": "原样复用公共品牌素材",
+    "exact_copy": true,
+    "width": 414,
+    "height": 318,
+    "mode": "RGBA",
+    "has_alpha": true
+  },
+  {
+    "file": "brand-mark.svg",
+    "sha256": "1fdc9c3f71a2db2b573010d37d0a62b524ca949b382cd5f66ceb4cc8ae3d7336",
+    "source": "成品\\用户\\普通用户登录页面\\assets\\brand-mark.svg",
+    "method": "原样复用公共品牌素材",
+    "exact_copy": true,
+    "real_vector": true,
+    "embedded_raster": false
+  },
+  {
+    "file": "calendar.png",
+    "sha256": "6a21d9ef2a2fd301969f338d8ebd3237c9998dfefbd68c3f4d944499e5f7c351",
+    "source": "export\\用户\\云翼乡递_登录用户配送追踪_导航统一.png",
+    "method": "按参考图可辨轮廓重绘实际 SVG；PNG 由矢量按 4 倍尺寸渲染",
+    "width": 112,
+    "height": 112,
+    "mode": "RGBA",
+    "has_alpha": true
+  },
+  {
+    "file": "calendar.svg",
+    "sha256": "3f55833418bbdef9b1ce49c913dc6d6632fb8eb696ec51f805d3a952f82c1194",
+    "source": "export\\用户\\云翼乡递_登录用户配送追踪_导航统一.png",
+    "method": "按参考图可辨轮廓重绘实际 SVG；PNG 由矢量按 4 倍尺寸渲染",
+    "real_vector": true,
+    "embedded_raster": false
+  },
+  {
+    "file": "chevron-down.png",
+    "sha256": "ffc1f41b46200c98dddd49bc9838d2031fb24fca87b7769d547979ea2c2d7772",
+    "source": "export\\用户\\云翼乡递_登录用户配送追踪_导航统一.png",
+    "method": "按参考图可辨轮廓重绘实际 SVG；PNG 由矢量按 4 倍尺寸渲染",
+    "width": 112,
+    "height": 112,
+    "mode": "RGBA",
+    "has_alpha": true
+  },
+  {
+    "file": "chevron-down.svg",
+    "sha256": "1f9427e6ea268fe14eddab9279de8d9f6af4d4e16619ed81bd2d53181cae3f2d",
+    "source": "export\\用户\\云翼乡递_登录用户配送追踪_导航统一.png",
+    "method": "按参考图可辨轮廓重绘实际 SVG；PNG 由矢量按 4 倍尺寸渲染",
+    "real_vector": true,
+    "embedded_raster": false
+  },
+  {
+    "file": "date-arrow.png",
+    "sha256": "82808b6da62b68954d8e05490bd70facefaa3dd0fcd89289deb92c4f2028c9ea",
+    "source": "export\\用户\\云翼乡递_登录用户配送追踪_导航统一.png",
+    "method": "按参考图可辨轮廓重绘实际 SVG；PNG 由矢量按 4 倍尺寸渲染",
+    "width": 112,
+    "height": 112,
+    "mode": "RGBA",
+    "has_alpha": true
+  },
+  {
+    "file": "date-arrow.svg",
+    "sha256": "7226c61ece0b0c736066c4aa01fc9680b96bbd448c852600cf3452b73e0df437",
+    "source": "export\\用户\\云翼乡递_登录用户配送追踪_导航统一.png",
+    "method": "按参考图可辨轮廓重绘实际 SVG；PNG 由矢量按 4 倍尺寸渲染",
+    "real_vector": true,
+    "embedded_raster": false
+  },
+  {
+    "file": "logout.png",
+    "sha256": "9cc879e113c7caa88128957e76ae0fd71ee56439f4c77059fded94c6f49d1697",
+    "source": "export\\用户\\云翼乡递_登录用户配送追踪_导航统一.png",
+    "method": "按参考图可辨轮廓重绘实际 SVG；PNG 由矢量按 4 倍尺寸渲染",
+    "width": 112,
+    "height": 112,
+    "mode": "RGBA",
+    "has_alpha": true
+  },
+  {
+    "file": "logout.svg",
+    "sha256": "1d82278688f6c79ff56f3113659d6cb97a2b40652a985f1fb05326bfdcda7aeb",
+    "source": "export\\用户\\云翼乡递_登录用户配送追踪_导航统一.png",
+    "method": "按参考图可辨轮廓重绘实际 SVG；PNG 由矢量按 4 倍尺寸渲染",
+    "real_vector": true,
+    "embedded_raster": false
+  },
+  {
+    "file": "package.png",
+    "sha256": "bcb6df0f19c9644369326b0a6f5195474507346984adf911222808bd06b4b499",
+    "source": "export\\用户\\云翼乡递_登录用户配送追踪_导航统一.png",
+    "method": "按参考图可辨轮廓重绘实际 SVG；PNG 由矢量按 4 倍尺寸渲染",
+    "width": 112,
+    "height": 112,
+    "mode": "RGBA",
+    "has_alpha": true
+  },
+  {
+    "file": "package.svg",
+    "sha256": "5e13849d9660404e63d90e0dad573476253540449d1b75e0222dbc73a1b71a64",
+    "source": "export\\用户\\云翼乡递_登录用户配送追踪_导航统一.png",
+    "method": "按参考图可辨轮廓重绘实际 SVG；PNG 由矢量按 4 倍尺寸渲染",
+    "real_vector": true,
+    "embedded_raster": false
+  },
+  {
+    "file": "search.png",
+    "sha256": "d15660ddabdf85622d30b5d26f29c1d5ad063e94d394de68c861da5f6ac24003",
+    "source": "export\\用户\\云翼乡递_登录用户配送追踪_导航统一.png",
+    "method": "按参考图可辨轮廓重绘实际 SVG；PNG 由矢量按 4 倍尺寸渲染",
+    "width": 112,
+    "height": 112,
+    "mode": "RGBA",
+    "has_alpha": true
+  },
+  {
+    "file": "search.svg",
+    "sha256": "37411a6b7243927aa90c4540da6145fa4f97015ef82ca9307da9d295eea3306f",
+    "source": "export\\用户\\云翼乡递_登录用户配送追踪_导航统一.png",
+    "method": "按参考图可辨轮廓重绘实际 SVG；PNG 由矢量按 4 倍尺寸渲染",
+    "real_vector": true,
+    "embedded_raster": false
+  },
+  {
+    "file": "step-check.png",
+    "sha256": "87aed275fb8cd2360ec4cc9a8955379abb0a5854fe79beefcab5bedd8e59e23a",
+    "source": "export\\用户\\云翼乡递_登录用户配送追踪_导航统一.png",
+    "method": "按参考图可辨轮廓重绘实际 SVG；PNG 由矢量按 4 倍尺寸渲染",
+    "width": 112,
+    "height": 112,
+    "mode": "RGBA",
+    "has_alpha": true
+  },
+  {
+    "file": "step-check.svg",
+    "sha256": "2cfb8750e3b0c36cfa8b024371882b7b47701c56d8fe1ff5ab80f718ec2c2c87",
+    "source": "export\\用户\\云翼乡递_登录用户配送追踪_导航统一.png",
+    "method": "按参考图可辨轮廓重绘实际 SVG；PNG 由矢量按 4 倍尺寸渲染",
+    "real_vector": true,
+    "embedded_raster": false
+  },
+  {
+    "file": "step-confirm.png",
+    "sha256": "290502115d4303e1999f3a5aed4793636d1b34218f2507656c7cd74bf7a9e65d",
+    "source": "export\\用户\\云翼乡递_登录用户配送追踪_导航统一.png",
+    "method": "按参考图可辨轮廓重绘实际 SVG；PNG 由矢量按 4 倍尺寸渲染",
+    "width": 112,
+    "height": 112,
+    "mode": "RGBA",
+    "has_alpha": true
+  },
+  {
+    "file": "step-confirm.svg",
+    "sha256": "015f2ff57cf0d0c918ee2c6d32319c61f2a8d64e54f394c0b6c9bc1e57920ac2",
+    "source": "export\\用户\\云翼乡递_登录用户配送追踪_导航统一.png",
+    "method": "按参考图可辨轮廓重绘实际 SVG；PNG 由矢量按 4 倍尺寸渲染",
+    "real_vector": true,
+    "embedded_raster": false
+  },
+  {
+    "file": "step-created.png",
+    "sha256": "51b7ee00b6776e7d9b627babd89a395156b0d48b90a68b1770156f4fbcd17adf",
+    "source": "export\\用户\\云翼乡递_登录用户配送追踪_导航统一.png",
+    "method": "按参考图可辨轮廓重绘实际 SVG；PNG 由矢量按 4 倍尺寸渲染",
+    "width": 112,
+    "height": 112,
+    "mode": "RGBA",
+    "has_alpha": true
+  },
+  {
+    "file": "step-created.svg",
+    "sha256": "db59f7bc596bfb8ac8c5b1ca5f5ae37d47c8b1c5c043f95afd715c9ffafbaf08",
+    "source": "export\\用户\\云翼乡递_登录用户配送追踪_导航统一.png",
+    "method": "按参考图可辨轮廓重绘实际 SVG；PNG 由矢量按 4 倍尺寸渲染",
+    "real_vector": true,
+    "embedded_raster": false
+  },
+  {
+    "file": "step-drop.png",
+    "sha256": "ecb64484eee830e1a0e4246411653fcc05d4076288424775715979ccc3aa2bdc",
+    "source": "export\\用户\\云翼乡递_登录用户配送追踪_导航统一.png",
+    "method": "按参考图可辨轮廓重绘实际 SVG；PNG 由矢量按 4 倍尺寸渲染",
+    "width": 112,
+    "height": 112,
+    "mode": "RGBA",
+    "has_alpha": true
+  },
+  {
+    "file": "step-drop.svg",
+    "sha256": "20a13ad42aaee10cab648bc7cbc5b31141fbf55977250cc078f742492c7ea60f",
+    "source": "export\\用户\\云翼乡递_登录用户配送追踪_导航统一.png",
+    "method": "按参考图可辨轮廓重绘实际 SVG；PNG 由矢量按 4 倍尺寸渲染",
+    "real_vector": true,
+    "embedded_raster": false
+  },
+  {
+    "file": "step-flight.png",
+    "sha256": "8952761cdadf4475862a024b75065edebf7232ee4e2eaeb029db6dab7b7ee5c1",
+    "source": "export\\用户\\云翼乡递_登录用户配送追踪_导航统一.png",
+    "method": "按参考图可辨轮廓重绘实际 SVG；PNG 由矢量按 4 倍尺寸渲染",
+    "width": 112,
+    "height": 112,
+    "mode": "RGBA",
+    "has_alpha": true
+  },
+  {
+    "file": "step-flight.svg",
+    "sha256": "692b41db4f87c592d8f9505ad84ede29a9f39fba3aaba0a9e5dd9a51123930a5",
+    "source": "export\\用户\\云翼乡递_登录用户配送追踪_导航统一.png",
+    "method": "按参考图可辨轮廓重绘实际 SVG；PNG 由矢量按 4 倍尺寸渲染",
+    "real_vector": true,
+    "embedded_raster": false
+  },
+  {
+    "file": "step-return.png",
+    "sha256": "a12f1472790f44e324981ca5ffc0a944a5fa41625a56aa640777a7291ce1f2ce",
+    "source": "export\\用户\\云翼乡递_登录用户配送追踪_导航统一.png",
+    "method": "按参考图可辨轮廓重绘实际 SVG；PNG 由矢量按 4 倍尺寸渲染",
+    "width": 112,
+    "height": 112,
+    "mode": "RGBA",
+    "has_alpha": true
+  },
+  {
+    "file": "step-return.svg",
+    "sha256": "80bffdb2e0647965963663b855a3a454891f268ab4e113f00d46c4d95ede3199",
+    "source": "export\\用户\\云翼乡递_登录用户配送追踪_导航统一.png",
+    "method": "按参考图可辨轮廓重绘实际 SVG；PNG 由矢量按 4 倍尺寸渲染",
+    "real_vector": true,
+    "embedded_raster": false
+  },
+  {
+    "file": "step-target.png",
+    "sha256": "96d734b67a9fd00f5573749831cec2e72aeb95367f8c46a6b171e18ea9e9573e",
+    "source": "export\\用户\\云翼乡递_登录用户配送追踪_导航统一.png",
+    "method": "按参考图可辨轮廓重绘实际 SVG；PNG 由矢量按 4 倍尺寸渲染",
+    "width": 112,
+    "height": 112,
+    "mode": "RGBA",
+    "has_alpha": true
+  },
+  {
+    "file": "step-target.svg",
+    "sha256": "bf570c4a2e3d2e3e37d67004e39709d353d91ac41b55c58b0615e49055cd4ef1",
+    "source": "export\\用户\\云翼乡递_登录用户配送追踪_导航统一.png",
+    "method": "按参考图可辨轮廓重绘实际 SVG；PNG 由矢量按 4 倍尺寸渲染",
+    "real_vector": true,
+    "embedded_raster": false
+  },
+  {
+    "file": "step-wait.png",
+    "sha256": "efaa3b9022541cc4db2fcd0511d926ce99cc6a52ea5dce82b19494c058e9f9ce",
+    "source": "export\\用户\\云翼乡递_登录用户配送追踪_导航统一.png",
+    "method": "按参考图可辨轮廓重绘实际 SVG；PNG 由矢量按 4 倍尺寸渲染",
+    "width": 112,
+    "height": 112,
+    "mode": "RGBA",
+    "has_alpha": true
+  },
+  {
+    "file": "step-wait.svg",
+    "sha256": "1a00ee1a00921031ef73e3b1b4ff563464570aa4fbf1718ddcc0670f83f1d44e",
+    "source": "export\\用户\\云翼乡递_登录用户配送追踪_导航统一.png",
+    "method": "按参考图可辨轮廓重绘实际 SVG；PNG 由矢量按 4 倍尺寸渲染",
+    "real_vector": true,
+    "embedded_raster": false
+  },
+  {
+    "file": "tab-alert.png",
+    "sha256": "adb9d6f23ec9b97c524d34d0cf67c99ce539786387d868ca7bd71326efe42acb",
+    "source": "export\\用户\\云翼乡递_登录用户配送追踪_导航统一.png",
+    "method": "按参考图可辨轮廓重绘实际 SVG；PNG 由矢量按 4 倍尺寸渲染",
+    "width": 112,
+    "height": 112,
+    "mode": "RGBA",
+    "has_alpha": true
+  },
+  {
+    "file": "tab-alert.svg",
+    "sha256": "d52a011539c2ae215d49917af46687763dd4aa1b9157e42827791e5c20ec4ca5",
+    "source": "export\\用户\\云翼乡递_登录用户配送追踪_导航统一.png",
+    "method": "按参考图可辨轮廓重绘实际 SVG；PNG 由矢量按 4 倍尺寸渲染",
+    "real_vector": true,
+    "embedded_raster": false
+  },
+  {
+    "file": "tab-clock.png",
+    "sha256": "d86828d2837c2f7067a0107b79529597450637e35942ecdc7c64cd11141ead9f",
+    "source": "export\\用户\\云翼乡递_登录用户配送追踪_导航统一.png",
+    "method": "按参考图可辨轮廓重绘实际 SVG；PNG 由矢量按 4 倍尺寸渲染",
+    "width": 112,
+    "height": 112,
+    "mode": "RGBA",
+    "has_alpha": true
+  },
+  {
+    "file": "tab-clock.svg",
+    "sha256": "4545dfe1605c9f9a418b3124d32d88323d1890bb20bfe1917cc3d4866bfe7245",
+    "source": "export\\用户\\云翼乡递_登录用户配送追踪_导航统一.png",
+    "method": "按参考图可辨轮廓重绘实际 SVG；PNG 由矢量按 4 倍尺寸渲染",
+    "real_vector": true,
+    "embedded_raster": false
+  },
+  {
+    "file": "tab-complete.png",
+    "sha256": "b0193caa39e6152e991c1999ff69cb0b3d36851e4e05c7d766134a2190813f3a",
+    "source": "export\\用户\\云翼乡递_登录用户配送追踪_导航统一.png",
+    "method": "按参考图可辨轮廓重绘实际 SVG；PNG 由矢量按 4 倍尺寸渲染",
+    "width": 112,
+    "height": 112,
+    "mode": "RGBA",
+    "has_alpha": true
+  },
+  {
+    "file": "tab-complete.svg",
+    "sha256": "0fe88fe0013531deec3193aadbbcc63293516fd3d15239cc721b911905bd33d2",
+    "source": "export\\用户\\云翼乡递_登录用户配送追踪_导航统一.png",
+    "method": "按参考图可辨轮廓重绘实际 SVG；PNG 由矢量按 4 倍尺寸渲染",
+    "real_vector": true,
+    "embedded_raster": false
+  },
+  {
+    "file": "tab-delivery.png",
+    "sha256": "ec7b53aa0f16e86494239db12e471e8c01c41e9912ddd3201566ff50f5480fe6",
+    "source": "export\\用户\\云翼乡递_登录用户配送追踪_导航统一.png",
+    "method": "按参考图可辨轮廓重绘实际 SVG；PNG 由矢量按 4 倍尺寸渲染",
+    "width": 112,
+    "height": 112,
+    "mode": "RGBA",
+    "has_alpha": true
+  },
+  {
+    "file": "tab-delivery.svg",
+    "sha256": "44edd79a2dc3ff2b92e7a065a7fe9459da37715173cae641a227b8f01dcfa5ae",
+    "source": "export\\用户\\云翼乡递_登录用户配送追踪_导航统一.png",
+    "method": "按参考图可辨轮廓重绘实际 SVG；PNG 由矢量按 4 倍尺寸渲染",
+    "real_vector": true,
+    "embedded_raster": false
+  },
+  {
+    "file": "tab-dispatch.png",
+    "sha256": "807a3c07be4183ba6bf66e58f5f7e33c04c4c6cd5abc81bad4d56062a425d5e1",
+    "source": "export\\用户\\云翼乡递_登录用户配送追踪_导航统一.png",
+    "method": "按参考图可辨轮廓重绘实际 SVG；PNG 由矢量按 4 倍尺寸渲染",
+    "width": 112,
+    "height": 112,
+    "mode": "RGBA",
+    "has_alpha": true
+  },
+  {
+    "file": "tab-dispatch.svg",
+    "sha256": "1f90a2eddd1ef324a26705327258be5c091ce0b1520934faf2eba6625fd2d28e",
+    "source": "export\\用户\\云翼乡递_登录用户配送追踪_导航统一.png",
+    "method": "按参考图可辨轮廓重绘实际 SVG；PNG 由矢量按 4 倍尺寸渲染",
+    "real_vector": true,
+    "embedded_raster": false
+  },
+  {
+    "file": "tab-orders.png",
+    "sha256": "b7e73d97c59e44c4a0abd0780d1a9ccbf800b79fe2bcf167755a127db8cf8003",
+    "source": "export\\用户\\云翼乡递_登录用户配送追踪_导航统一.png",
+    "method": "按参考图可辨轮廓重绘实际 SVG；PNG 由矢量按 4 倍尺寸渲染",
+    "width": 112,
+    "height": 112,
+    "mode": "RGBA",
+    "has_alpha": true
+  },
+  {
+    "file": "tab-orders.svg",
+    "sha256": "124e298d158fbb44b680740f6e0d0dc85e71eda6bb53dbad26e4af7fd34d3575",
+    "source": "export\\用户\\云翼乡递_登录用户配送追踪_导航统一.png",
+    "method": "按参考图可辨轮廓重绘实际 SVG；PNG 由矢量按 4 倍尺寸渲染",
+    "real_vector": true,
+    "embedded_raster": false
+  },
+  {
+    "file": "tab-picked.png",
+    "sha256": "14f81a7c11a15014108816ea43dc49faf1d695674637515e3c2f510506f0cd11",
+    "source": "export\\用户\\云翼乡递_登录用户配送追踪_导航统一.png",
+    "method": "按参考图可辨轮廓重绘实际 SVG；PNG 由矢量按 4 倍尺寸渲染",
+    "width": 112,
+    "height": 112,
+    "mode": "RGBA",
+    "has_alpha": true
+  },
+  {
+    "file": "tab-picked.svg",
+    "sha256": "d308aa5b6cb287008d22765a47ef1f43788c48ff4bd291098fc283a7077c9323",
+    "source": "export\\用户\\云翼乡递_登录用户配送追踪_导航统一.png",
+    "method": "按参考图可辨轮廓重绘实际 SVG；PNG 由矢量按 4 倍尺寸渲染",
+    "real_vector": true,
+    "embedded_raster": false
+  },
+  {
+    "file": "tracking-banner-scene.png",
+    "sha256": "45558da51e14b607ae5e0ef97b3dda7338d1a4ebf95c62e1aee3b8b29f6a7361",
+    "source": "export\\用户\\云翼乡递_登录用户配送追踪_导航统一.png",
+    "method": "从无界面内容的区域原生提取，未放大",
+    "crop_box": [380, 85, 1325, 243],
+    "exact_source_pixels": true,
+    "width": 945,
+    "height": 158,
+    "mode": "RGB",
+    "has_alpha": false
+  },
+  {
+    "file": "user-avatar.png",
+    "sha256": "0681e158d157a34925b462e940755fc00bd9aa758328f445ad55f52a0295841f",
+    "source": "export\\用户\\云翼乡递_登录用户配送追踪_导航统一.png",
+    "method": "按参考图可辨轮廓重绘实际 SVG；PNG 由矢量按 4 倍尺寸渲染",
+    "width": 384,
+    "height": 384,
+    "mode": "RGBA",
+    "has_alpha": true
+  },
+  {
+    "file": "user-avatar.svg",
+    "sha256": "cfd60f8f400c8ae7b5e7a732069a776e171202cf51365bc270902b748b4d3e93",
+    "source": "export\\用户\\云翼乡递_登录用户配送追踪_导航统一.png",
+    "method": "按参考图可辨轮廓重绘实际 SVG；PNG 由矢量按 4 倍尺寸渲染",
+    "real_vector": true,
+    "embedded_raster": false
+  }
+]

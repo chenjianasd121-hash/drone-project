@@ -1,0 +1,211 @@
+{
+  "page": "运营工作台_导航统一",
+  "assets": [
+    {
+      "file": "brand-navigation.svg",
+      "source": "成品/运营/任务监控_导航统一/assets/brand-navigation.svg",
+      "method": "原文件复制",
+      "sha256": "5813c9277a34a76f5fe57424783251ae431a291de61e32a053ead2612b3a6268",
+      "note": "复用已完成运营页的公共 Logo、导航图标、写实头像及字体。"
+    },
+    {
+      "file": "brand-navigation.png",
+      "source": "成品/运营/任务监控_导航统一/assets/brand-navigation.png",
+      "method": "原文件复制",
+      "sha256": "5936ddded3454f5bc20fbbb5ace6a7db9b31a949ba08c173da67cd44431d956d",
+      "note": "复用已完成运营页的公共 Logo、导航图标、写实头像及字体。"
+    },
+    {
+      "file": "brand-mark.svg",
+      "source": "成品/运营/任务监控_导航统一/assets/brand-mark.svg",
+      "method": "原文件复制",
+      "sha256": "1fdc9c3f71a2db2b573010d37d0a62b524ca949b382cd5f66ceb4cc8ae3d7336",
+      "note": "复用已完成运营页的公共 Logo、导航图标、写实头像及字体。"
+    },
+    {
+      "file": "brand-mark.png",
+      "source": "成品/运营/任务监控_导航统一/assets/brand-mark.png",
+      "method": "原文件复制",
+      "sha256": "f3b0f16f17dd578a7fd37ba618ed892af80f8a1a0cc905a912f5c6ed412069f0",
+      "note": "复用已完成运营页的公共 Logo、导航图标、写实头像及字体。"
+    },
+    {
+      "file": "notification-bell.svg",
+      "source": "成品/运营/任务监控_导航统一/assets/notification-bell.svg",
+      "method": "原文件复制",
+      "sha256": "d55aecc6de95411e93597affabeb0c0b0a0fe64b2928da943ce641d95cc5ed6d",
+      "note": "复用已完成运营页的公共 Logo、导航图标、写实头像及字体。"
+    },
+    {
+      "file": "notification-bell.png",
+      "source": "成品/运营/任务监控_导航统一/assets/notification-bell.png",
+      "method": "原文件复制",
+      "sha256": "acbcc3a1e3dbd30ac2a8e955f14f2a8efe81cdf60ecf39e101538541e720c210",
+      "note": "复用已完成运营页的公共 Logo、导航图标、写实头像及字体。"
+    },
+    {
+      "file": "operator-avatar.png",
+      "source": "成品/运营/任务监控_导航统一/assets/operator-avatar.png",
+      "method": "原文件复制",
+      "sha256": "37515924ff7f0e52442c29321631c1c91bfe8b9be532752e3d6de5b2d7e4c899",
+      "note": "复用已完成运营页的公共 Logo、导航图标、写实头像及字体。"
+    },
+    {
+      "file": "fonts/NotoSansSC-VF.ttf",
+      "source": "成品/运营/任务监控_导航统一/assets/fonts/NotoSansSC-VF.ttf",
+      "method": "原文件复制",
+      "sha256": "763146584cf0710223441356b4395e279021b0806c196614377a7a0174ae074a",
+      "note": "复用已完成运营页的公共 Logo、导航图标、写实头像及字体。"
+    },
+    {
+      "file": "fonts/OFL.txt",
+      "source": "成品/运营/任务监控_导航统一/assets/fonts/OFL.txt",
+      "method": "原文件复制",
+      "sha256": "760eb2367844e6c3f700cc04ebf39ceb9a1a9678d8dd4633cb72184d1926ef19",
+      "note": "复用已完成运营页的公共 Logo、导航图标、写实头像及字体。"
+    },
+    {
+      "file": "map-background.jpg",
+      "source": "dashboard-recreation/assets/map-background.jpg",
+      "method": "原文件复制",
+      "sha256": "c409513f2c7d40c93ccdf626f01817c1273f5c61034fb3b16ebc5370b11ef3ad",
+      "note": "本工作台对应的已有修补底图，原生 739×301；不是新的高清地理母版。"
+    },
+    {
+      "file": "stat-orders.svg",
+      "png": "stat-orders.png",
+      "source": "dashboard-recreation/assets/stat-orders.svg",
+      "method": "复用既有矢量轮廓，按本页参考配色调整；透明 PNG 由矢量导出"
+    },
+    {
+      "file": "stat-delivery.svg",
+      "png": "stat-delivery.png",
+      "source": "dashboard-recreation/assets/stat-delivery.svg",
+      "method": "复用既有矢量轮廓，按本页参考配色调整；透明 PNG 由矢量导出"
+    },
+    {
+      "file": "stat-online.svg",
+      "png": "stat-online.png",
+      "source": "dashboard-recreation/assets/stat-online.svg",
+      "method": "复用既有矢量轮廓，按本页参考配色调整；透明 PNG 由矢量导出"
+    },
+    {
+      "file": "map-station.svg",
+      "png": "map-station.png",
+      "source": "dashboard-recreation/assets/map-station.svg",
+      "method": "复用既有矢量轮廓，按本页参考配色调整；透明 PNG 由矢量导出"
+    },
+    {
+      "file": "map-drone.svg",
+      "png": "map-drone.png",
+      "source": "dashboard-recreation/assets/map-drone.svg",
+      "method": "复用既有矢量轮廓，按本页参考配色调整；透明 PNG 由矢量导出"
+    },
+    {
+      "file": "map-pin.svg",
+      "png": "map-pin.png",
+      "source": "dashboard-recreation/assets/map-pin.svg",
+      "method": "复用既有矢量轮廓，按本页参考配色调整；透明 PNG 由矢量导出"
+    },
+    {
+      "file": "legend-station.svg",
+      "png": "legend-station.png",
+      "source": "dashboard-recreation/assets/legend-station.svg",
+      "method": "复用既有矢量轮廓，按本页参考配色调整；透明 PNG 由矢量导出"
+    },
+    {
+      "file": "legend-drone.svg",
+      "png": "legend-drone.png",
+      "source": "dashboard-recreation/assets/legend-drone.svg",
+      "method": "复用既有矢量轮廓，按本页参考配色调整；透明 PNG 由矢量导出"
+    },
+    {
+      "file": "legend-pin.svg",
+      "png": "legend-pin.png",
+      "source": "dashboard-recreation/assets/legend-pin.svg",
+      "method": "复用既有矢量轮廓，按本页参考配色调整；透明 PNG 由矢量导出"
+    },
+    {
+      "file": "signal-connected.svg",
+      "png": "signal-connected.png",
+      "source": "dashboard-recreation/assets/signal-connected.svg",
+      "method": "复用既有矢量轮廓，按本页参考配色调整；透明 PNG 由矢量导出"
+    },
+    {
+      "file": "map-locate.svg",
+      "png": "map-locate.png",
+      "source": "dashboard-recreation/assets/map-locate.svg",
+      "method": "复用既有矢量轮廓，按本页参考配色调整；透明 PNG 由矢量导出"
+    },
+    {
+      "file": "chevron-right.svg",
+      "png": "chevron-right.png",
+      "source": "dashboard-recreation/assets/chevron-right.svg",
+      "method": "复用既有矢量轮廓，按本页参考配色调整；透明 PNG 由矢量导出"
+    },
+    {
+      "file": "event-takeoff.svg",
+      "png": "event-takeoff.png",
+      "source": "dashboard-recreation/assets/event-takeoff.svg",
+      "method": "复用既有矢量轮廓，按本页参考配色调整；透明 PNG 由矢量导出"
+    },
+    {
+      "file": "event-info.svg",
+      "png": "event-info.png",
+      "source": "dashboard-recreation/assets/event-info.svg",
+      "method": "复用既有矢量轮廓，按本页参考配色调整；透明 PNG 由矢量导出"
+    },
+    {
+      "file": "event-alert.svg",
+      "png": "event-alert.png",
+      "source": "dashboard-recreation/assets/event-alert.svg",
+      "method": "复用既有矢量轮廓，按本页参考配色调整；透明 PNG 由矢量导出"
+    },
+    {
+      "file": "event-check.svg",
+      "png": "event-check.png",
+      "source": "dashboard-recreation/assets/event-check.svg",
+      "method": "复用既有矢量轮廓，按本页参考配色调整；透明 PNG 由矢量导出"
+    },
+    {
+      "file": "stat-alert.svg",
+      "png": "stat-alert.png",
+      "method": "依照本页参考轮廓绘制原生矢量路径，配套 4 倍画布透明 PNG。"
+    },
+    {
+      "file": "signal-disconnected.svg",
+      "png": "signal-disconnected.png",
+      "method": "依照本页参考轮廓绘制原生矢量路径，配套 4 倍画布透明 PNG。"
+    },
+    {
+      "file": "refresh.svg",
+      "png": "refresh.png",
+      "method": "依照本页参考轮廓绘制原生矢量路径，配套 4 倍画布透明 PNG。"
+    },
+    {
+      "file": "event-delivered.svg",
+      "png": "event-delivered.png",
+      "method": "依照本页参考轮廓绘制原生矢量路径，配套 4 倍画布透明 PNG。"
+    },
+    {
+      "file": "uav-01.svg",
+      "png": "uav-01.png",
+      "method": "按参考中小尺寸白色无人机轮廓重绘，使用真实矢量路径、材质渐变和高光；非原始三维模型。"
+    },
+    {
+      "file": "uav-02.svg",
+      "png": "uav-02.png",
+      "method": "按参考中小尺寸白色无人机轮廓重绘，使用真实矢量路径、材质渐变和高光；非原始三维模型。"
+    },
+    {
+      "file": "uav-03.svg",
+      "png": "uav-03.png",
+      "method": "按参考中小尺寸白色无人机轮廓重绘，使用真实矢量路径、材质渐变和高光；非原始三维模型。"
+    },
+    {
+      "file": "flight-routes.svg",
+      "png": "flight-routes.png",
+      "method": "依照本页参考轮廓绘制原生矢量路径，配套 4 倍画布透明 PNG。"
+    }
+  ]
+}

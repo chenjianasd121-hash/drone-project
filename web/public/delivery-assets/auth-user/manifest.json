@@ -1,0 +1,130 @@
+[
+  {
+    "id": "brand-logo",
+    "label": "已确认 Logo",
+    "svg": "brand-logo.svg",
+    "png": "brand-logo.png",
+    "source": "复用已完成首页中的确认稿，文件未修改"
+  },
+  {
+    "id": "brand-mark",
+    "label": "已确认品牌图形",
+    "svg": "brand-mark.svg",
+    "png": "brand-mark.png",
+    "source": "复用已完成首页中的确认稿，文件未修改"
+  },
+  {
+    "id": "feature-order",
+    "label": "在线下单",
+    "svg": "feature-order.svg",
+    "png": "feature-order.png",
+    "svgSize": [48, 48],
+    "pngSize": [384, 384],
+    "source": "按用户登录参考图独立重绘，无嵌入位图",
+    "transparent": true
+  },
+  {
+    "id": "feature-tracking",
+    "label": "实时追踪",
+    "svg": "feature-tracking.svg",
+    "png": "feature-tracking.png",
+    "svgSize": [48, 48],
+    "pngSize": [384, 384],
+    "source": "按用户登录参考图独立重绘，无嵌入位图",
+    "transparent": true
+  },
+  {
+    "id": "feature-safety",
+    "label": "安全投放",
+    "svg": "feature-safety.svg",
+    "png": "feature-safety.png",
+    "svgSize": [48, 48],
+    "pngSize": [384, 384],
+    "source": "按用户登录参考图独立重绘，无嵌入位图",
+    "transparent": true
+  },
+  {
+    "id": "role-user",
+    "label": "普通用户",
+    "svg": "role-user.svg",
+    "png": "role-user.png",
+    "svgSize": [64, 64],
+    "pngSize": [512, 512],
+    "source": "按用户登录参考图独立重绘，无嵌入位图",
+    "transparent": true
+  },
+  {
+    "id": "role-dispatch",
+    "label": "调度运营",
+    "svg": "role-dispatch.svg",
+    "png": "role-dispatch.png",
+    "svgSize": [72, 62],
+    "pngSize": [576, 496],
+    "source": "按用户登录参考图独立重绘，无嵌入位图",
+    "transparent": true
+  },
+  {
+    "id": "input-phone",
+    "label": "手机号或账号",
+    "svg": "input-phone.svg",
+    "png": "input-phone.png",
+    "svgSize": [28, 28],
+    "pngSize": [224, 224],
+    "source": "按用户登录参考图独立重绘，无嵌入位图",
+    "transparent": true
+  },
+  {
+    "id": "input-lock",
+    "label": "密码及管理入口锁形图标",
+    "svg": "input-lock.svg",
+    "png": "input-lock.png",
+    "svgSize": [28, 28],
+    "pngSize": [224, 224],
+    "source": "按用户登录参考图独立重绘，无嵌入位图",
+    "transparent": true
+  },
+  {
+    "id": "input-shield",
+    "label": "验证码",
+    "svg": "input-shield.svg",
+    "png": "input-shield.png",
+    "svgSize": [28, 28],
+    "pngSize": [224, 224],
+    "source": "按用户登录参考图独立重绘，无嵌入位图",
+    "transparent": true
+  },
+  {
+    "id": "password-hidden",
+    "label": "密码已隐藏",
+    "svg": "password-hidden.svg",
+    "png": "password-hidden.png",
+    "svgSize": [28, 28],
+    "pngSize": [224, 224],
+    "source": "按用户登录参考图独立重绘，无嵌入位图",
+    "transparent": true
+  },
+  {
+    "id": "password-visible",
+    "label": "密码显示状态",
+    "svg": "password-visible.svg",
+    "png": "password-visible.png",
+    "svgSize": [28, 28],
+    "pngSize": [224, 224],
+    "source": "与原隐藏图标对应的本页可见密码状态",
+    "transparent": true
+  },
+  {
+    "id": "login-background",
+    "label": "登录页独立原背景",
+    "png": "login-background.png",
+    "size": [1586, 992],
+    "source": "export/登录页面/背景图_登录页.png，未经重绘、拉伸或补造内容"
+  },
+  {
+    "id": "local-font",
+    "label": "本地中文字体",
+    "file": "fonts/NotoSansSC-VF.ttf",
+    "license": "fonts/OFL.txt",
+    "source": "复用首页 Noto Sans SC 可变字体"
+  }
+]

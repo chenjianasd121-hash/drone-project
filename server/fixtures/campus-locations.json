@@ -1,0 +1,29 @@
+{
+  "coordinate_system": "WGS84",
+  "source_coordinate_system": "GCJ02",
+  "verified_at": "2026-09-10",
+  "use": "SIMULATION_ONLY_POI_PREVIEW_NOT_SURVEYED_FLIGHT_SITE",
+  "station": {
+    "station_id": "HYPC-DX-STATION",
+    "station_name": "河源职业技术学院电信实训楼配送站",
+    "longitude_deg": 114.7303780,
+    "latitude_deg": 23.7545430,
+    "source": "AMap hotspotclick",
+    "source_poi_id": "B0JBHA0B78",
+    "source_name": "河源职业技术学院电信实训楼",
+    "source_longitude": 114.735117,
+    "source_latitude": 23.751926
+  },
+  "node": {
+    "node_id": "HYPC-GS-NODE",
+    "node_name": "河源职业技术学院工商管理学院收货节点",
+    "longitude_deg": 114.7313701,
+    "latitude_deg": 23.7571810,
+    "simulation_april_tag_id": 8,
+    "source": "AMap PlaceSearch",
+    "source_poi_id": "B0FFL5E30U",
+    "source_name": "河源职业技术学院工商管理学院",
+    "source_longitude": 114.736110,
+    "source_latitude": 23.754564
+  }
+}

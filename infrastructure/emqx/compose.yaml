@@ -1,0 +1,28 @@
+name: cloudwing-mqtt
+
+services:
+  emqx:
+    image: emqx/emqx:5.8.8
+    hostname: cloudwing-emqx
+    restart: unless-stopped
+    environment:
+      EMQX_NODE__NAME: emqx@127.0.0.1
+    # Development only: do not expose these unauthenticated listeners to a LAN.
+    ports:
+      - "127.0.0.1:1883:1883"
+      - "127.0.0.1:8083:8083"
+      - "127.0.0.1:18083:18083"
+    volumes:
+      - ./data:/opt/emqx/data
+      - ./log:/opt/emqx/log
+    healthcheck:
+      test: ["CMD", "/opt/emqx/bin/emqx", "ctl", "status"]
+      interval: 15s
+      timeout: 10s
+      retries: 10
+      start_period: 45s
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"

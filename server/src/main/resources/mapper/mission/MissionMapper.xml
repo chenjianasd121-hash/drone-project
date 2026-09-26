@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "https://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.cloudwing.server.mission.mapper.MissionMapper">
+  <update id="updateVersion">
+    UPDATE mission SET status=#{row.status}, version=#{row.version}, last_event_sequence=#{row.lastEventSequence},
+      updated_at=#{row.updatedAt}, start_command_id=#{row.startCommandId}, frozen_snapshot=#{row.frozenSnapshot},
+      is_reconciliation_required=#{row.isReconciliationRequired}, has_event_gap=#{row.hasEventGap},
+      query_requested=#{row.queryRequested}, reported_snapshot=#{row.reportedSnapshot},
+      active_order_key=#{row.activeOrderKey}, active_drone_key=#{row.activeDroneKey}, active_agent_key=#{row.activeAgentKey}
+    WHERE mission_id=#{row.missionId} AND version=#{expected}
+  </update>
+</mapper>

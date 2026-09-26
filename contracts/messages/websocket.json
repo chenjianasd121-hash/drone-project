@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0.0",
+  "event_required": ["event_id", "sequence", "occurred_at", "data"],
+  "destinations": [
+    {
+      "name": "/topic/missions/{mission_id}",
+      "events": ["MissionSnapshot", "MissionEvent", "VisionStatus"]
+    },
+    {
+      "name": "/topic/drones/{drone_id}/telemetry",
+      "events": ["TelemetrySnapshot"]
+    },
+    {
+      "name": "/topic/drones/{drone_id}/media",
+      "events": ["MediaStreamStatus"]
+    },
+    {
+      "name": "/user/queue/alerts",
+      "events": ["Alert"]
+    }
+  ]
+}

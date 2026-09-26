@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "https://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.cloudwing.server.identity.mapper.UserMapper">
+  <select id="lock" resultType="com.cloudwing.server.identity.entity.UserEntity">
+    SELECT user_id, username, phone, password_hash, display_name, role_code, is_enabled,
+      preferred_node_id, station_id, terms_version, privacy_version, terms_accepted_at,
+      version, created_at, updated_at
+    FROM user_account
+    WHERE user_id=#{id}
+    FOR UPDATE
+  </select>
+  <update id="updateEnabled">
+    UPDATE user_account
+    SET is_enabled=#{enabled}, version=version+1, updated_at=#{updatedAt}
+    WHERE user_id=#{id} AND version=#{expected}
+  </update>
+  <update id="approveOperator">
+    UPDATE user_account
+    SET role_code='OPERATOR', station_id=#{stationId}, preferred_node_id=NULL,
+      is_enabled=TRUE, version=version+1, updated_at=#{updatedAt}
+    WHERE user_id=#{id} AND version=#{expected}
+  </update>
+</mapper>

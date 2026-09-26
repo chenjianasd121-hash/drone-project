@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0.0",
+  "concurrent_streams_v0_1": 1,
+  "ingest_protocol_candidates": ["RTMP", "SRT"],
+  "browser_playback_protocol": "WEBRTC",
+  "video_codec_candidate": "H264",
+  "recording_default": false,
+  "business_api_proxies_video_frames": false,
+  "weak_network_priority": ["COMMAND", "COMMAND_ACK", "HEARTBEAT", "TELEMETRY", "VIDEO"],
+  "parameters_pending_hardware_test": [
+    "resolution",
+    "frame_rate_fps",
+    "bit_rate_kbps",
+    "end_to_end_latency_ms"
+  ]
+}

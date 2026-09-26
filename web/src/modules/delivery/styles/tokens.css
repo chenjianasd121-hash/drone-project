@@ -1,0 +1,31 @@
+@font-face {
+  font-family: 'Noto Sans SC';
+  src: url('/delivery-assets/fonts/NotoSansSC-VF.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+:root:where([data-app-surface='delivery']) {
+  --brand-orange: #f58220;
+  --brand-orange-dark: #df6d12;
+  --brand-orange-soft: #fff4eb;
+  --brand-blue: #2484c5;
+  --brand-blue-soft: #eaf5fc;
+  --success: #25a168;
+  --warning: #ef9d22;
+  --danger: #dc4b4b;
+  --ink: #1f2937;
+  --ink-2: #4b5563;
+  --muted: #7f8a9a;
+  --line: #e1e6ed;
+  --line-strong: #cbd3de;
+  --surface: #ffffff;
+  --surface-soft: #f5f7fa;
+  --surface-blue: #f0f7fc;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --shadow-card: 0 8px 28px rgb(31 41 55 / 7%);
+  --content-max: 1510px;
+}

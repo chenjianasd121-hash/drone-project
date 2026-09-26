@@ -1,0 +1,2612 @@
+[
+  {
+    "source": "首页/未登录弹窗/assets/utility-headset.svg",
+    "url": "/delivery-assets/user-stations/utility-headset.svg",
+    "sha256": "741a1b1cd908cf5f11014af7f7c8408f172d9c2d10fd49c47ff77689e5d29864"
+  },
+  {
+    "source": "首页/未登录弹窗/assets/utility-help.svg",
+    "url": "/delivery-assets/user-stations/utility-help.svg",
+    "sha256": "f08de9fead0091bc1553f05d38a4d07b8b666f6f9b4af562c499c712e7fbb4e1"
+  },
+  {
+    "source": "首页/未登录弹窗/assets/utility-globe.svg",
+    "url": "/delivery-assets/user-stations/utility-globe.svg",
+    "sha256": "67d1ff0c4510bc85894b90d29aa3737c9adac68adad053d24f0c8a1f6d483274"
+  },
+  {
+    "source": "首页/未登录弹窗/assets/utility-chevron.svg",
+    "url": "/delivery-assets/user-stations/utility-chevron.svg",
+    "sha256": "13d191c3f3dcd79639799c60ad3a2f1d57924e0451701e398cc4968f445e7495"
+  },
+  {
+    "source": "首页/未登录弹窗/assets/utility-user.svg",
+    "url": "/delivery-assets/user-stations/utility-user.svg",
+    "sha256": "6814dabf3dddea730568f37877813a0bc66a5dd734e867b2a397d90d03706c45"
+  },
+  {
+    "source": "首页/未登录弹窗/assets/brand-logo.svg",
+    "url": "/delivery-assets/user-stations/brand-logo.svg",
+    "sha256": "4f5ec5a4b6f2ef7010e786ec13ec573e6b907c418b55a68302a1180f557b1b84"
+  },
+  {
+    "source": "首页/未登录弹窗/assets/hero-background.png",
+    "url": "/delivery-assets/home/hero-background.png",
+    "sha256": "4e4e457733033799846e4b4405527c174ceec49b9bcbc3f2d60ee8dafa8812fc"
+  },
+  {
+    "source": "首页/未登录弹窗/assets/search.svg",
+    "url": "/delivery-assets/user-stations/search.svg",
+    "sha256": "be816aa4e14882f8d280b39b223429231245b21b3fe8ab02d6a8b81f0b22d0f6"
+  },
+  {
+    "source": "首页/未登录弹窗/assets/service-parcel.svg",
+    "url": "/delivery-assets/home/service-parcel.svg",
+    "sha256": "94205e31c9e15f4c695aa45910e62e2fa79b4d419482023a32e3ab7ce49e6782"
+  },
+  {
+    "source": "首页/未登录弹窗/assets/service-tracking.svg",
+    "url": "/delivery-assets/home/service-tracking.svg",
+    "sha256": "a8572497d6e5abcb204a22e8c04b8f472bf2af046a49cd59982f21eb793dc8ae"
+  },
+  {
+    "source": "首页/未登录弹窗/assets/service-station.svg",
+    "url": "/delivery-assets/user-send/service-station.svg",
+    "sha256": "3da4aa0046ed749275175eb74ff340bfa1e7d1d71028474d99d766e035e790f9"
+  },
+  {
+    "source": "首页/未登录弹窗/assets/service-safety.svg",
+    "url": "/delivery-assets/home/service-safety.svg",
+    "sha256": "7c130342556c78d5f1bf7fe64fef532da295fced286c6efe29fb4499185cab0d"
+  },
+  {
+    "source": "首页/未登录弹窗/assets/login-parcel.svg",
+    "url": "/delivery-assets/fidelity/e1f679f72a89dd792843.svg",
+    "sha256": "e1f679f72a89dd7928436b6d066fa4978e10d228371db0ac9f6bc9590b362ffe"
+  },
+  {
+    "source": "首页/未登录弹窗/assets/fonts/NotoSansSC-VF.ttf",
+    "url": "/delivery-assets/user-send-success/fonts/NotoSansSC-VF.ttf",
+    "sha256": "763146584cf0710223441356b4395e279021b0806c196614377a7a0174ae074a"
+  },
+  {
+    "source": "首页/查看配送订单登录弹窗/assets/brand-logo.svg",
+    "url": "/delivery-assets/user-stations/brand-logo.svg",
+    "sha256": "4f5ec5a4b6f2ef7010e786ec13ec573e6b907c418b55a68302a1180f557b1b84"
+  },
+  {
+    "source": "首页/查看配送订单登录弹窗/assets/hero-background.png",
+    "url": "/delivery-assets/home/hero-background.png",
+    "sha256": "4e4e457733033799846e4b4405527c174ceec49b9bcbc3f2d60ee8dafa8812fc"
+  },
+  {
+    "source": "首页/查看配送订单登录弹窗/assets/search.svg",
+    "url": "/delivery-assets/user-stations/search.svg",
+    "sha256": "be816aa4e14882f8d280b39b223429231245b21b3fe8ab02d6a8b81f0b22d0f6"
+  },
+  {
+    "source": "首页/查看配送订单登录弹窗/assets/service-parcel.svg",
+    "url": "/delivery-assets/home/service-parcel.svg",
+    "sha256": "94205e31c9e15f4c695aa45910e62e2fa79b4d419482023a32e3ab7ce49e6782"
+  },
+  {
+    "source": "首页/查看配送订单登录弹窗/assets/service-tracking.svg",
+    "url": "/delivery-assets/home/service-tracking.svg",
+    "sha256": "a8572497d6e5abcb204a22e8c04b8f472bf2af046a49cd59982f21eb793dc8ae"
+  },
+  {
+    "source": "首页/查看配送订单登录弹窗/assets/service-station.svg",
+    "url": "/delivery-assets/user-send/service-station.svg",
+    "sha256": "3da4aa0046ed749275175eb74ff340bfa1e7d1d71028474d99d766e035e790f9"
+  },
+  {
+    "source": "首页/查看配送订单登录弹窗/assets/service-safety.svg",
+    "url": "/delivery-assets/home/service-safety.svg",
+    "sha256": "7c130342556c78d5f1bf7fe64fef532da295fced286c6efe29fb4499185cab0d"
+  },
+  {
+    "source": "首页/查看配送订单登录弹窗/assets/order-location.svg",
+    "url": "/delivery-assets/fidelity/6c1e68c9f5d61b0044ed.svg",
+    "sha256": "6c1e68c9f5d61b0044ed8294bda70be21269f39f43886aec82b3d225f3ec841e"
+  },
+  {
+    "source": "首页/查看配送订单登录弹窗/assets/fonts/NotoSansSC-VF.ttf",
+    "url": "/delivery-assets/user-send-success/fonts/NotoSansSC-VF.ttf",
+    "sha256": "763146584cf0710223441356b4395e279021b0806c196614377a7a0174ae074a"
+  },
+  {
+    "source": "用户/个人中心_消息通知/assets/brand-logo.svg",
+    "url": "/delivery-assets/user-stations/brand-logo.svg",
+    "sha256": "4f5ec5a4b6f2ef7010e786ec13ec573e6b907c418b55a68302a1180f557b1b84"
+  },
+  {
+    "source": "用户/个人中心_消息通知/assets/avatar-user.png",
+    "url": "/delivery-assets/user-profile/avatar-user.png",
+    "sha256": "04b9ce88a9659cce2f362156d8c516d2dc39d98a158301509f325cf5a272a8b9"
+  },
+  {
+    "source": "用户/个人中心_消息通知/assets/chevron-down.svg",
+    "url": "/delivery-assets/user-send/chevron-down.svg",
+    "sha256": "d8c2026b35a0773a3a00c94709a17bc7eea71fb57db64d5ad01f7cc37a727a29"
+  },
+  {
+    "source": "用户/个人中心_消息通知/assets/logout.svg",
+    "url": "/delivery-assets/user-send/logout.svg",
+    "sha256": "4354571b5b461b94c2da15ab463cb44f74f6d34d42a6bf61434f22205ad3fe1c"
+  },
+  {
+    "source": "用户/个人中心_消息通知/assets/person-blue.svg",
+    "url": "/delivery-assets/user-profile/person-blue.svg",
+    "sha256": "6b5e78ae2d840a0659d81893e026440b05582bf283777868e845bf4462c5a1a0"
+  },
+  {
+    "source": "用户/个人中心_消息通知/assets/person-neutral.svg",
+    "url": "/delivery-assets/user-notifications/person-neutral.svg",
+    "sha256": "f8486ce139658e2b933d2ef35fefc6699b3f50725449865b121fb6b397f060f7"
+  },
+  {
+    "source": "用户/个人中心_消息通知/assets/pin-outline.svg",
+    "url": "/delivery-assets/user-profile/pin-outline.svg",
+    "sha256": "77ffcc23c7ca4cc72ed6d02def78f37f8f8c9fd564a2f85afaba525a8d775008"
+  },
+  {
+    "source": "用户/个人中心_消息通知/assets/bell-active.svg",
+    "url": "/delivery-assets/user-notifications/bell-active.svg",
+    "sha256": "947f0f986d1032e639f069f2b3f429cd411d4b056fcbf80c5527c001ca6c1bde"
+  },
+  {
+    "source": "用户/个人中心_消息通知/assets/shield-outline.svg",
+    "url": "/delivery-assets/user-profile/shield-outline.svg",
+    "sha256": "92a3e97972a7104908338ff60e1740b62d561e4877032e2ec18a85de86dc9c46"
+  },
+  {
+    "source": "用户/个人中心_消息通知/assets/bell-orange.svg",
+    "url": "/delivery-assets/user-profile/bell-orange.svg",
+    "sha256": "5e41a064c9584f535c28ce74c18f1c72d13226134ad68af64f1fe295bc656847"
+  },
+  {
+    "source": "用户/个人中心_消息通知/assets/brand-mark.svg",
+    "url": "/delivery-assets/user-stations/brand-mark.svg",
+    "sha256": "1fdc9c3f71a2db2b573010d37d0a62b524ca949b382cd5f66ceb4cc8ae3d7336"
+  },
+  {
+    "source": "用户/个人中心_消息通知/assets/notice-order.svg",
+    "url": "/delivery-assets/user-notifications/notice-order.svg",
+    "sha256": "49ff4fe2c8977679d21378775a00bb0b4497e03025037802378473ac63f8a135"
+  },
+  {
+    "source": "用户/个人中心_消息通知/assets/notice-announcement.svg",
+    "url": "/delivery-assets/user-notifications/notice-announcement.svg",
+    "sha256": "910ac197c187ac85d84d4bf8723a09abe6fc7eef6f006b4672ab00b8d4501738"
+  },
+  {
+    "source": "用户/个人中心_消息通知/assets/verified.svg",
+    "url": "/delivery-assets/user-profile/verified.svg",
+    "sha256": "c7f51c2f519cac5e2f317090d64fd5be8cefd3bd8d73cac0e982b765e71e6a97"
+  },
+  {
+    "source": "用户/个人中心_消息通知/assets/notice-parcel.svg",
+    "url": "/delivery-assets/user-notifications/notice-parcel.svg",
+    "sha256": "546af5c6f27c118ad5456400499c15bca3ebe32433e14a08f4e5cf92fbbffb3d"
+  },
+  {
+    "source": "用户/个人中心_消息通知/assets/notice-cancelled.svg",
+    "url": "/delivery-assets/user-notifications/notice-cancelled.svg",
+    "sha256": "86e6febde0a21c477900aafa90b60ca6bbcce7ad9f558e163e19582486b37d30"
+  },
+  {
+    "source": "用户/个人中心_消息通知/assets/notice-delay.svg",
+    "url": "/delivery-assets/user-notifications/notice-delay.svg",
+    "sha256": "c4f52f8b8fb7094e74d44a1721ead8921be7aeb71d9b883a92495ddaaae93d6b"
+  },
+  {
+    "source": "用户/个人中心_消息通知/assets/chevron-right.svg",
+    "url": "/delivery-assets/user-profile/chevron-right.svg",
+    "sha256": "f4890c6765ba9c5464a3fba1bbc63bcb3a7e1d3426b4f137f733809c72f054c1"
+  },
+  {
+    "source": "用户/个人中心_消息通知/assets/chevron-orange.svg",
+    "url": "/delivery-assets/user-notifications/chevron-orange.svg",
+    "sha256": "a69745e21df607f402b16eb5350f2830cc2778d25a2ee4e80d1bc194a5d7a26a"
+  },
+  {
+    "source": "用户/个人中心_消息通知/assets/fonts/NotoSansSC-VF.ttf",
+    "url": "/delivery-assets/user-send-success/fonts/NotoSansSC-VF.ttf",
+    "sha256": "763146584cf0710223441356b4395e279021b0806c196614377a7a0174ae074a"
+  },
+  {
+    "source": "用户/交成功页_导航统一/assets/brand-logo.svg",
+    "url": "/delivery-assets/user-stations/brand-logo.svg",
+    "sha256": "4f5ec5a4b6f2ef7010e786ec13ec573e6b907c418b55a68302a1180f557b1b84"
+  },
+  {
+    "source": "用户/交成功页_导航统一/assets/avatar-user.png",
+    "url": "/delivery-assets/user-send-success/avatar-user.png",
+    "sha256": "5289097013294792e41ccb8345df22fd05177724bf963a59ff12554f2de25874"
+  },
+  {
+    "source": "用户/交成功页_导航统一/assets/chevron-down.svg",
+    "url": "/delivery-assets/user-send-success/chevron-down.svg",
+    "sha256": "1f9427e6ea268fe14eddab9279de8d9f6af4d4e16619ed81bd2d53181cae3f2d"
+  },
+  {
+    "source": "用户/交成功页_导航统一/assets/logout.svg",
+    "url": "/delivery-assets/user-send-success/logout.svg",
+    "sha256": "1d82278688f6c79ff56f3113659d6cb97a2b40652a985f1fb05326bfdcda7aeb"
+  },
+  {
+    "source": "用户/交成功页_导航统一/assets/success-badge.svg",
+    "url": "/delivery-assets/user-send-success/success-badge.svg",
+    "sha256": "baf2a0dd24267005898f2f09d0e82af759184ffef0b2819f91fc02d46a349b2a"
+  },
+  {
+    "source": "用户/交成功页_导航统一/assets/order-number.svg",
+    "url": "/delivery-assets/user-send-success/order-number.svg",
+    "sha256": "9c27c6e3f8299a271e23f3fcb3fa837d7f1a6af05ee515e6967044147fb9ad6c"
+  },
+  {
+    "source": "用户/交成功页_导航统一/assets/delivery-route.svg",
+    "url": "/delivery-assets/user-send-success/delivery-route.svg",
+    "sha256": "4f4dd3ec3a9e7fd888592e0819bb7d1e3d809c47a595fa610b40ea6ccfaf972e"
+  },
+  {
+    "source": "用户/交成功页_导航统一/assets/distance.svg",
+    "url": "/delivery-assets/user-send-success/distance.svg",
+    "sha256": "46d7f3d3d3eda22749c8541aa10504e683e1313fb2f938f92f19386f8fcdb618"
+  },
+  {
+    "source": "用户/交成功页_导航统一/assets/parcel.svg",
+    "url": "/delivery-assets/user-send-success/parcel.svg",
+    "sha256": "75f00f9e61dd003385a8b9e4841849fce8ab906a97cf21e8d384883fc0fb8b39"
+  },
+  {
+    "source": "用户/交成功页_导航统一/assets/operator.svg",
+    "url": "/delivery-assets/user-send-success/operator.svg",
+    "sha256": "0cae37d99b1f296afb7e61028a0f865c929566f6815cfa67192917db3c9c3e9f"
+  },
+  {
+    "source": "用户/交成功页_导航统一/assets/next-arrow.svg",
+    "url": "/delivery-assets/user-send-success/next-arrow.svg",
+    "sha256": "00bd45bccdecc6374c564135b873b213cba2e453b9d885279d86f60f122061ad"
+  },
+  {
+    "source": "用户/交成功页_导航统一/assets/mini-drone.svg",
+    "url": "/delivery-assets/user-send-success/mini-drone.svg",
+    "sha256": "6334f0ed26c7d333480266d4e31c55526c2bf4b52b742761a00c94846bf8e3ff"
+  },
+  {
+    "source": "用户/交成功页_导航统一/assets/map-background-rebuilt.png",
+    "url": "/delivery-assets/user-send-success/map-background-rebuilt.png",
+    "sha256": "cc39954adacbb3e0042adf9685f25eada8ff05637c0c5bd1e231e6d06ec818ff"
+  },
+  {
+    "source": "用户/交成功页_导航统一/assets/flight-route.svg",
+    "url": "/delivery-assets/user-send-success/flight-route.svg",
+    "sha256": "211e2f4809dc905abb33c46a67c7e771245f870b4eff91cd19f5f24b2c853d61"
+  },
+  {
+    "source": "用户/交成功页_导航统一/assets/origin-station.svg",
+    "url": "/delivery-assets/user-send-success/origin-station.svg",
+    "sha256": "329e5adb229666dd9a85b7b784830b8c501343dc8081124dc94ccc7f3f87a425"
+  },
+  {
+    "source": "用户/交成功页_导航统一/assets/map-drone.svg",
+    "url": "/delivery-assets/user-send-success/map-drone.svg",
+    "sha256": "21d6c36a27d790c94dadb9c5d7cae6e2ebc49b076917dbcbb272442591d797c9"
+  },
+  {
+    "source": "用户/交成功页_导航统一/assets/destination-pad.svg",
+    "url": "/delivery-assets/user-send-success/destination-pad.svg",
+    "sha256": "72930664a5dae51fe27eb5713aad8f91e2827cd71f64de73e9b63ea8a2e6a0d4"
+  },
+  {
+    "source": "用户/交成功页_导航统一/assets/legend-origin.svg",
+    "url": "/delivery-assets/user-send-success/legend-origin.svg",
+    "sha256": "f3e33de422cff790faf17bfac6c91593b83138ebf1a9cfe6fbe4f05f5e5b03bf"
+  },
+  {
+    "source": "用户/交成功页_导航统一/assets/legend-node.svg",
+    "url": "/delivery-assets/user-send-success/legend-node.svg",
+    "sha256": "02a7bb50a5cbbd1e9f8b90f35dd1dd66f7049c871e16b00d571f2621ea12207e"
+  },
+  {
+    "source": "用户/交成功页_导航统一/assets/legend-route.svg",
+    "url": "/delivery-assets/user-send-success/legend-route.svg",
+    "sha256": "4b74ed29be8e179f2dfba4e57688065e7bb0a867ede8663120d3b2e29caa2aba"
+  },
+  {
+    "source": "用户/交成功页_导航统一/assets/fonts/NotoSansSC-VF.ttf",
+    "url": "/delivery-assets/user-send-success/fonts/NotoSansSC-VF.ttf",
+    "sha256": "763146584cf0710223441356b4395e279021b0806c196614377a7a0174ae074a"
+  },
+  {
+    "source": "用户/关于我们页/assets/utility-headset.svg",
+    "url": "/delivery-assets/about/utility-headset.svg",
+    "sha256": "44a8aaa561a534d4c6e6ef944a9d5a93a8dce495345dd3b081fa829594975012"
+  },
+  {
+    "source": "用户/关于我们页/assets/utility-help.svg",
+    "url": "/delivery-assets/about/utility-help.svg",
+    "sha256": "880604bb5037d474b1035f870fee4e1b847ecd000c117a5062e8f6a877e6fc4e"
+  },
+  {
+    "source": "用户/关于我们页/assets/utility-globe.svg",
+    "url": "/delivery-assets/about/utility-globe.svg",
+    "sha256": "bb75a1171466512da596ddfc72784862b80933b318f5ac141b0b728aee342cdc"
+  },
+  {
+    "source": "用户/关于我们页/assets/utility-chevron.svg",
+    "url": "/delivery-assets/about/utility-chevron.svg",
+    "sha256": "2eccc0f622a7cf9e4d4e04f2fee9b7e73d27db461a53b4a64cd5396975642380"
+  },
+  {
+    "source": "用户/关于我们页/assets/utility-user.svg",
+    "url": "/delivery-assets/about/utility-user.svg",
+    "sha256": "9ddcd8f2e13568a98d082ccfaa6c8f606880efa2464cd6699fdd8724dffa2a75"
+  },
+  {
+    "source": "用户/关于我们页/assets/brand-logo.svg",
+    "url": "/delivery-assets/user-stations/brand-logo.svg",
+    "sha256": "4f5ec5a4b6f2ef7010e786ec13ec573e6b907c418b55a68302a1180f557b1b84"
+  },
+  {
+    "source": "用户/关于我们页/assets/hero-original.png",
+    "url": "/delivery-assets/about/hero-original.png",
+    "sha256": "d138429b4676df00700c227427afd0bad64ad2f275c7780730dcc8dbff61737d"
+  },
+  {
+    "source": "用户/关于我们页/assets/hero-reference-right.png",
+    "url": "/delivery-assets/about/hero-reference-right.png",
+    "sha256": "da4203aec40d2abee283e0a3d439d9915847fda7f05c869c34c4ab464d113af3"
+  },
+  {
+    "source": "用户/关于我们页/assets/benefit-pin.svg",
+    "url": "/delivery-assets/about/benefit-pin.svg",
+    "sha256": "a92a79eb809485287143bf34c505d67f135a4f6f676cb2128d62939686241ae9"
+  },
+  {
+    "source": "用户/关于我们页/assets/benefit-shield.svg",
+    "url": "/delivery-assets/about/benefit-shield.svg",
+    "sha256": "520a04bf56ca09114aa291eb39c1ed019e9651e7d791b055cc6afe24b1fded8c"
+  },
+  {
+    "source": "用户/关于我们页/assets/problem-distance.png",
+    "url": "/delivery-assets/about/problem-distance.png",
+    "sha256": "e13f86e767f5ffc636ec9dfd4a6438869a52315f152515fe692d642978b59ec1"
+  },
+  {
+    "source": "用户/关于我们页/assets/problem-pin.svg",
+    "url": "/delivery-assets/about/problem-pin.svg",
+    "sha256": "50f8556f60725da9b622e13da071a09ffd946d98c8d468dfcda6eed21a9b3642"
+  },
+  {
+    "source": "用户/关于我们页/assets/problem-elderly.png",
+    "url": "/delivery-assets/about/problem-elderly.png",
+    "sha256": "c46648a43e8f19cc5a0160f6fd2880b58f7e2e6d5178f97c3c41576e1ec37c80"
+  },
+  {
+    "source": "用户/关于我们页/assets/problem-person.svg",
+    "url": "/delivery-assets/about/problem-person.svg",
+    "sha256": "c716d685d2ec6fcda03748803cd13a3c8ad8a010d9c93fa0109588aac2d2d531"
+  },
+  {
+    "source": "用户/关于我们页/assets/problem-node.png",
+    "url": "/delivery-assets/about/problem-node.png",
+    "sha256": "371894e74e77a21c634a6e517483f219cf252bc20b2fb0b3e37f35d0006b83b6"
+  },
+  {
+    "source": "用户/关于我们页/assets/problem-cube.svg",
+    "url": "/delivery-assets/about/problem-cube.svg",
+    "sha256": "8519b6a056340385e28460ae372e237b47c7c164e3efe882cb4f1214ada8ed50"
+  },
+  {
+    "source": "用户/关于我们页/assets/step-order.svg",
+    "url": "/delivery-assets/about/step-order.svg",
+    "sha256": "ede4ce5f2d2fe6792d0c25140391cdcd0f361fdcee6d15f731f79bcc7eed4998"
+  },
+  {
+    "source": "用户/关于我们页/assets/step-operator.svg",
+    "url": "/delivery-assets/about/step-operator.svg",
+    "sha256": "e7878596636329ba26e7f17602fb1ca353b33b61a420ba05540a5a3d605e4b68"
+  },
+  {
+    "source": "用户/关于我们页/assets/step-takeoff.svg",
+    "url": "/delivery-assets/about/step-takeoff.svg",
+    "sha256": "aba65342f9cbe61332a28f9dfa7af14ec1a3b330266e9b2c67afd25dbaf73d3f"
+  },
+  {
+    "source": "用户/关于我们页/assets/step-align.svg",
+    "url": "/delivery-assets/about/step-align.svg",
+    "sha256": "61eb4fde0fa5e8f17261b1f22d236751002535b975165eb9c997b1eb165c8ad2"
+  },
+  {
+    "source": "用户/关于我们页/assets/step-deliver.svg",
+    "url": "/delivery-assets/about/step-deliver.svg",
+    "sha256": "ecf8c4e4cc0cb7ad71eb2de21b1897e9391140979a12880f5f448dee01d0dc0c"
+  },
+  {
+    "source": "用户/关于我们页/assets/step-return.svg",
+    "url": "/delivery-assets/about/step-return.svg",
+    "sha256": "5675ae6564485fabf1bbb0a53f1005715eff67b160a3254fc03926831c3ad386"
+  },
+  {
+    "source": "用户/关于我们页/assets/guarantee-operator.svg",
+    "url": "/delivery-assets/about/guarantee-operator.svg",
+    "sha256": "11ba5fe72899dbb2da08e425c661590b79cd04a70b2db7197ba88ba1424b3d1d"
+  },
+  {
+    "source": "用户/关于我们页/assets/guarantee-sync.svg",
+    "url": "/delivery-assets/about/guarantee-sync.svg",
+    "sha256": "7426f57f4f1709553423e73f063409bc2f88649da01368f0326463a614c063a4"
+  },
+  {
+    "source": "用户/关于我们页/assets/guarantee-apriltag.svg",
+    "url": "/delivery-assets/about/guarantee-apriltag.svg",
+    "sha256": "7e1725ef15cccffacc58df12bd1fe2212dab7df5e67526fff983aedeca4d330c"
+  },
+  {
+    "source": "用户/关于我们页/assets/guarantee-takeover.svg",
+    "url": "/delivery-assets/about/guarantee-takeover.svg",
+    "sha256": "7aef3f418114bc0d13998f4f6c8c24df6b1e450a1e3d30a2af7f05c345e695c0"
+  },
+  {
+    "source": "用户/关于我们页/assets/fonts/NotoSansSC-VF.ttf",
+    "url": "/delivery-assets/user-send-success/fonts/NotoSansSC-VF.ttf",
+    "sha256": "763146584cf0710223441356b4395e279021b0806c196614377a7a0174ae074a"
+  },
+  {
+    "source": "用户/关于我们页/assets/footer-waves.svg",
+    "url": "/delivery-assets/about/footer-waves.svg",
+    "sha256": "55b3852acf0bc63100ddda45e2594af6c39e67ec37fcefdd77e52148e054e394"
+  },
+  {
+    "source": "用户/校验错误页/assets/brand-logo.svg",
+    "url": "/delivery-assets/user-stations/brand-logo.svg",
+    "sha256": "4f5ec5a4b6f2ef7010e786ec13ec573e6b907c418b55a68302a1180f557b1b84"
+  },
+  {
+    "source": "用户/校验错误页/assets/avatar-user.png",
+    "url": "/delivery-assets/user-send-success/avatar-user.png",
+    "sha256": "5289097013294792e41ccb8345df22fd05177724bf963a59ff12554f2de25874"
+  },
+  {
+    "source": "用户/校验错误页/assets/chevron-down.svg",
+    "url": "/delivery-assets/user-send-success/chevron-down.svg",
+    "sha256": "1f9427e6ea268fe14eddab9279de8d9f6af4d4e16619ed81bd2d53181cae3f2d"
+  },
+  {
+    "source": "用户/校验错误页/assets/logout.svg",
+    "url": "/delivery-assets/user-send-success/logout.svg",
+    "sha256": "1d82278688f6c79ff56f3113659d6cb97a2b40652a985f1fb05326bfdcda7aeb"
+  },
+  {
+    "source": "用户/校验错误页/assets/error-circle.svg",
+    "url": "/delivery-assets/user-send-error/error-circle.svg",
+    "sha256": "f1a5e31ddef71fc899ec667198ea204d224bdef4a935551a8c5410901ed46de7"
+  },
+  {
+    "source": "用户/校验错误页/assets/selector-station.svg",
+    "url": "/delivery-assets/user-send-error/selector-station.svg",
+    "sha256": "b606e2fe08851cbe204bf67d82eb8769a1f299aa6928fdeced2d8ec559043f62"
+  },
+  {
+    "source": "用户/校验错误页/assets/distance-arrow.svg",
+    "url": "/delivery-assets/user-send-error/distance-arrow.svg",
+    "sha256": "a933a2eb1a5fa3fc133ba4249a600ab8e9eb970882feabdc08437b27a016e1b0"
+  },
+  {
+    "source": "用户/校验错误页/assets/selector-pad.svg",
+    "url": "/delivery-assets/user-send-error/selector-pad.svg",
+    "sha256": "ab62f7b4acf23addd6b2eb0545120b2ccf34b17d8251f4cb9285fab1844e944a"
+  },
+  {
+    "source": "用户/校验错误页/assets/info-circle.svg",
+    "url": "/delivery-assets/user-send-error/info-circle.svg",
+    "sha256": "76ee6b3d1ac916ebdfe81fbab63911f5608b7ff6a3172f5a6afd6c80306d6596"
+  },
+  {
+    "source": "用户/校验错误页/assets/route-map-background.png",
+    "url": "/delivery-assets/user-send-error/route-map-background.png",
+    "sha256": "cf6c9cb146216a74b25aeb239ff9b957ccb99f79558524d339542ee17468434b"
+  },
+  {
+    "source": "用户/校验错误页/assets/flight-route.svg",
+    "url": "/delivery-assets/user-send-error/flight-route.svg",
+    "sha256": "b59318fcb3fcf88a1c5a83198a728150424af68998952c085ececd41873acd20"
+  },
+  {
+    "source": "用户/校验错误页/assets/origin-station.svg",
+    "url": "/delivery-assets/user-send-success/origin-station.svg",
+    "sha256": "329e5adb229666dd9a85b7b784830b8c501343dc8081124dc94ccc7f3f87a425"
+  },
+  {
+    "source": "用户/校验错误页/assets/map-drone.svg",
+    "url": "/delivery-assets/user-send-success/map-drone.svg",
+    "sha256": "21d6c36a27d790c94dadb9c5d7cae6e2ebc49b076917dbcbb272442591d797c9"
+  },
+  {
+    "source": "用户/校验错误页/assets/destination-pad.svg",
+    "url": "/delivery-assets/user-send-success/destination-pad.svg",
+    "sha256": "72930664a5dae51fe27eb5713aad8f91e2827cd71f64de73e9b63ea8a2e6a0d4"
+  },
+  {
+    "source": "用户/校验错误页/assets/legend-origin.svg",
+    "url": "/delivery-assets/user-send-error/legend-origin.svg",
+    "sha256": "4506f960505a1e92945ddfd854309f2d17bc197b23a9dc9d55c1772410fd2899"
+  },
+  {
+    "source": "用户/校验错误页/assets/legend-node.svg",
+    "url": "/delivery-assets/user-send-error/legend-node.svg",
+    "sha256": "31860400eba01e347d38ae68782854875c2df919407aa08a82877445fa97799a"
+  },
+  {
+    "source": "用户/校验错误页/assets/legend-route.svg",
+    "url": "/delivery-assets/user-send-success/legend-route.svg",
+    "sha256": "4b74ed29be8e179f2dfba4e57688065e7bb0a867ede8663120d3b2e29caa2aba"
+  },
+  {
+    "source": "用户/校验错误页/assets/instruction-shield.svg",
+    "url": "/delivery-assets/user-send-error/instruction-shield.svg",
+    "sha256": "e1b16fd1cb7c6b029d9a7b6a416e8713e66332d508c469a073eef341e4fb060f"
+  },
+  {
+    "source": "用户/校验错误页/assets/instruction-operator.svg",
+    "url": "/delivery-assets/user-send-error/instruction-operator.svg",
+    "sha256": "eea5fbd974343d0a3dd04b5d235060ea4c00f14cb36bc3eefe92890915d3427a"
+  },
+  {
+    "source": "用户/校验错误页/assets/instruction-search.svg",
+    "url": "/delivery-assets/user-send-error/instruction-search.svg",
+    "sha256": "8111e766a691b7d0babe0f8322fb7dd301b503af2c99b53f9632f9c9b8be5bc3"
+  },
+  {
+    "source": "用户/校验错误页/assets/instruction-clock.svg",
+    "url": "/delivery-assets/user-send-error/instruction-clock.svg",
+    "sha256": "7e065c31cbd7f603724c8d65dc671ddec14149168c1d09ce6922ac7fc646b41d"
+  },
+  {
+    "source": "用户/校验错误页/assets/fonts/NotoSansSC-VF.ttf",
+    "url": "/delivery-assets/user-send-success/fonts/NotoSansSC-VF.ttf",
+    "sha256": "763146584cf0710223441356b4395e279021b0806c196614377a7a0174ae074a"
+  },
+  {
+    "source": "用户/用户个人中心/assets/brand-logo.svg",
+    "url": "/delivery-assets/user-stations/brand-logo.svg",
+    "sha256": "4f5ec5a4b6f2ef7010e786ec13ec573e6b907c418b55a68302a1180f557b1b84"
+  },
+  {
+    "source": "用户/用户个人中心/assets/avatar-user.png",
+    "url": "/delivery-assets/user-profile/avatar-user.png",
+    "sha256": "04b9ce88a9659cce2f362156d8c516d2dc39d98a158301509f325cf5a272a8b9"
+  },
+  {
+    "source": "用户/用户个人中心/assets/chevron-down.svg",
+    "url": "/delivery-assets/user-send/chevron-down.svg",
+    "sha256": "d8c2026b35a0773a3a00c94709a17bc7eea71fb57db64d5ad01f7cc37a727a29"
+  },
+  {
+    "source": "用户/用户个人中心/assets/logout.svg",
+    "url": "/delivery-assets/user-send/logout.svg",
+    "sha256": "4354571b5b461b94c2da15ab463cb44f74f6d34d42a6bf61434f22205ad3fe1c"
+  },
+  {
+    "source": "用户/用户个人中心/assets/person-blue.svg",
+    "url": "/delivery-assets/user-profile/person-blue.svg",
+    "sha256": "6b5e78ae2d840a0659d81893e026440b05582bf283777868e845bf4462c5a1a0"
+  },
+  {
+    "source": "用户/用户个人中心/assets/person-outline.svg",
+    "url": "/delivery-assets/user-profile/person-outline.svg",
+    "sha256": "9ccba42e518c3bd876543ee4490155c62bf0e23d526546f50d0780bf1221b0b9"
+  },
+  {
+    "source": "用户/用户个人中心/assets/pin-outline.svg",
+    "url": "/delivery-assets/user-profile/pin-outline.svg",
+    "sha256": "77ffcc23c7ca4cc72ed6d02def78f37f8f8c9fd564a2f85afaba525a8d775008"
+  },
+  {
+    "source": "用户/用户个人中心/assets/bell-outline.svg",
+    "url": "/delivery-assets/user-profile/bell-outline.svg",
+    "sha256": "b360b152fdfa08c6e4523636261c3ed60cf3b9e2be3a652bef77f8f227422313"
+  },
+  {
+    "source": "用户/用户个人中心/assets/shield-outline.svg",
+    "url": "/delivery-assets/user-profile/shield-outline.svg",
+    "sha256": "92a3e97972a7104908338ff60e1740b62d561e4877032e2ec18a85de86dc9c46"
+  },
+  {
+    "source": "用户/用户个人中心/assets/person-orange.svg",
+    "url": "/delivery-assets/user-profile/person-orange.svg",
+    "sha256": "8cfa6115f2ae497b84fc09f2710eb5230eb45770c0d1fdbbe99beee8d0451aaa"
+  },
+  {
+    "source": "用户/用户个人中心/assets/verified.svg",
+    "url": "/delivery-assets/user-profile/verified.svg",
+    "sha256": "c7f51c2f519cac5e2f317090d64fd5be8cefd3bd8d73cac0e982b765e71e6a97"
+  },
+  {
+    "source": "用户/用户个人中心/assets/pin-orange.svg",
+    "url": "/delivery-assets/user-profile/pin-orange.svg",
+    "sha256": "ab8cc355cb625ef51b8101df2e66ab2aa8c8a45d5b609707cd1d97e89b6a13a6"
+  },
+  {
+    "source": "用户/用户个人中心/assets/node-selected.svg",
+    "url": "/delivery-assets/user-profile/node-selected.svg",
+    "sha256": "98fd74644c84b3fd9a0f109620369782d55f78e5f5d72407071982ffe61a43f1"
+  },
+  {
+    "source": "用户/用户个人中心/assets/star-orange.svg",
+    "url": "/delivery-assets/user-profile/star-orange.svg",
+    "sha256": "318db9c8b6dff11db75dacb1b7cb78629f72eda284b3efecc748165fec6426a2"
+  },
+  {
+    "source": "用户/用户个人中心/assets/bell-orange.svg",
+    "url": "/delivery-assets/user-profile/bell-orange.svg",
+    "sha256": "5e41a064c9584f535c28ce74c18f1c72d13226134ad68af64f1fe295bc656847"
+  },
+  {
+    "source": "用户/用户个人中心/assets/shield-orange.svg",
+    "url": "/delivery-assets/user-profile/shield-orange.svg",
+    "sha256": "3d162ca1683fcf36bc2ae0dbe5f43546ee85be73b0a7b5e17eac4b654b78e8fc"
+  },
+  {
+    "source": "用户/用户个人中心/assets/chevron-right.svg",
+    "url": "/delivery-assets/user-profile/chevron-right.svg",
+    "sha256": "f4890c6765ba9c5464a3fba1bbc63bcb3a7e1d3426b4f137f733809c72f054c1"
+  },
+  {
+    "source": "用户/用户个人中心/assets/desktop.svg",
+    "url": "/delivery-assets/user-profile/desktop.svg",
+    "sha256": "c2da4003b0a468af2fb80d761ef563ce91f247b4a292d8341a07e7d1fed8a72f"
+  },
+  {
+    "source": "用户/用户个人中心/assets/mobile.svg",
+    "url": "/delivery-assets/user-profile/mobile.svg",
+    "sha256": "7f0e8a4a02671388505689787b2a5b885daa8299e8f7130807753c971876471d"
+  },
+  {
+    "source": "用户/用户个人中心/assets/fonts/NotoSansSC-VF.ttf",
+    "url": "/delivery-assets/user-send-success/fonts/NotoSansSC-VF.ttf",
+    "sha256": "763146584cf0710223441356b4395e279021b0806c196614377a7a0174ae074a"
+  },
+  {
+    "source": "用户/用户服务站点页/assets/utility-headset.svg",
+    "url": "/delivery-assets/user-stations/utility-headset.svg",
+    "sha256": "741a1b1cd908cf5f11014af7f7c8408f172d9c2d10fd49c47ff77689e5d29864"
+  },
+  {
+    "source": "用户/用户服务站点页/assets/utility-help.svg",
+    "url": "/delivery-assets/user-stations/utility-help.svg",
+    "sha256": "f08de9fead0091bc1553f05d38a4d07b8b666f6f9b4af562c499c712e7fbb4e1"
+  },
+  {
+    "source": "用户/用户服务站点页/assets/utility-globe.svg",
+    "url": "/delivery-assets/user-stations/utility-globe.svg",
+    "sha256": "67d1ff0c4510bc85894b90d29aa3737c9adac68adad053d24f0c8a1f6d483274"
+  },
+  {
+    "source": "用户/用户服务站点页/assets/utility-chevron.svg",
+    "url": "/delivery-assets/user-stations/utility-chevron.svg",
+    "sha256": "13d191c3f3dcd79639799c60ad3a2f1d57924e0451701e398cc4968f445e7495"
+  },
+  {
+    "source": "用户/用户服务站点页/assets/utility-user.svg",
+    "url": "/delivery-assets/user-stations/utility-user.svg",
+    "sha256": "6814dabf3dddea730568f37877813a0bc66a5dd734e867b2a397d90d03706c45"
+  },
+  {
+    "source": "用户/用户服务站点页/assets/brand-logo.svg",
+    "url": "/delivery-assets/user-stations/brand-logo.svg",
+    "sha256": "4f5ec5a4b6f2ef7010e786ec13ec573e6b907c418b55a68302a1180f557b1b84"
+  },
+  {
+    "source": "用户/用户服务站点页/assets/banner-right.png",
+    "url": "/delivery-assets/user-stations/banner-right.png",
+    "sha256": "42ca9d8e8a69549c49ef005191970e7d691d6546566033ae68a2366c7a2375e0"
+  },
+  {
+    "source": "用户/用户服务站点页/assets/filter-building.svg",
+    "url": "/delivery-assets/user-stations/filter-building.svg",
+    "sha256": "85b56dc7b8bb7d8e76ad27ec1dd76f8f6df15037e244ac3e533379bba7cb964e"
+  },
+  {
+    "source": "用户/用户服务站点页/assets/search.svg",
+    "url": "/delivery-assets/user-stations/search.svg",
+    "sha256": "be816aa4e14882f8d280b39b223429231245b21b3fe8ab02d6a8b81f0b22d0f6"
+  },
+  {
+    "source": "用户/用户服务站点页/assets/chevron-down.svg",
+    "url": "/delivery-assets/user-stations/chevron-down.svg",
+    "sha256": "94ab1933b17b402721c24f9e6c7fe211db7369dea4c8d6de1f2a55ba4d1399e4"
+  },
+  {
+    "source": "用户/用户服务站点页/assets/filter-summary.svg",
+    "url": "/delivery-assets/user-stations/filter-summary.svg",
+    "sha256": "ceb62635bd22ad57f6b5ab997fd537eaf99b9bb27a95b3ce533f30749f46fabe"
+  },
+  {
+    "source": "用户/用户服务站点页/assets/service-map.svg",
+    "url": "/delivery-assets/user-stations/service-map.svg",
+    "sha256": "64f076a54ce6e03c23541e651cc51b22de116175030cb516252951bfe1c6bd13"
+  },
+  {
+    "source": "用户/用户服务站点页/assets/map-routes.svg",
+    "url": "/delivery-assets/user-stations/map-routes.svg",
+    "sha256": "3ada434e54ac4f8d26a7ea15fa26b91ade4e1fefadf47268d990510cea890bec"
+  },
+  {
+    "source": "用户/用户服务站点页/assets/station-drone.svg",
+    "url": "/delivery-assets/user-stations/station-drone.svg",
+    "sha256": "79e27e9cebc8f02eb5a7a63567991bda604247276763e6522e7de092386f39e3"
+  },
+  {
+    "source": "用户/用户服务站点页/assets/node-pin.svg",
+    "url": "/delivery-assets/user-stations/node-pin.svg",
+    "sha256": "86b4d84e82e5d69b8463993c429caf6db9fe92109fc4cdbf2e9d32d41850183a"
+  },
+  {
+    "source": "用户/用户服务站点页/assets/node-pin-small.svg",
+    "url": "/delivery-assets/user-stations/node-pin-small.svg",
+    "sha256": "06cfa99c3a1b025f411cc289524df29980c0a1e09050a3652f87a646d8b65c68"
+  },
+  {
+    "source": "用户/用户服务站点页/assets/node-pad-photo.png",
+    "url": "/delivery-assets/user-stations/node-pad-photo.png",
+    "sha256": "76e31eb18516e49fd81ac01a3fe0637064a316ef1837232de8b03c7779e163f9"
+  },
+  {
+    "source": "用户/用户服务站点页/assets/safe-region.svg",
+    "url": "/delivery-assets/user-stations/safe-region.svg",
+    "sha256": "fb247fd7546f5d2246d95a2024d803cc0fc3b670d652516dede46899a3c76381"
+  },
+  {
+    "source": "用户/用户服务站点页/assets/location-dark.svg",
+    "url": "/delivery-assets/user-stations/location-dark.svg",
+    "sha256": "91ac0284050bb0bfb2da7816450c0572a92ec46580aada4818a27f1909ef4ef3"
+  },
+  {
+    "source": "用户/用户服务站点页/assets/feature-drone-parcel.svg",
+    "url": "/delivery-assets/user-stations/feature-drone-parcel.svg",
+    "sha256": "ff9d1a10de6ef93099f0f1ae3de9351fd0a827770d1d3983c54d7e41c5db3040"
+  },
+  {
+    "source": "用户/用户服务站点页/assets/feature-route.svg",
+    "url": "/delivery-assets/user-stations/feature-route.svg",
+    "sha256": "9041ce80e604f37e2b6848283ca800531e64624ea528881223e7bc6c8ca89f2b"
+  },
+  {
+    "source": "用户/用户服务站点页/assets/feature-shield.svg",
+    "url": "/delivery-assets/user-stations/feature-shield.svg",
+    "sha256": "9f3cfb05b2d659771cd6bb7102b7c035f1067bcd269f9ae0e67b3b0174ce5085"
+  },
+  {
+    "source": "用户/用户服务站点页/assets/feature-pad-parcel.svg",
+    "url": "/delivery-assets/user-stations/feature-pad-parcel.svg",
+    "sha256": "d37f3bc4bc1a38397fc07217f3f6b46eb8b8586f5e48efb9b5bbaa10abea0d70"
+  },
+  {
+    "source": "用户/用户服务站点页/assets/feature-operator.svg",
+    "url": "/delivery-assets/user-stations/feature-operator.svg",
+    "sha256": "d29eba576e321079fc6705f3122941794231df2d6a1263940d5bba02cba96bb6"
+  },
+  {
+    "source": "用户/用户服务站点页/assets/feature-monitor.svg",
+    "url": "/delivery-assets/user-stations/feature-monitor.svg",
+    "sha256": "53548ae9c11997fc165b1e29ef4c6b48309d27ffe6c0f04da1b6a07679ad4031"
+  },
+  {
+    "source": "用户/用户服务站点页/assets/info.svg",
+    "url": "/delivery-assets/user-stations/info.svg",
+    "sha256": "199a78285ca3d73e7a0d731b2fba80745414051e3e483163c136b5cf62dcbe49"
+  },
+  {
+    "source": "用户/用户服务站点页/assets/fonts/NotoSansSC-VF.ttf",
+    "url": "/delivery-assets/user-send-success/fonts/NotoSansSC-VF.ttf",
+    "sha256": "763146584cf0710223441356b4395e279021b0806c196614377a7a0174ae074a"
+  },
+  {
+    "source": "用户/用户节点详情抽屉/assets/utility-headset.svg",
+    "url": "/delivery-assets/user-stations/utility-headset.svg",
+    "sha256": "741a1b1cd908cf5f11014af7f7c8408f172d9c2d10fd49c47ff77689e5d29864"
+  },
+  {
+    "source": "用户/用户节点详情抽屉/assets/utility-help.svg",
+    "url": "/delivery-assets/user-stations/utility-help.svg",
+    "sha256": "f08de9fead0091bc1553f05d38a4d07b8b666f6f9b4af562c499c712e7fbb4e1"
+  },
+  {
+    "source": "用户/用户节点详情抽屉/assets/utility-globe.svg",
+    "url": "/delivery-assets/user-stations/utility-globe.svg",
+    "sha256": "67d1ff0c4510bc85894b90d29aa3737c9adac68adad053d24f0c8a1f6d483274"
+  },
+  {
+    "source": "用户/用户节点详情抽屉/assets/utility-chevron.svg",
+    "url": "/delivery-assets/user-stations/utility-chevron.svg",
+    "sha256": "13d191c3f3dcd79639799c60ad3a2f1d57924e0451701e398cc4968f445e7495"
+  },
+  {
+    "source": "用户/用户节点详情抽屉/assets/utility-user.svg",
+    "url": "/delivery-assets/user-stations/utility-user.svg",
+    "sha256": "6814dabf3dddea730568f37877813a0bc66a5dd734e867b2a397d90d03706c45"
+  },
+  {
+    "source": "用户/用户节点详情抽屉/assets/brand-logo.svg",
+    "url": "/delivery-assets/user-stations/brand-logo.svg",
+    "sha256": "4f5ec5a4b6f2ef7010e786ec13ec573e6b907c418b55a68302a1180f557b1b84"
+  },
+  {
+    "source": "用户/用户节点详情抽屉/assets/filter-building.svg",
+    "url": "/delivery-assets/user-node-detail/filter-building.svg",
+    "sha256": "b4761ab92cd8043a719346450d783162d766be52bdaf203d5372e905a05c6df0"
+  },
+  {
+    "source": "用户/用户节点详情抽屉/assets/search.svg",
+    "url": "/delivery-assets/user-stations/search.svg",
+    "sha256": "be816aa4e14882f8d280b39b223429231245b21b3fe8ab02d6a8b81f0b22d0f6"
+  },
+  {
+    "source": "用户/用户节点详情抽屉/assets/chevron-down.svg",
+    "url": "/delivery-assets/user-node-detail/chevron-down.svg",
+    "sha256": "24095d4a7fa94dbc85e73f16d3bf0cdbd1cce5ad7e55384f0cb5333944bf2cbc"
+  },
+  {
+    "source": "用户/用户节点详情抽屉/assets/station-count.svg",
+    "url": "/delivery-assets/user-node-detail/station-count.svg",
+    "sha256": "c2561e456235e26a9edca193e976991f3bc45203e8f8fa5ba6ba85f314d1ecdc"
+  },
+  {
+    "source": "用户/用户节点详情抽屉/assets/map-base.svg",
+    "url": "/delivery-assets/user-node-detail/map-base.svg",
+    "sha256": "71bc0d5c771728262367594ff820c4ac953772ee6c0850b5222d40dcefc23856"
+  },
+  {
+    "source": "用户/用户节点详情抽屉/assets/station-drone.svg",
+    "url": "/delivery-assets/user-node-detail/station-drone.svg",
+    "sha256": "4fccbfe511b75bcf090daaaf966410816c7bb1c265046fa76a0015b40a109e8c"
+  },
+  {
+    "source": "用户/用户节点详情抽屉/assets/node-pin.svg",
+    "url": "/delivery-assets/user-node-detail/node-pin.svg",
+    "sha256": "ae08c7e70bf13735ab898e7d10d4f50723d0fa374f680df34c1de0a8e99d89a1"
+  },
+  {
+    "source": "用户/用户节点详情抽屉/assets/benefit-drone.svg",
+    "url": "/delivery-assets/user-node-detail/benefit-drone.svg",
+    "sha256": "0bd79d2a722029439daf9139725eb2755de0689cf15b02905d0394d6bd9577a0"
+  },
+  {
+    "source": "用户/用户节点详情抽屉/assets/benefit-route.svg",
+    "url": "/delivery-assets/user-node-detail/benefit-route.svg",
+    "sha256": "db6a2833b91b45379b656348742c0da362bfc9802ef0cf2ff1779b6e268c95ec"
+  },
+  {
+    "source": "用户/用户节点详情抽屉/assets/benefit-shield.svg",
+    "url": "/delivery-assets/user-node-detail/benefit-shield.svg",
+    "sha256": "7230af1bf7e9d3a301fb9cbf5100f0e3311aca9a08a850e0fc0aa85b85973bed"
+  },
+  {
+    "source": "用户/用户节点详情抽屉/assets/benefit-landing.svg",
+    "url": "/delivery-assets/user-node-detail/benefit-landing.svg",
+    "sha256": "b8faa048b346f22a0969d19f5498322e12d3d50d18dd9d60922124864763d732"
+  },
+  {
+    "source": "用户/用户节点详情抽屉/assets/benefit-operator.svg",
+    "url": "/delivery-assets/user-node-detail/benefit-operator.svg",
+    "sha256": "8cee9cc058c7cfafab296f833d77698c70d5477719b8bd9c2490e66be2abde38"
+  },
+  {
+    "source": "用户/用户节点详情抽屉/assets/benefit-monitor.svg",
+    "url": "/delivery-assets/user-node-detail/benefit-monitor.svg",
+    "sha256": "4b1002c02d49f3abf924ad22e5ca87308c91e5ad1450e91b5b995e53b01400b5"
+  },
+  {
+    "source": "用户/用户节点详情抽屉/assets/info.svg",
+    "url": "/delivery-assets/user-node-detail/info.svg",
+    "sha256": "35df51e3e3a197b2f42e6c8db242d6f88dc1532ca9f9c2b003283f32b536914c"
+  },
+  {
+    "source": "用户/用户节点详情抽屉/assets/close.svg",
+    "url": "/delivery-assets/user-node-detail/close.svg",
+    "sha256": "5ce25fdc7918872db38f6b1798276cb7272f8d3b8ad90a7ea1c9ec0aa5057f8c"
+  },
+  {
+    "source": "用户/用户节点详情抽屉/assets/drawer-pin.svg",
+    "url": "/delivery-assets/user-node-detail/drawer-pin.svg",
+    "sha256": "1e394cee66b2f60fd8cd7068344a4e7ee73e8e98c478d143d62d97966426b47a"
+  },
+  {
+    "source": "用户/用户节点详情抽屉/assets/apriltag-reference.png",
+    "url": "/delivery-assets/user-node-detail/apriltag-reference.png",
+    "sha256": "8d946b181a7f5d9b94367870b4692a95646864624c351d99ba522719072b4ae2"
+  },
+  {
+    "source": "用户/用户节点详情抽屉/assets/zone-star.svg",
+    "url": "/delivery-assets/user-node-detail/zone-star.svg",
+    "sha256": "113b2ffb689448afc92a75ec3831c3fd1fc83e7ad86de5e3011a782cb31747b3"
+  },
+  {
+    "source": "用户/用户节点详情抽屉/assets/fonts/NotoSansSC-VF.ttf",
+    "url": "/delivery-assets/user-send-success/fonts/NotoSansSC-VF.ttf",
+    "sha256": "763146584cf0710223441356b4395e279021b0806c196614377a7a0174ae074a"
+  },
+  {
+    "source": "用户/用户订单详情实时追踪抽屉/assets/brand-logo.svg",
+    "url": "/delivery-assets/user-stations/brand-logo.svg",
+    "sha256": "4f5ec5a4b6f2ef7010e786ec13ec573e6b907c418b55a68302a1180f557b1b84"
+  },
+  {
+    "source": "用户/用户订单详情实时追踪抽屉/assets/user-avatar.svg",
+    "url": "/delivery-assets/user-orders/user-avatar.svg",
+    "sha256": "cfd60f8f400c8ae7b5e7a732069a776e171202cf51365bc270902b748b4d3e93"
+  },
+  {
+    "source": "用户/用户订单详情实时追踪抽屉/assets/chevron-down.svg",
+    "url": "/delivery-assets/user-send-success/chevron-down.svg",
+    "sha256": "1f9427e6ea268fe14eddab9279de8d9f6af4d4e16619ed81bd2d53181cae3f2d"
+  },
+  {
+    "source": "用户/用户订单详情实时追踪抽屉/assets/logout.svg",
+    "url": "/delivery-assets/user-send-success/logout.svg",
+    "sha256": "1d82278688f6c79ff56f3113659d6cb97a2b40652a985f1fb05326bfdcda7aeb"
+  },
+  {
+    "source": "用户/用户订单详情实时追踪抽屉/assets/home.svg",
+    "url": "/delivery-assets/user-order-detail/home.svg",
+    "sha256": "c0819d474208b78d3be08186f3166f4e3d824fa198946f7bbf117446b01c6fb1"
+  },
+  {
+    "source": "用户/用户订单详情实时追踪抽屉/assets/delivery-badge.svg",
+    "url": "/delivery-assets/user-order-detail/delivery-badge.svg",
+    "sha256": "50150153635fc2030e353d236ee86b9999e6431894ff9cf5e03ef31ad1d20596"
+  },
+  {
+    "source": "用户/用户订单详情实时追踪抽屉/assets/stage-pin.svg",
+    "url": "/delivery-assets/user-order-detail/stage-pin.svg",
+    "sha256": "9e16923be25622d5cccf0411b46273e5e8ad949df19179ef1a0257cdc2032ed1"
+  },
+  {
+    "source": "用户/用户订单详情实时追踪抽屉/assets/headset.svg",
+    "url": "/delivery-assets/user-order-detail/headset.svg",
+    "sha256": "8f505da3c5e6bcdc2241054f479eadcfcf94f5d315ff29818b31b69163ef3606"
+  },
+  {
+    "source": "用户/用户订单详情实时追踪抽屉/assets/cancel.svg",
+    "url": "/delivery-assets/user-order-detail/cancel.svg",
+    "sha256": "5d34e56e94ffc1a2c1c65882e503058091e2ace95ec296910f9024a664ae2ae5"
+  },
+  {
+    "source": "用户/用户订单详情实时追踪抽屉/assets/progress-done.svg",
+    "url": "/delivery-assets/user-order-detail/progress-done.svg",
+    "sha256": "c9c85c08c69e2f8297ed06658ec7570c9f46293fc3e401d1e457486784749304"
+  },
+  {
+    "source": "用户/用户订单详情实时追踪抽屉/assets/progress-current.svg",
+    "url": "/delivery-assets/user-order-detail/progress-current.svg",
+    "sha256": "844943ed8917da82744788657053fce7c7c84dd15c3337179578a9fcdeb9845c"
+  },
+  {
+    "source": "用户/用户订单详情实时追踪抽屉/assets/progress-pending.svg",
+    "url": "/delivery-assets/user-order-detail/progress-pending.svg",
+    "sha256": "20b660ec617e52bd1c345adc21c23c915805c9379676fb061f9c551b61675118"
+  },
+  {
+    "source": "用户/用户订单详情实时追踪抽屉/assets/map-base.png",
+    "url": "/delivery-assets/user-order-detail/map-base.png",
+    "sha256": "8f2a595efb33d357bb40ec363b6f6d68d3599bf963463711c07f721088e33263"
+  },
+  {
+    "source": "用户/用户订单详情实时追踪抽屉/assets/flight-routes.svg",
+    "url": "/delivery-assets/user-order-detail/flight-routes.svg",
+    "sha256": "866429b3c62285b53f32a68028f02e81d2e55b8514e86404a40b229625929333"
+  },
+  {
+    "source": "用户/用户订单详情实时追踪抽屉/assets/map-origin.svg",
+    "url": "/delivery-assets/user-order-detail/map-origin.svg",
+    "sha256": "825f70a3c2ada53276d31df613717e3231d461473397ffdc86ac85abf3de8d35"
+  },
+  {
+    "source": "用户/用户订单详情实时追踪抽屉/assets/map-drone.svg",
+    "url": "/delivery-assets/user-order-detail/map-drone.svg",
+    "sha256": "06bf55cdb6271f243132196ff50660629c5da040725929598bd738bc64397e0b"
+  },
+  {
+    "source": "用户/用户订单详情实时追踪抽屉/assets/heading-arrow.svg",
+    "url": "/delivery-assets/user-order-detail/heading-arrow.svg",
+    "sha256": "f3a0ddb75e3e0796741e07790c166b7587e4cd37b4524b4b556b25f276ed11ba"
+  },
+  {
+    "source": "用户/用户订单详情实时追踪抽屉/assets/map-destination.svg",
+    "url": "/delivery-assets/user-order-detail/map-destination.svg",
+    "sha256": "b1f62a394f5933af04aea509fa7282a6595d6ab2d975525b741cc36ff9fafbdb"
+  },
+  {
+    "source": "用户/用户订单详情实时追踪抽屉/assets/legend-station.svg",
+    "url": "/delivery-assets/user-order-detail/legend-station.svg",
+    "sha256": "f07683f5f2793a2b4f9c52082a04748dcf0c5688767a570c4918242e657a3554"
+  },
+  {
+    "source": "用户/用户订单详情实时追踪抽屉/assets/legend-drone.svg",
+    "url": "/delivery-assets/user-order-detail/legend-drone.svg",
+    "sha256": "245eea68f8db8d229bc6e92cb948a79e32cee39c92e280ea872fb34ec5ba3b0d"
+  },
+  {
+    "source": "用户/用户订单详情实时追踪抽屉/assets/shield.svg",
+    "url": "/delivery-assets/user-order-detail/shield.svg",
+    "sha256": "77289e2530006404faa63f116e42cec2612090335623fc285bd5ef0e60a53fe3"
+  },
+  {
+    "source": "用户/用户订单详情实时追踪抽屉/assets/lock.svg",
+    "url": "/delivery-assets/user-order-detail/lock.svg",
+    "sha256": "ea161ab012ff2fab5c8ac1b0dceb7ba6305300f06e0bfc9d0aea15024bb2fb1c"
+  },
+  {
+    "source": "用户/用户订单详情实时追踪抽屉/assets/event-success.svg",
+    "url": "/delivery-assets/user-order-detail/event-success.svg",
+    "sha256": "3d9f5de41dc5387175c8c9e026b410a70da0e127c259bbd4b92c3af947353a7f"
+  },
+  {
+    "source": "用户/用户订单详情实时追踪抽屉/assets/event-pending.svg",
+    "url": "/delivery-assets/user-order-detail/event-pending.svg",
+    "sha256": "8319c3bbaf73b20351e84548c01f450462436ab120e10382e1f073e8e68cf05d"
+  },
+  {
+    "source": "用户/用户订单详情实时追踪抽屉/assets/fonts/NotoSansSC-VF.ttf",
+    "url": "/delivery-assets/user-send-success/fonts/NotoSansSC-VF.ttf",
+    "sha256": "763146584cf0710223441356b4395e279021b0806c196614377a7a0174ae074a"
+  },
+  {
+    "source": "用户/用户订单详情实时追踪抽屉/assets/page-backdrop-rebuilt.png",
+    "url": "/delivery-assets/user-order-detail/page-backdrop-rebuilt.png",
+    "sha256": "acc1e3e49a4d244dbdd18d593bbdc4ccad883427088d82f7f158c69b34f752c6"
+  },
+  {
+    "source": "用户/登录用户配送追踪/assets/brand-logo.svg",
+    "url": "/delivery-assets/user-stations/brand-logo.svg",
+    "sha256": "4f5ec5a4b6f2ef7010e786ec13ec573e6b907c418b55a68302a1180f557b1b84"
+  },
+  {
+    "source": "用户/登录用户配送追踪/assets/user-avatar.svg",
+    "url": "/delivery-assets/user-orders/user-avatar.svg",
+    "sha256": "cfd60f8f400c8ae7b5e7a732069a776e171202cf51365bc270902b748b4d3e93"
+  },
+  {
+    "source": "用户/登录用户配送追踪/assets/chevron-down.svg",
+    "url": "/delivery-assets/user-send-success/chevron-down.svg",
+    "sha256": "1f9427e6ea268fe14eddab9279de8d9f6af4d4e16619ed81bd2d53181cae3f2d"
+  },
+  {
+    "source": "用户/登录用户配送追踪/assets/logout.svg",
+    "url": "/delivery-assets/user-send-success/logout.svg",
+    "sha256": "1d82278688f6c79ff56f3113659d6cb97a2b40652a985f1fb05326bfdcda7aeb"
+  },
+  {
+    "source": "用户/登录用户配送追踪/assets/tab-orders.svg",
+    "url": "/delivery-assets/user-orders/tab-orders.svg",
+    "sha256": "124e298d158fbb44b680740f6e0d0dc85e71eda6bb53dbad26e4af7fd34d3575"
+  },
+  {
+    "source": "用户/登录用户配送追踪/assets/tab-clock.svg",
+    "url": "/delivery-assets/user-orders/tab-clock.svg",
+    "sha256": "4545dfe1605c9f9a418b3124d32d88323d1890bb20bfe1917cc3d4866bfe7245"
+  },
+  {
+    "source": "用户/登录用户配送追踪/assets/tab-dispatch.svg",
+    "url": "/delivery-assets/user-orders/tab-dispatch.svg",
+    "sha256": "1f90a2eddd1ef324a26705327258be5c091ce0b1520934faf2eba6625fd2d28e"
+  },
+  {
+    "source": "用户/登录用户配送追踪/assets/tab-delivery.svg",
+    "url": "/delivery-assets/user-orders/tab-delivery.svg",
+    "sha256": "44edd79a2dc3ff2b92e7a065a7fe9459da37715173cae641a227b8f01dcfa5ae"
+  },
+  {
+    "source": "用户/登录用户配送追踪/assets/tab-picked.svg",
+    "url": "/delivery-assets/user-orders/tab-picked.svg",
+    "sha256": "d308aa5b6cb287008d22765a47ef1f43788c48ff4bd291098fc283a7077c9323"
+  },
+  {
+    "source": "用户/登录用户配送追踪/assets/tab-complete.svg",
+    "url": "/delivery-assets/user-orders/tab-complete.svg",
+    "sha256": "0fe88fe0013531deec3193aadbbcc63293516fd3d15239cc721b911905bd33d2"
+  },
+  {
+    "source": "用户/登录用户配送追踪/assets/tab-alert.svg",
+    "url": "/delivery-assets/user-orders/tab-alert.svg",
+    "sha256": "d52a011539c2ae215d49917af46687763dd4aa1b9157e42827791e5c20ec4ca5"
+  },
+  {
+    "source": "用户/登录用户配送追踪/assets/search.svg",
+    "url": "/delivery-assets/user-orders/search.svg",
+    "sha256": "37411a6b7243927aa90c4540da6145fa4f97015ef82ca9307da9d295eea3306f"
+  },
+  {
+    "source": "用户/登录用户配送追踪/assets/date-arrow.svg",
+    "url": "/delivery-assets/user-orders/date-arrow.svg",
+    "sha256": "7226c61ece0b0c736066c4aa01fc9680b96bbd448c852600cf3452b73e0df437"
+  },
+  {
+    "source": "用户/登录用户配送追踪/assets/calendar.svg",
+    "url": "/delivery-assets/user-orders/calendar.svg",
+    "sha256": "3f55833418bbdef9b1ce49c913dc6d6632fb8eb696ec51f805d3a952f82c1194"
+  },
+  {
+    "source": "用户/登录用户配送追踪/assets/package.svg",
+    "url": "/delivery-assets/user-orders/package.svg",
+    "sha256": "5e13849d9660404e63d90e0dad573476253540449d1b75e0222dbc73a1b71a64"
+  },
+  {
+    "source": "用户/登录用户配送追踪/assets/step-created.svg",
+    "url": "/delivery-assets/user-orders/step-created.svg",
+    "sha256": "db59f7bc596bfb8ac8c5b1ca5f5ae37d47c8b1c5c043f95afd715c9ffafbaf08"
+  },
+  {
+    "source": "用户/登录用户配送追踪/assets/step-check.svg",
+    "url": "/delivery-assets/user-orders/step-check.svg",
+    "sha256": "2cfb8750e3b0c36cfa8b024371882b7b47701c56d8fe1ff5ab80f718ec2c2c87"
+  },
+  {
+    "source": "用户/登录用户配送追踪/assets/step-target.svg",
+    "url": "/delivery-assets/user-orders/step-target.svg",
+    "sha256": "bf570c4a2e3d2e3e37d67004e39709d353d91ac41b55c58b0615e49055cd4ef1"
+  },
+  {
+    "source": "用户/登录用户配送追踪/assets/step-wait.svg",
+    "url": "/delivery-assets/user-orders/step-wait.svg",
+    "sha256": "1a00ee1a00921031ef73e3b1b4ff563464570aa4fbf1718ddcc0670f83f1d44e"
+  },
+  {
+    "source": "用户/登录用户配送追踪/assets/step-drop.svg",
+    "url": "/delivery-assets/user-orders/step-drop.svg",
+    "sha256": "20a13ad42aaee10cab648bc7cbc5b31141fbf55977250cc078f742492c7ea60f"
+  },
+  {
+    "source": "用户/登录用户配送追踪/assets/step-flight.svg",
+    "url": "/delivery-assets/user-orders/step-flight.svg",
+    "sha256": "692b41db4f87c592d8f9505ad84ede29a9f39fba3aaba0a9e5dd9a51123930a5"
+  },
+  {
+    "source": "用户/登录用户配送追踪/assets/step-return.svg",
+    "url": "/delivery-assets/user-orders/step-return.svg",
+    "sha256": "80bffdb2e0647965963663b855a3a454891f268ab4e113f00d46c4d95ede3199"
+  },
+  {
+    "source": "用户/登录用户配送追踪/assets/badge-clock.svg",
+    "url": "/delivery-assets/user-orders/badge-clock.svg",
+    "sha256": "011ee5988c3a893d1b36b8aaf5c885c989b4ff68a67b31af44daae984a26d2c0"
+  },
+  {
+    "source": "用户/登录用户配送追踪/assets/badge-alert.svg",
+    "url": "/delivery-assets/user-orders/badge-alert.svg",
+    "sha256": "25b4c2c70dd6f3a68e28676a725bd083f7daf8c394eb7719146f0b80c3111951"
+  },
+  {
+    "source": "用户/登录用户配送追踪/assets/step-confirm.svg",
+    "url": "/delivery-assets/user-orders/step-confirm.svg",
+    "sha256": "015f2ff57cf0d0c918ee2c6d32319c61f2a8d64e54f394c0b6c9bc1e57920ac2"
+  },
+  {
+    "source": "用户/登录用户配送追踪/assets/fonts/NotoSansSC-VF.ttf",
+    "url": "/delivery-assets/user-send-success/fonts/NotoSansSC-VF.ttf",
+    "sha256": "763146584cf0710223441356b4395e279021b0806c196614377a7a0174ae074a"
+  },
+  {
+    "source": "用户/登录用户配送追踪/assets/tracking-banner-scene.png",
+    "url": "/delivery-assets/user-orders/tracking-banner-scene.png",
+    "sha256": "45558da51e14b607ae5e0ef97b3dda7338d1a4ebf95c62e1aee3b8b29f6a7361"
+  },
+  {
+    "source": "用户/登录用户配送追踪/assets/banner-left-base.png",
+    "url": "/delivery-assets/user-orders/banner-left-base.png",
+    "sha256": "0ce2930aef34b2bc26d9cdf4c8477333d8acfc3b825c7aca67449cd1110502c8"
+  },
+  {
+    "source": "用户/登录用户配送追踪/assets/banner-route-tail.png",
+    "url": "/delivery-assets/user-orders/banner-route-tail.png",
+    "sha256": "724a2fd31e3510eda7b73fe4a792e1459ef3f8a8a2ef31fb47dbb4ee782f93b9"
+  },
+  {
+    "source": "用户/退出登录确认弹窗/assets/brand-logo.svg",
+    "url": "/delivery-assets/user-stations/brand-logo.svg",
+    "sha256": "4f5ec5a4b6f2ef7010e786ec13ec573e6b907c418b55a68302a1180f557b1b84"
+  },
+  {
+    "source": "用户/退出登录确认弹窗/assets/user-avatar.svg",
+    "url": "/delivery-assets/user-orders/user-avatar.svg",
+    "sha256": "cfd60f8f400c8ae7b5e7a732069a776e171202cf51365bc270902b748b4d3e93"
+  },
+  {
+    "source": "用户/退出登录确认弹窗/assets/chevron-down.svg",
+    "url": "/delivery-assets/user-send-success/chevron-down.svg",
+    "sha256": "1f9427e6ea268fe14eddab9279de8d9f6af4d4e16619ed81bd2d53181cae3f2d"
+  },
+  {
+    "source": "用户/退出登录确认弹窗/assets/logout.svg",
+    "url": "/delivery-assets/user-send-success/logout.svg",
+    "sha256": "1d82278688f6c79ff56f3113659d6cb97a2b40652a985f1fb05326bfdcda7aeb"
+  },
+  {
+    "source": "用户/退出登录确认弹窗/assets/tab-orders.svg",
+    "url": "/delivery-assets/user-orders/tab-orders.svg",
+    "sha256": "124e298d158fbb44b680740f6e0d0dc85e71eda6bb53dbad26e4af7fd34d3575"
+  },
+  {
+    "source": "用户/退出登录确认弹窗/assets/tab-clock.svg",
+    "url": "/delivery-assets/user-orders/tab-clock.svg",
+    "sha256": "4545dfe1605c9f9a418b3124d32d88323d1890bb20bfe1917cc3d4866bfe7245"
+  },
+  {
+    "source": "用户/退出登录确认弹窗/assets/tab-dispatch.svg",
+    "url": "/delivery-assets/user-orders/tab-dispatch.svg",
+    "sha256": "1f90a2eddd1ef324a26705327258be5c091ce0b1520934faf2eba6625fd2d28e"
+  },
+  {
+    "source": "用户/退出登录确认弹窗/assets/tab-delivery.svg",
+    "url": "/delivery-assets/user-orders/tab-delivery.svg",
+    "sha256": "44edd79a2dc3ff2b92e7a065a7fe9459da37715173cae641a227b8f01dcfa5ae"
+  },
+  {
+    "source": "用户/退出登录确认弹窗/assets/tab-picked.svg",
+    "url": "/delivery-assets/user-orders/tab-picked.svg",
+    "sha256": "d308aa5b6cb287008d22765a47ef1f43788c48ff4bd291098fc283a7077c9323"
+  },
+  {
+    "source": "用户/退出登录确认弹窗/assets/tab-complete.svg",
+    "url": "/delivery-assets/user-orders/tab-complete.svg",
+    "sha256": "0fe88fe0013531deec3193aadbbcc63293516fd3d15239cc721b911905bd33d2"
+  },
+  {
+    "source": "用户/退出登录确认弹窗/assets/tab-alert.svg",
+    "url": "/delivery-assets/user-orders/tab-alert.svg",
+    "sha256": "d52a011539c2ae215d49917af46687763dd4aa1b9157e42827791e5c20ec4ca5"
+  },
+  {
+    "source": "用户/退出登录确认弹窗/assets/search.svg",
+    "url": "/delivery-assets/user-orders/search.svg",
+    "sha256": "37411a6b7243927aa90c4540da6145fa4f97015ef82ca9307da9d295eea3306f"
+  },
+  {
+    "source": "用户/退出登录确认弹窗/assets/date-arrow.svg",
+    "url": "/delivery-assets/user-orders/date-arrow.svg",
+    "sha256": "7226c61ece0b0c736066c4aa01fc9680b96bbd448c852600cf3452b73e0df437"
+  },
+  {
+    "source": "用户/退出登录确认弹窗/assets/calendar.svg",
+    "url": "/delivery-assets/user-orders/calendar.svg",
+    "sha256": "3f55833418bbdef9b1ce49c913dc6d6632fb8eb696ec51f805d3a952f82c1194"
+  },
+  {
+    "source": "用户/退出登录确认弹窗/assets/package.svg",
+    "url": "/delivery-assets/user-orders/package.svg",
+    "sha256": "5e13849d9660404e63d90e0dad573476253540449d1b75e0222dbc73a1b71a64"
+  },
+  {
+    "source": "用户/退出登录确认弹窗/assets/step-created.svg",
+    "url": "/delivery-assets/user-orders/step-created.svg",
+    "sha256": "db59f7bc596bfb8ac8c5b1ca5f5ae37d47c8b1c5c043f95afd715c9ffafbaf08"
+  },
+  {
+    "source": "用户/退出登录确认弹窗/assets/step-check.svg",
+    "url": "/delivery-assets/user-orders/step-check.svg",
+    "sha256": "2cfb8750e3b0c36cfa8b024371882b7b47701c56d8fe1ff5ab80f718ec2c2c87"
+  },
+  {
+    "source": "用户/退出登录确认弹窗/assets/step-target.svg",
+    "url": "/delivery-assets/user-orders/step-target.svg",
+    "sha256": "bf570c4a2e3d2e3e37d67004e39709d353d91ac41b55c58b0615e49055cd4ef1"
+  },
+  {
+    "source": "用户/退出登录确认弹窗/assets/step-wait.svg",
+    "url": "/delivery-assets/user-orders/step-wait.svg",
+    "sha256": "1a00ee1a00921031ef73e3b1b4ff563464570aa4fbf1718ddcc0670f83f1d44e"
+  },
+  {
+    "source": "用户/退出登录确认弹窗/assets/step-drop.svg",
+    "url": "/delivery-assets/user-orders/step-drop.svg",
+    "sha256": "20a13ad42aaee10cab648bc7cbc5b31141fbf55977250cc078f742492c7ea60f"
+  },
+  {
+    "source": "用户/退出登录确认弹窗/assets/step-flight.svg",
+    "url": "/delivery-assets/user-orders/step-flight.svg",
+    "sha256": "692b41db4f87c592d8f9505ad84ede29a9f39fba3aaba0a9e5dd9a51123930a5"
+  },
+  {
+    "source": "用户/退出登录确认弹窗/assets/step-return.svg",
+    "url": "/delivery-assets/user-orders/step-return.svg",
+    "sha256": "80bffdb2e0647965963663b855a3a454891f268ab4e113f00d46c4d95ede3199"
+  },
+  {
+    "source": "用户/退出登录确认弹窗/assets/badge-clock.svg",
+    "url": "/delivery-assets/user-orders/badge-clock.svg",
+    "sha256": "011ee5988c3a893d1b36b8aaf5c885c989b4ff68a67b31af44daae984a26d2c0"
+  },
+  {
+    "source": "用户/退出登录确认弹窗/assets/badge-alert.svg",
+    "url": "/delivery-assets/user-orders/badge-alert.svg",
+    "sha256": "25b4c2c70dd6f3a68e28676a725bd083f7daf8c394eb7719146f0b80c3111951"
+  },
+  {
+    "source": "用户/退出登录确认弹窗/assets/step-confirm.svg",
+    "url": "/delivery-assets/user-orders/step-confirm.svg",
+    "sha256": "015f2ff57cf0d0c918ee2c6d32319c61f2a8d64e54f394c0b6c9bc1e57920ac2"
+  },
+  {
+    "source": "用户/退出登录确认弹窗/assets/logout-dialog-gray.svg",
+    "url": "/delivery-assets/fidelity/bccb18acc474086ed52d.svg",
+    "sha256": "bccb18acc474086ed52d2cb4f9c0227ad043e9460ffe07eca839bf7c77437dd9"
+  },
+  {
+    "source": "用户/退出登录确认弹窗/assets/logout-dialog-white.svg",
+    "url": "/delivery-assets/fidelity/d796cdc4ba23d8723668.svg",
+    "sha256": "d796cdc4ba23d87236687c16573551d056d353b309731c41d1d4bf85cbafc804"
+  },
+  {
+    "source": "用户/退出登录确认弹窗/assets/fonts/NotoSansSC-VF.ttf",
+    "url": "/delivery-assets/user-send-success/fonts/NotoSansSC-VF.ttf",
+    "sha256": "763146584cf0710223441356b4395e279021b0806c196614377a7a0174ae074a"
+  },
+  {
+    "source": "用户/退出登录确认弹窗/assets/tracking-banner-scene.png",
+    "url": "/delivery-assets/user-orders/tracking-banner-scene.png",
+    "sha256": "45558da51e14b607ae5e0ef97b3dda7338d1a4ebf95c62e1aee3b8b29f6a7361"
+  },
+  {
+    "source": "用户/退出登录确认弹窗/assets/banner-left-base.png",
+    "url": "/delivery-assets/user-orders/banner-left-base.png",
+    "sha256": "0ce2930aef34b2bc26d9cdf4c8477333d8acfc3b825c7aca67449cd1110502c8"
+  },
+  {
+    "source": "用户/退出登录确认弹窗/assets/banner-route-tail.png",
+    "url": "/delivery-assets/user-orders/banner-route-tail.png",
+    "sha256": "724a2fd31e3510eda7b73fe4a792e1459ef3f8a8a2ef31fb47dbb4ee782f93b9"
+  },
+  {
+    "source": "运营/Mission实时监控完整页/assets/brand-navigation.svg",
+    "url": "/delivery-assets/ops-workbench-notifications/brand-navigation.svg",
+    "sha256": "5813c9277a34a76f5fe57424783251ae431a291de61e32a053ead2612b3a6268"
+  },
+  {
+    "source": "运营/Mission实时监控完整页/assets/operator-avatar-rebuilt.png",
+    "url": "/delivery-assets/fidelity/03d1323180563500196c.png",
+    "sha256": "03d1323180563500196c127b161b3d44a58ff61222560974444c0d518c210c38"
+  },
+  {
+    "source": "运营/Mission实时监控完整页/assets/notification-bell.svg",
+    "url": "/delivery-assets/ops-workbench-notifications/notification-bell.svg",
+    "sha256": "d55aecc6de95411e93597affabeb0c0b0a0fe64b2928da943ce641d95cc5ed6d"
+  },
+  {
+    "source": "运营/Mission实时监控完整页/assets/map-background-rebuilt.png",
+    "url": "/delivery-assets/ops-missions/map-background-rebuilt.png",
+    "sha256": "3272d119931263a6c5d6b63a6cdfb618ac540084ff0ef488072db250399590b5"
+  },
+  {
+    "source": "运营/Mission实时监控完整页/assets/flight-paths.svg",
+    "url": "/delivery-assets/ops-missions/flight-paths.svg",
+    "sha256": "c8970dbdd106df5696f517d06773493244f8c35d4f6755cf1f0271a575d7acb9"
+  },
+  {
+    "source": "运营/Mission实时监控完整页/assets/mission-drone.svg",
+    "url": "/delivery-assets/ops-missions/mission-drone.svg",
+    "sha256": "3b61c772bf9b341322e0605b17fe857adb02570a4f632803e0a1f4bfd09e9462"
+  },
+  {
+    "source": "运营/Mission实时监控完整页/assets/heading-arrow.svg",
+    "url": "/delivery-assets/ops-missions/heading-arrow.svg",
+    "sha256": "3d7589f3606a69f17aa7cd01d8741b1990a57da5b1ed43701c6d8ae2349c26cd"
+  },
+  {
+    "source": "运营/Mission实时监控完整页/assets/map-node.svg",
+    "url": "/delivery-assets/ops-missions/map-node.svg",
+    "sha256": "ca3199ffb26e291d1ea78b6ed029e12084c60da80e753a632a76da630d8edc61"
+  },
+  {
+    "source": "运营/Mission实时监控完整页/assets/map-center.svg",
+    "url": "/delivery-assets/ops-missions/map-center.svg",
+    "sha256": "8b9278d84daa01c3cc4c2cf4256fdba99021ee031522867b392c707d6a6df66e"
+  },
+  {
+    "source": "运营/Mission实时监控完整页/assets/legend-orange.svg",
+    "url": "/delivery-assets/ops-missions/legend-orange.svg",
+    "sha256": "9dd3b1723897397dbe86cb8955d7b00ea4b9293e0af1d726894e13bb5e9abfdd"
+  },
+  {
+    "source": "运营/Mission实时监控完整页/assets/legend-blue.svg",
+    "url": "/delivery-assets/ops-missions/legend-blue.svg",
+    "sha256": "d7ee9ca490914cdb2c9fddef7cb25f24d5f041dcf4ff253a29815a24cc27a080"
+  },
+  {
+    "source": "运营/Mission实时监控完整页/assets/altitude.svg",
+    "url": "/delivery-assets/ops-missions/altitude.svg",
+    "sha256": "d62ff3b30c4468c4b4cb4311984eaf4168b7afbd2820b204b88d600ad24c5892"
+  },
+  {
+    "source": "运营/Mission实时监控完整页/assets/speed.svg",
+    "url": "/delivery-assets/ops-missions/speed.svg",
+    "sha256": "9d5f4cc4dab2bb7f38032de470f931182dc574729b07f106ef0677cf556cbf81"
+  },
+  {
+    "source": "运营/Mission实时监控完整页/assets/battery.svg",
+    "url": "/delivery-assets/ops-missions/battery.svg",
+    "sha256": "785f9b077c7af22071434340b4a0302e8cdfe189b4d96b69d6c270877f45cfb1"
+  },
+  {
+    "source": "运营/Mission实时监控完整页/assets/satellite.svg",
+    "url": "/delivery-assets/ops-missions/satellite.svg",
+    "sha256": "1a3501c4bdf2fac59b5f5f1e726d04903a0dac5d75797dfaf2a7e61defe02550"
+  },
+  {
+    "source": "运营/Mission实时监控完整页/assets/freshness.svg",
+    "url": "/delivery-assets/ops-missions/freshness.svg",
+    "sha256": "cd7e4e6bc919969b89bb7e1bf27d1066179bf530b7b877e5e26e24fc58f4d028"
+  },
+  {
+    "source": "运营/Mission实时监控完整页/assets/check-circle.svg",
+    "url": "/delivery-assets/ops-missions/check-circle.svg",
+    "sha256": "8f01105a982e8786b8f0132b36384ac3c9c1dd7600cd4bdba816f00ddf62dfb1"
+  },
+  {
+    "source": "运营/Mission实时监控完整页/assets/pending-step.svg",
+    "url": "/delivery-assets/ops-missions/pending-step.svg",
+    "sha256": "08047fffa0aac18b0750301f3d48052e7731be34d7092c972cae6454ea6658cd"
+  },
+  {
+    "source": "运营/Mission实时监控完整页/assets/info.svg",
+    "url": "/delivery-assets/ops-missions/info.svg",
+    "sha256": "b588e10e565bedc4b3ec736c47c0fbf42371c298b8303fe1d9871029eb712294"
+  },
+  {
+    "source": "运营/Mission实时监控完整页/assets/camera.svg",
+    "url": "/delivery-assets/ops-missions/camera.svg",
+    "sha256": "b27ee25393e7b103a1bb048e4916f3c16235abaae715e51b949e9065f316f94d"
+  },
+  {
+    "source": "运营/Mission实时监控完整页/assets/fullscreen.svg",
+    "url": "/delivery-assets/ops-missions/fullscreen.svg",
+    "sha256": "bf3487c12b0cc194b1bab54986c8f3891125477afc8ebeb4b72b3c9ba5c68668"
+  },
+  {
+    "source": "运营/Mission实时监控完整页/assets/camera-frame-rebuilt.png",
+    "url": "/delivery-assets/ops-missions/camera-frame-rebuilt.png",
+    "sha256": "23363dcb707ebf97cc30ee22e2ab17164c43ba551176e10945b60b8498602637"
+  },
+  {
+    "source": "运营/Mission实时监控完整页/assets/tag-pattern.svg",
+    "url": "/delivery-assets/ops-missions/tag-pattern.svg",
+    "sha256": "50d8fe3465ec10e5fa892faa1857008b664971a631228fff4013b01e11598bed"
+  },
+  {
+    "source": "运营/Mission实时监控完整页/assets/info-blue.svg",
+    "url": "/delivery-assets/ops-missions/info-blue.svg",
+    "sha256": "a48552f243e4560704239ad212f3068a1c6ee407834533d9fc79b81ae17a5ea8"
+  },
+  {
+    "source": "运营/Mission实时监控完整页/assets/chevron-right.svg",
+    "url": "/delivery-assets/ops-missions/chevron-right.svg",
+    "sha256": "35bcb4fe185b55d8da6607c59f3b8295d3d6d54c7de1cd4d955ec482c3bf3e28"
+  },
+  {
+    "source": "运营/Mission实时监控完整页/assets/event-dot.svg",
+    "url": "/delivery-assets/ops-missions/event-dot.svg",
+    "sha256": "0ab9ab193bc481e9a4e344315ba60ec00ea9acb105fb206d6eff600e0f51c9cc"
+  },
+  {
+    "source": "运营/Mission实时监控完整页/assets/log-document.svg",
+    "url": "/delivery-assets/ops-missions/log-document.svg",
+    "sha256": "0a954848354c0231b334c7132424d67b4cfad299cfbeea7f1cde42b288e74d6c"
+  },
+  {
+    "source": "运营/Mission实时监控完整页/assets/warning.svg",
+    "url": "/delivery-assets/ops-missions/warning.svg",
+    "sha256": "bb05f5429a4b6c8543325930fa5c0fd08a22d81264ac1cdeb3f62254e8660080"
+  },
+  {
+    "source": "运营/Mission实时监控完整页/assets/fonts/NotoSansSC-VF.ttf",
+    "url": "/delivery-assets/user-send-success/fonts/NotoSansSC-VF.ttf",
+    "sha256": "763146584cf0710223441356b4395e279021b0806c196614377a7a0174ae074a"
+  },
+  {
+    "source": "运营/任务监控_导航统一/assets/brand-navigation.svg",
+    "url": "/delivery-assets/ops-workbench-notifications/brand-navigation.svg",
+    "sha256": "5813c9277a34a76f5fe57424783251ae431a291de61e32a053ead2612b3a6268"
+  },
+  {
+    "source": "运营/任务监控_导航统一/assets/operator-avatar.png",
+    "url": "/delivery-assets/ops-workbench/operator-avatar.png",
+    "sha256": "37515924ff7f0e52442c29321631c1c91bfe8b9be532752e3d6de5b2d7e4c899"
+  },
+  {
+    "source": "运营/任务监控_导航统一/assets/notification-bell.svg",
+    "url": "/delivery-assets/ops-workbench-notifications/notification-bell.svg",
+    "sha256": "d55aecc6de95411e93597affabeb0c0b0a0fe64b2928da943ce641d95cc5ed6d"
+  },
+  {
+    "source": "运营/任务监控_导航统一/assets/map-background-rebuilt.png",
+    "url": "/delivery-assets/ops-missions/map-background-rebuilt.png",
+    "sha256": "3272d119931263a6c5d6b63a6cdfb618ac540084ff0ef488072db250399590b5"
+  },
+  {
+    "source": "运营/任务监控_导航统一/assets/flight-paths.svg",
+    "url": "/delivery-assets/ops-missions/flight-paths.svg",
+    "sha256": "c8970dbdd106df5696f517d06773493244f8c35d4f6755cf1f0271a575d7acb9"
+  },
+  {
+    "source": "运营/任务监控_导航统一/assets/mission-drone.svg",
+    "url": "/delivery-assets/ops-missions/mission-drone.svg",
+    "sha256": "3b61c772bf9b341322e0605b17fe857adb02570a4f632803e0a1f4bfd09e9462"
+  },
+  {
+    "source": "运营/任务监控_导航统一/assets/heading-arrow.svg",
+    "url": "/delivery-assets/ops-missions/heading-arrow.svg",
+    "sha256": "3d7589f3606a69f17aa7cd01d8741b1990a57da5b1ed43701c6d8ae2349c26cd"
+  },
+  {
+    "source": "运营/任务监控_导航统一/assets/map-node.svg",
+    "url": "/delivery-assets/ops-missions/map-node.svg",
+    "sha256": "ca3199ffb26e291d1ea78b6ed029e12084c60da80e753a632a76da630d8edc61"
+  },
+  {
+    "source": "运营/任务监控_导航统一/assets/altitude.svg",
+    "url": "/delivery-assets/ops-missions/altitude.svg",
+    "sha256": "d62ff3b30c4468c4b4cb4311984eaf4168b7afbd2820b204b88d600ad24c5892"
+  },
+  {
+    "source": "运营/任务监控_导航统一/assets/speed.svg",
+    "url": "/delivery-assets/ops-missions/speed.svg",
+    "sha256": "9d5f4cc4dab2bb7f38032de470f931182dc574729b07f106ef0677cf556cbf81"
+  },
+  {
+    "source": "运营/任务监控_导航统一/assets/battery.svg",
+    "url": "/delivery-assets/ops-missions/battery.svg",
+    "sha256": "785f9b077c7af22071434340b4a0302e8cdfe189b4d96b69d6c270877f45cfb1"
+  },
+  {
+    "source": "运营/任务监控_导航统一/assets/satellite.svg",
+    "url": "/delivery-assets/ops-missions/satellite.svg",
+    "sha256": "1a3501c4bdf2fac59b5f5f1e726d04903a0dac5d75797dfaf2a7e61defe02550"
+  },
+  {
+    "source": "运营/任务监控_导航统一/assets/freshness.svg",
+    "url": "/delivery-assets/ops-missions/freshness.svg",
+    "sha256": "cd7e4e6bc919969b89bb7e1bf27d1066179bf530b7b877e5e26e24fc58f4d028"
+  },
+  {
+    "source": "运营/任务监控_导航统一/assets/map-center.svg",
+    "url": "/delivery-assets/ops-missions/map-center.svg",
+    "sha256": "8b9278d84daa01c3cc4c2cf4256fdba99021ee031522867b392c707d6a6df66e"
+  },
+  {
+    "source": "运营/任务监控_导航统一/assets/legend-orange.svg",
+    "url": "/delivery-assets/ops-missions/legend-orange.svg",
+    "sha256": "9dd3b1723897397dbe86cb8955d7b00ea4b9293e0af1d726894e13bb5e9abfdd"
+  },
+  {
+    "source": "运营/任务监控_导航统一/assets/legend-blue.svg",
+    "url": "/delivery-assets/ops-missions/legend-blue.svg",
+    "sha256": "d7ee9ca490914cdb2c9fddef7cb25f24d5f041dcf4ff253a29815a24cc27a080"
+  },
+  {
+    "source": "运营/任务监控_导航统一/assets/check-circle.svg",
+    "url": "/delivery-assets/ops-missions/check-circle.svg",
+    "sha256": "8f01105a982e8786b8f0132b36384ac3c9c1dd7600cd4bdba816f00ddf62dfb1"
+  },
+  {
+    "source": "运营/任务监控_导航统一/assets/pending-step.svg",
+    "url": "/delivery-assets/ops-missions/pending-step.svg",
+    "sha256": "08047fffa0aac18b0750301f3d48052e7731be34d7092c972cae6454ea6658cd"
+  },
+  {
+    "source": "运营/任务监控_导航统一/assets/finish-flag.svg",
+    "url": "/delivery-assets/ops-missions/finish-flag.svg",
+    "sha256": "b822ad9589467eff118e2d345facc003499387a68c658fcfce057b67e4908dbe"
+  },
+  {
+    "source": "运营/任务监控_导航统一/assets/close.svg",
+    "url": "/delivery-assets/ops-missions/close.svg",
+    "sha256": "65edf365a3d00883e6444019bf6b146ba94c084d7e070e1df03892ccd905f78f"
+  },
+  {
+    "source": "运营/任务监控_导航统一/assets/warning-orange.svg",
+    "url": "/delivery-assets/ops-missions/warning-orange.svg",
+    "sha256": "8f4cef9645c41fc33e41d6fa7143f11b2350e0096ab65cf6c828a480e2dc20e6"
+  },
+  {
+    "source": "运营/任务监控_导航统一/assets/info.svg",
+    "url": "/delivery-assets/ops-missions/info.svg",
+    "sha256": "b588e10e565bedc4b3ec736c47c0fbf42371c298b8303fe1d9871029eb712294"
+  },
+  {
+    "source": "运营/任务监控_导航统一/assets/camera.svg",
+    "url": "/delivery-assets/ops-missions/camera.svg",
+    "sha256": "b27ee25393e7b103a1bb048e4916f3c16235abaae715e51b949e9065f316f94d"
+  },
+  {
+    "source": "运营/任务监控_导航统一/assets/fullscreen.svg",
+    "url": "/delivery-assets/ops-missions/fullscreen.svg",
+    "sha256": "bf3487c12b0cc194b1bab54986c8f3891125477afc8ebeb4b72b3c9ba5c68668"
+  },
+  {
+    "source": "运营/任务监控_导航统一/assets/camera-frame-rebuilt.png",
+    "url": "/delivery-assets/ops-missions/camera-frame-rebuilt.png",
+    "sha256": "23363dcb707ebf97cc30ee22e2ab17164c43ba551176e10945b60b8498602637"
+  },
+  {
+    "source": "运营/任务监控_导航统一/assets/tag-pattern.svg",
+    "url": "/delivery-assets/ops-missions/tag-pattern.svg",
+    "sha256": "50d8fe3465ec10e5fa892faa1857008b664971a631228fff4013b01e11598bed"
+  },
+  {
+    "source": "运营/任务监控_导航统一/assets/info-blue.svg",
+    "url": "/delivery-assets/ops-missions/info-blue.svg",
+    "sha256": "a48552f243e4560704239ad212f3068a1c6ee407834533d9fc79b81ae17a5ea8"
+  },
+  {
+    "source": "运营/任务监控_导航统一/assets/chevron-right.svg",
+    "url": "/delivery-assets/ops-missions/chevron-right.svg",
+    "sha256": "35bcb4fe185b55d8da6607c59f3b8295d3d6d54c7de1cd4d955ec482c3bf3e28"
+  },
+  {
+    "source": "运营/任务监控_导航统一/assets/log-document.svg",
+    "url": "/delivery-assets/ops-missions/log-document.svg",
+    "sha256": "0a954848354c0231b334c7132424d67b4cfad299cfbeea7f1cde42b288e74d6c"
+  },
+  {
+    "source": "运营/任务监控_导航统一/assets/warning.svg",
+    "url": "/delivery-assets/ops-missions/warning.svg",
+    "sha256": "bb05f5429a4b6c8543325930fa5c0fd08a22d81264ac1cdeb3f62254e8660080"
+  },
+  {
+    "source": "运营/任务监控_导航统一/assets/fonts/NotoSansSC-VF.ttf",
+    "url": "/delivery-assets/user-send-success/fonts/NotoSansSC-VF.ttf",
+    "sha256": "763146584cf0710223441356b4395e279021b0806c196614377a7a0174ae074a"
+  },
+  {
+    "source": "运营/异常处置中心_完整版/assets/brand-navigation.svg",
+    "url": "/delivery-assets/ops-workbench-notifications/brand-navigation.svg",
+    "sha256": "5813c9277a34a76f5fe57424783251ae431a291de61e32a053ead2612b3a6268"
+  },
+  {
+    "source": "运营/异常处置中心_完整版/assets/account-avatar.svg",
+    "url": "/delivery-assets/ops-home/account-avatar.svg",
+    "sha256": "c268b241bd555dbf339186251e2fbb5b80c7b582ab786eea74ac7bb8a8270e3d"
+  },
+  {
+    "source": "运营/异常处置中心_完整版/assets/notification-bell.svg",
+    "url": "/delivery-assets/ops-workbench-notifications/notification-bell.svg",
+    "sha256": "d55aecc6de95411e93597affabeb0c0b0a0fe64b2928da943ce641d95cc5ed6d"
+  },
+  {
+    "source": "运营/异常处置中心_完整版/assets/warning-red.svg",
+    "url": "/delivery-assets/ops-exceptions/warning-red.svg",
+    "sha256": "f133a86b6861e99d8ffd2e09a90136933beff64ad615be8cd32bf70172d4f21a"
+  },
+  {
+    "source": "运营/异常处置中心_完整版/assets/priority-shield.svg",
+    "url": "/delivery-assets/ops-exceptions/priority-shield.svg",
+    "sha256": "013f4f7d1e70b52566b9e5e17d842aea3f7bfdbdeec6a981b99b77e0589a9285"
+  },
+  {
+    "source": "运营/异常处置中心_完整版/assets/processing-clock.svg",
+    "url": "/delivery-assets/ops-exceptions/processing-clock.svg",
+    "sha256": "b5d4c89ef2cdc8954c43d0d6d9e729bf787bec7de6c63695f3766e551ca17d53"
+  },
+  {
+    "source": "运营/异常处置中心_完整版/assets/success-check.svg",
+    "url": "/delivery-assets/ops-exceptions/success-check.svg",
+    "sha256": "b8ab7ab66d0d8a14e0dc18396935ecd10f01f93788eaf08fde430af4d5807c56"
+  },
+  {
+    "source": "运营/异常处置中心_完整版/assets/filter.svg",
+    "url": "/delivery-assets/ops-exceptions/filter.svg",
+    "sha256": "d5b2f490b71eb9d2f29785c562a27cb93c2961862293b53c89783c9889a5ecc8"
+  },
+  {
+    "source": "运营/异常处置中心_完整版/assets/warning-orange.svg",
+    "url": "/delivery-assets/ops-exceptions/warning-orange.svg",
+    "sha256": "a097b294852277fa292bde544dc753c7a40d3c133f8a2a2b28a7bba267dc73b5"
+  },
+  {
+    "source": "运营/异常处置中心_完整版/assets/information-blue.svg",
+    "url": "/delivery-assets/ops-exceptions/information-blue.svg",
+    "sha256": "3f4a4eae7ad15b7da8f22fdefdde2bfd19a882786153964fc045b2923178bc02"
+  },
+  {
+    "source": "运营/异常处置中心_完整版/assets/external-link.svg",
+    "url": "/delivery-assets/ops-exceptions/external-link.svg",
+    "sha256": "4d95994ba52bd9b76c6197d5844a44280f3644c54025332ba127526bb21c0dcb"
+  },
+  {
+    "source": "运营/异常处置中心_完整版/assets/chevron-down.svg",
+    "url": "/delivery-assets/ops-exceptions/chevron-down.svg",
+    "sha256": "9c94898160bc87238c9cd35305524c1238ebc32f8a91e10ff3a3ae0a76a21f69"
+  },
+  {
+    "source": "运营/异常处置中心_完整版/assets/warning-action.svg",
+    "url": "/delivery-assets/ops-exceptions/warning-action.svg",
+    "sha256": "0d526e2a3d2f760347a1732065277c36874a98c239b0009ef8d63b67e3bb27be"
+  },
+  {
+    "source": "运营/异常处置中心_完整版/assets/close.svg",
+    "url": "/delivery-assets/ops-exception-full/close.svg",
+    "sha256": "a492fee226c605b3dfc963ada1cee29962652fee9552f1556f1e04cf3aa93003"
+  },
+  {
+    "source": "运营/异常处置中心_完整版/assets/notice-orange.svg",
+    "url": "/delivery-assets/ops-exception-full/notice-orange.svg",
+    "sha256": "5a516982c04c65279924b3d6455427cd1dfeb2888aa98d3cc51fa3f564a40697"
+  },
+  {
+    "source": "运营/异常处置中心_完整版/assets/map-base.svg",
+    "url": "/delivery-assets/ops-exceptions/map-base.svg",
+    "sha256": "18fb978e7f44e4525be9d4c7a38fbae5507de3b99cac714414eab80a58895dd7"
+  },
+  {
+    "source": "运营/异常处置中心_完整版/assets/map-route.svg",
+    "url": "/delivery-assets/ops-exceptions/map-route.svg",
+    "sha256": "d1b5de3a7c9f4f6a711632c53569a4f0f8b02fd854d41c563c150351cb9139f3"
+  },
+  {
+    "source": "运营/异常处置中心_完整版/assets/map-origin.svg",
+    "url": "/delivery-assets/ops-exceptions/map-origin.svg",
+    "sha256": "3c88d1c819023721f7a1bbc9ac26bfc05b2588ad78360cb312e4e822c5ae34a1"
+  },
+  {
+    "source": "运营/异常处置中心_完整版/assets/map-destination.svg",
+    "url": "/delivery-assets/ops-exceptions/map-destination.svg",
+    "sha256": "5ae934ac7f70c595829bfbb6963df304a32870137acb67c06de9e7685527d650"
+  },
+  {
+    "source": "运营/异常处置中心_完整版/assets/map-position.svg",
+    "url": "/delivery-assets/ops-exceptions/map-position.svg",
+    "sha256": "c4e4992678282abfce09c7087d4b2b75dcdc07ce4068544d716202d5a083d572"
+  },
+  {
+    "source": "运营/异常处置中心_完整版/assets/safety-shield.svg",
+    "url": "/delivery-assets/ops-exceptions/safety-shield.svg",
+    "sha256": "e5378ed9c3da89762d216219efd9e4fd6711237d19eb30a1d79551201bdffd58"
+  },
+  {
+    "source": "运营/异常处置中心_完整版/assets/fonts/NotoSansSC-VF.ttf",
+    "url": "/delivery-assets/user-send-success/fonts/NotoSansSC-VF.ttf",
+    "sha256": "763146584cf0710223441356b4395e279021b0806c196614377a7a0174ae074a"
+  },
+  {
+    "source": "运营/异常处置中心_完整版/assets/flow-arrow.svg",
+    "url": "/delivery-assets/ops-exception-full/flow-arrow.svg",
+    "sha256": "53c417b48ff639111d056dceceb875d8e4a3a86f8ad6f25f3215fa6dbd684ccc"
+  },
+  {
+    "source": "运营/异常处置中心_无弹窗完整页/assets/brand-navigation.svg",
+    "url": "/delivery-assets/ops-workbench-notifications/brand-navigation.svg",
+    "sha256": "5813c9277a34a76f5fe57424783251ae431a291de61e32a053ead2612b3a6268"
+  },
+  {
+    "source": "运营/异常处置中心_无弹窗完整页/assets/account-avatar.svg",
+    "url": "/delivery-assets/ops-home/account-avatar.svg",
+    "sha256": "c268b241bd555dbf339186251e2fbb5b80c7b582ab786eea74ac7bb8a8270e3d"
+  },
+  {
+    "source": "运营/异常处置中心_无弹窗完整页/assets/notification-bell.svg",
+    "url": "/delivery-assets/ops-workbench-notifications/notification-bell.svg",
+    "sha256": "d55aecc6de95411e93597affabeb0c0b0a0fe64b2928da943ce641d95cc5ed6d"
+  },
+  {
+    "source": "运营/异常处置中心_无弹窗完整页/assets/warning-red.svg",
+    "url": "/delivery-assets/ops-exceptions/warning-red.svg",
+    "sha256": "f133a86b6861e99d8ffd2e09a90136933beff64ad615be8cd32bf70172d4f21a"
+  },
+  {
+    "source": "运营/异常处置中心_无弹窗完整页/assets/priority-shield.svg",
+    "url": "/delivery-assets/ops-exceptions/priority-shield.svg",
+    "sha256": "013f4f7d1e70b52566b9e5e17d842aea3f7bfdbdeec6a981b99b77e0589a9285"
+  },
+  {
+    "source": "运营/异常处置中心_无弹窗完整页/assets/processing-clock.svg",
+    "url": "/delivery-assets/ops-exceptions/processing-clock.svg",
+    "sha256": "b5d4c89ef2cdc8954c43d0d6d9e729bf787bec7de6c63695f3766e551ca17d53"
+  },
+  {
+    "source": "运营/异常处置中心_无弹窗完整页/assets/success-check.svg",
+    "url": "/delivery-assets/ops-exceptions/success-check.svg",
+    "sha256": "b8ab7ab66d0d8a14e0dc18396935ecd10f01f93788eaf08fde430af4d5807c56"
+  },
+  {
+    "source": "运营/异常处置中心_无弹窗完整页/assets/filter.svg",
+    "url": "/delivery-assets/ops-exceptions/filter.svg",
+    "sha256": "d5b2f490b71eb9d2f29785c562a27cb93c2961862293b53c89783c9889a5ecc8"
+  },
+  {
+    "source": "运营/异常处置中心_无弹窗完整页/assets/warning-orange.svg",
+    "url": "/delivery-assets/ops-exceptions/warning-orange.svg",
+    "sha256": "a097b294852277fa292bde544dc753c7a40d3c133f8a2a2b28a7bba267dc73b5"
+  },
+  {
+    "source": "运营/异常处置中心_无弹窗完整页/assets/information-blue.svg",
+    "url": "/delivery-assets/ops-exceptions/information-blue.svg",
+    "sha256": "3f4a4eae7ad15b7da8f22fdefdde2bfd19a882786153964fc045b2923178bc02"
+  },
+  {
+    "source": "运营/异常处置中心_无弹窗完整页/assets/external-link.svg",
+    "url": "/delivery-assets/ops-exceptions/external-link.svg",
+    "sha256": "4d95994ba52bd9b76c6197d5844a44280f3644c54025332ba127526bb21c0dcb"
+  },
+  {
+    "source": "运营/异常处置中心_无弹窗完整页/assets/chevron-down.svg",
+    "url": "/delivery-assets/ops-exceptions/chevron-down.svg",
+    "sha256": "9c94898160bc87238c9cd35305524c1238ebc32f8a91e10ff3a3ae0a76a21f69"
+  },
+  {
+    "source": "运营/异常处置中心_无弹窗完整页/assets/warning-action.svg",
+    "url": "/delivery-assets/ops-exceptions/warning-action.svg",
+    "sha256": "0d526e2a3d2f760347a1732065277c36874a98c239b0009ef8d63b67e3bb27be"
+  },
+  {
+    "source": "运营/异常处置中心_无弹窗完整页/assets/map-base.svg",
+    "url": "/delivery-assets/ops-exceptions/map-base.svg",
+    "sha256": "18fb978e7f44e4525be9d4c7a38fbae5507de3b99cac714414eab80a58895dd7"
+  },
+  {
+    "source": "运营/异常处置中心_无弹窗完整页/assets/map-route.svg",
+    "url": "/delivery-assets/ops-exceptions/map-route.svg",
+    "sha256": "d1b5de3a7c9f4f6a711632c53569a4f0f8b02fd854d41c563c150351cb9139f3"
+  },
+  {
+    "source": "运营/异常处置中心_无弹窗完整页/assets/map-origin.svg",
+    "url": "/delivery-assets/ops-exceptions/map-origin.svg",
+    "sha256": "3c88d1c819023721f7a1bbc9ac26bfc05b2588ad78360cb312e4e822c5ae34a1"
+  },
+  {
+    "source": "运营/异常处置中心_无弹窗完整页/assets/map-destination.svg",
+    "url": "/delivery-assets/ops-exceptions/map-destination.svg",
+    "sha256": "5ae934ac7f70c595829bfbb6963df304a32870137acb67c06de9e7685527d650"
+  },
+  {
+    "source": "运营/异常处置中心_无弹窗完整页/assets/map-position.svg",
+    "url": "/delivery-assets/ops-exceptions/map-position.svg",
+    "sha256": "c4e4992678282abfce09c7087d4b2b75dcdc07ce4068544d716202d5a083d572"
+  },
+  {
+    "source": "运营/异常处置中心_无弹窗完整页/assets/safety-shield.svg",
+    "url": "/delivery-assets/ops-exceptions/safety-shield.svg",
+    "sha256": "e5378ed9c3da89762d216219efd9e4fd6711237d19eb30a1d79551201bdffd58"
+  },
+  {
+    "source": "运营/异常处置中心_无弹窗完整页/assets/fonts/NotoSansSC-VF.ttf",
+    "url": "/delivery-assets/user-send-success/fonts/NotoSansSC-VF.ttf",
+    "sha256": "763146584cf0710223441356b4395e279021b0806c196614377a7a0174ae074a"
+  },
+  {
+    "source": "运营/异常处置中心_无弹窗完整页/assets/flow-arrow-wide.svg",
+    "url": "/delivery-assets/ops-exceptions/flow-arrow-wide.svg",
+    "sha256": "9342e486b54ba197a3ef3ede73de84c4dac6c1153dd106baaec7124c0b7a05b3"
+  },
+  {
+    "source": "运营/订单调度_Logo黑字/assets/brand-navigation.svg",
+    "url": "/delivery-assets/ops-workbench-notifications/brand-navigation.svg",
+    "sha256": "5813c9277a34a76f5fe57424783251ae431a291de61e32a053ead2612b3a6268"
+  },
+  {
+    "source": "运营/订单调度_Logo黑字/assets/operator-portrait.svg",
+    "url": "/delivery-assets/ops-order-dialog/operator-portrait.svg",
+    "sha256": "f21ff3f3e40394737b147c99c3c97369d9c444a94f6db979fdc52eecd0b3f2f4"
+  },
+  {
+    "source": "运营/订单调度_Logo黑字/assets/notification-bell.svg",
+    "url": "/delivery-assets/ops-workbench-notifications/notification-bell.svg",
+    "sha256": "d55aecc6de95411e93597affabeb0c0b0a0fe64b2928da943ce641d95cc5ed6d"
+  },
+  {
+    "source": "运营/订单调度_Logo黑字/assets/field-order.svg",
+    "url": "/delivery-assets/ops-order-dialog/field-order.svg",
+    "sha256": "fbdca1e9734434a4107633fca478452fedbaf963955517691fda29df689c88d4"
+  },
+  {
+    "source": "运营/订单调度_Logo黑字/assets/field-route.svg",
+    "url": "/delivery-assets/ops-order-dialog/field-route.svg",
+    "sha256": "d4bb19bf1621b876d12f116931bf679034906cd1ed824d79ff7f21aebea6c502"
+  },
+  {
+    "source": "运营/订单调度_Logo黑字/assets/field-recipient.svg",
+    "url": "/delivery-assets/ops-order-dialog/field-recipient.svg",
+    "sha256": "bab3fda3ff22e9d23980e769ffb090bdcfd6f12e8295934918c7cb74d8a02f2a"
+  },
+  {
+    "source": "运营/订单调度_Logo黑字/assets/field-parcel.svg",
+    "url": "/delivery-assets/ops-order-dialog/field-parcel.svg",
+    "sha256": "14f5468742a6542b0e71b6c47b345082d3d78c2203eca7c1eac0bfb02fb80178"
+  },
+  {
+    "source": "运营/订单调度_Logo黑字/assets/field-weight.svg",
+    "url": "/delivery-assets/ops-order-dialog/field-weight.svg",
+    "sha256": "f2030284003617c2d1122efca3a1e8e29e07dd21fed0973c3919ef5fe5af605d"
+  },
+  {
+    "source": "运营/订单调度_Logo黑字/assets/field-note.svg",
+    "url": "/delivery-assets/ops-order-dialog/field-note.svg",
+    "sha256": "11a837a4eac330d7d8a9ca8cf73d17e0a54dbf7962e82d8606904ac9b617566d"
+  },
+  {
+    "source": "运营/订单调度_Logo黑字/assets/field-time.svg",
+    "url": "/delivery-assets/ops-order-dialog/field-time.svg",
+    "sha256": "aa409b1c33beabfe28511ca769b3c2f32b100c72aca48d7930b898b13aa280e6"
+  },
+  {
+    "source": "运营/订单调度_Logo黑字/assets/dispatch-map-base.png",
+    "url": "/delivery-assets/ops-order-dialog/dispatch-map-base.png",
+    "sha256": "26c2faf058e2b48cca82860f33a7bafff27f2454da19178c56f85a4aa99dba70"
+  },
+  {
+    "source": "运营/订单调度_Logo黑字/assets/planned-route.svg",
+    "url": "/delivery-assets/ops-order-dialog/planned-route.svg",
+    "sha256": "79182bada9da7990f92723a4c5b865660e2486215404cb32123e7e6587686722"
+  },
+  {
+    "source": "运营/订单调度_Logo黑字/assets/pin-start.svg",
+    "url": "/delivery-assets/ops-order-dialog/pin-start.svg",
+    "sha256": "65adf39a8064f5ba51c9df4ad74d919954ef42c79ebf631d4a97b857d4afa2e5"
+  },
+  {
+    "source": "运营/订单调度_Logo黑字/assets/pin-end.svg",
+    "url": "/delivery-assets/ops-order-dialog/pin-end.svg",
+    "sha256": "183beaec0c358e0e67a9089c70a4a3c8bf92cbcb2f42e9d20cf2719a16d47fe1"
+  },
+  {
+    "source": "运营/订单调度_Logo黑字/assets/waypoint.svg",
+    "url": "/delivery-assets/ops-order-dialog/waypoint.svg",
+    "sha256": "f6feb340a338932b8d93ed453f375de3ae81a2cb76a8c28554479102743e89fe"
+  },
+  {
+    "source": "运营/订单调度_Logo黑字/assets/landing-pad.svg",
+    "url": "/delivery-assets/ops-order-dialog/landing-pad.svg",
+    "sha256": "1b6ce2cfe7e8b4930d55f41d10ff565d4d3d9b690730dd882cbfe84d62f814d3"
+  },
+  {
+    "source": "运营/订单调度_Logo黑字/assets/wireless-green.svg",
+    "url": "/delivery-assets/ops-order-dialog/wireless-green.svg",
+    "sha256": "b7fd7c4dec858aecfd7f93c6f364d95708e75249dbf07f6b6a6ef14b983dd873"
+  },
+  {
+    "source": "运营/订单调度_Logo黑字/assets/dispatch-drone.svg",
+    "url": "/delivery-assets/ops-order-dialog/dispatch-drone.svg",
+    "sha256": "530e4ae34ff645f20325c47be6b8407b2a749b9dec2f62d3d4e9840b7402daf5"
+  },
+  {
+    "source": "运营/订单调度_Logo黑字/assets/battery.svg",
+    "url": "/delivery-assets/ops-order-dialog/battery.svg",
+    "sha256": "d12b315be713c39e8fedf0ad1042274da39e9babec0c3d3e48e8832fe60be484"
+  },
+  {
+    "source": "运营/订单调度_Logo黑字/assets/check-selected.svg",
+    "url": "/delivery-assets/ops-order-dialog/check-selected.svg",
+    "sha256": "6bbe0c438b33172bf51618b91b294e0e90c46e95b10cfd90ccbb933c78cf6a15"
+  },
+  {
+    "source": "运营/订单调度_Logo黑字/assets/radio-empty.svg",
+    "url": "/delivery-assets/ops-order-dialog/radio-empty.svg",
+    "sha256": "d2364d6c14e93823966ff3d073c08e9c3b5d3a28e9f83020ab4ff967d4ef40f5"
+  },
+  {
+    "source": "运营/订单调度_Logo黑字/assets/agent-device.svg",
+    "url": "/delivery-assets/ops-order-dialog/agent-device.svg",
+    "sha256": "2b2523c078d4b99b54c7ef704094d29aea88c8c7990812cba8efb279275f1118"
+  },
+  {
+    "source": "运营/订单调度_Logo黑字/assets/check-green.svg",
+    "url": "/delivery-assets/ops-order-dialog/check-green.svg",
+    "sha256": "ee3a8a6e85b21dbce0fdb7ff7c839d935023601110ea1329814283e717025448"
+  },
+  {
+    "source": "运营/订单调度_Logo黑字/assets/close.svg",
+    "url": "/delivery-assets/ops-order-dialog/close.svg",
+    "sha256": "2e7ed8f9ecfaf4aedb76a2f757c9a18ebe40b086f94d842c6b40533901714bc8"
+  },
+  {
+    "source": "运营/订单调度_Logo黑字/assets/field-wireless.svg",
+    "url": "/delivery-assets/ops-order-dialog/field-wireless.svg",
+    "sha256": "ed7a506a2ad1a183269cc0f7d529e8c2ce40ee638fcf5b3595098e780d5a68e8"
+  },
+  {
+    "source": "运营/订单调度_Logo黑字/assets/field-agent.svg",
+    "url": "/delivery-assets/ops-order-dialog/field-agent.svg",
+    "sha256": "f5834b50c79b3cd14051fac0624eabea1bec6e4fdff7e170f709b1b46e5a19f3"
+  },
+  {
+    "source": "运营/订单调度_Logo黑字/assets/field-node.svg",
+    "url": "/delivery-assets/ops-order-dialog/field-node.svg",
+    "sha256": "36fafb003f74f7ddd1a499ca0e6003cb03d8a5a742442c989e288dd20aff6aa7"
+  },
+  {
+    "source": "运营/订单调度_Logo黑字/assets/warning.svg",
+    "url": "/delivery-assets/ops-order-dialog/warning.svg",
+    "sha256": "daabbcf0b2caa05157f5ff51c57187c4b3744daafa00a28ff1ca60132b001313"
+  },
+  {
+    "source": "运营/订单调度_Logo黑字/assets/fonts/NotoSansSC-VF.ttf",
+    "url": "/delivery-assets/user-send-success/fonts/NotoSansSC-VF.ttf",
+    "sha256": "763146584cf0710223441356b4395e279021b0806c196614377a7a0174ae074a"
+  },
+  {
+    "source": "运营/订单调度_无弹窗完整页/assets/brand-navigation.svg",
+    "url": "/delivery-assets/ops-workbench-notifications/brand-navigation.svg",
+    "sha256": "5813c9277a34a76f5fe57424783251ae431a291de61e32a053ead2612b3a6268"
+  },
+  {
+    "source": "运营/订单调度_无弹窗完整页/assets/operator-avatar.png",
+    "url": "/delivery-assets/ops-workbench-notifications/operator-avatar.png",
+    "sha256": "353df005a54e34e1273822c7f43c86475819bacd2ba515fc6dd3095e1b094181"
+  },
+  {
+    "source": "运营/订单调度_无弹窗完整页/assets/notification-bell.svg",
+    "url": "/delivery-assets/ops-workbench-notifications/notification-bell.svg",
+    "sha256": "d55aecc6de95411e93597affabeb0c0b0a0fe64b2928da943ce641d95cc5ed6d"
+  },
+  {
+    "source": "运营/订单调度_无弹窗完整页/assets/order-number.svg",
+    "url": "/delivery-assets/ops-orders/order-number.svg",
+    "sha256": "50e9455dbdb792ecfe609a50589c5088634c3b854fe1ea7f7e73ec7d78535421"
+  },
+  {
+    "source": "运营/订单调度_无弹窗完整页/assets/delivery-route.svg",
+    "url": "/delivery-assets/ops-orders/delivery-route.svg",
+    "sha256": "7f6588b7413dc06293d48d80eac4606e6fd3af26fadc581f4e231ffa7dc519bf"
+  },
+  {
+    "source": "运营/订单调度_无弹窗完整页/assets/recipient.svg",
+    "url": "/delivery-assets/ops-orders/recipient.svg",
+    "sha256": "27bfb2a3b61838431d95e212dfdfd18dcad46b56fa426b6d40d0842a6cd06bb0"
+  },
+  {
+    "source": "运营/订单调度_无弹窗完整页/assets/parcel.svg",
+    "url": "/delivery-assets/ops-orders/parcel.svg",
+    "sha256": "b3a30a60fdedc6fed45e7467118958b662bb78877ed70f85ed548b491da060cc"
+  },
+  {
+    "source": "运营/订单调度_无弹窗完整页/assets/weight.svg",
+    "url": "/delivery-assets/ops-orders/weight.svg",
+    "sha256": "939b6c8997521b617ca60f607ae40a276cbad6e733f676d14bea9688577e81b3"
+  },
+  {
+    "source": "运营/订单调度_无弹窗完整页/assets/remark.svg",
+    "url": "/delivery-assets/ops-orders/remark.svg",
+    "sha256": "4503e2a3cb1aab6881be7439221e4dd377b0c3128ce3b53a24796f47183a6000"
+  },
+  {
+    "source": "运营/订单调度_无弹窗完整页/assets/time.svg",
+    "url": "/delivery-assets/ops-orders/time.svg",
+    "sha256": "40b83f45994d79224361d6716ce785ed3ba3a6b7d0c18aaac2e5ff7c64309bcb"
+  },
+  {
+    "source": "运营/订单调度_无弹窗完整页/assets/map-background.png",
+    "url": "/delivery-assets/ops-orders/map-background.png",
+    "sha256": "82cc2f809c152c7b90c7449d0c9f215efb5d9f7b9fb210c895cd4988a0ec9ffb"
+  },
+  {
+    "source": "运营/订单调度_无弹窗完整页/assets/flight-route.svg",
+    "url": "/delivery-assets/ops-orders/flight-route.svg",
+    "sha256": "e407a5df5fc79e01b137b424a70b42ad1edee72c2103cac291b9a0a602ca9a7b"
+  },
+  {
+    "source": "运营/订单调度_无弹窗完整页/assets/origin-pin.svg",
+    "url": "/delivery-assets/ops-orders/origin-pin.svg",
+    "sha256": "c860b8a88ca422d67b6dc8870e94ce9d6ff7fc1dc92ce9244814de9a6d62ba7d"
+  },
+  {
+    "source": "运营/订单调度_无弹窗完整页/assets/destination-pin.svg",
+    "url": "/delivery-assets/ops-orders/destination-pin.svg",
+    "sha256": "cf81d6631ca0e9f8efbdb118e702a6945fdf13a08de36d5e8b72d68a66a31b68"
+  },
+  {
+    "source": "运营/订单调度_无弹窗完整页/assets/waypoint.svg",
+    "url": "/delivery-assets/ops-orders/waypoint.svg",
+    "sha256": "c02d07a21bda87b030a4c3b976160b6209d53d9be5a705974714298aae2625a7"
+  },
+  {
+    "source": "运营/订单调度_无弹窗完整页/assets/legend-route.svg",
+    "url": "/delivery-assets/ops-orders/legend-route.svg",
+    "sha256": "60b74530b65e408329d9c125cc667e29b9d6479931e72d0ea0dda97d352356f3"
+  },
+  {
+    "source": "运营/订单调度_无弹窗完整页/assets/landing-point.svg",
+    "url": "/delivery-assets/ops-orders/landing-point.svg",
+    "sha256": "ded776c4e91c7895bad68a700d86eefff35114bf6e047b3b1695eeeb42d3331d"
+  },
+  {
+    "source": "运营/订单调度_无弹窗完整页/assets/wifi.svg",
+    "url": "/delivery-assets/ops-orders/wifi.svg",
+    "sha256": "6d1c48537f6699d1151df312cd9cf756382f77103779e17be8bed9fdd9268ded"
+  },
+  {
+    "source": "运营/订单调度_无弹窗完整页/assets/drone-device.png",
+    "url": "/delivery-assets/ops-workbench-notifications/drone-device.png",
+    "sha256": "d08691cb004bc32d7f6c72c5cb6f28af8aa26383a4f1c77b5fb02d6b9cc9093c"
+  },
+  {
+    "source": "运营/订单调度_无弹窗完整页/assets/battery.svg",
+    "url": "/delivery-assets/ops-orders/battery.svg",
+    "sha256": "5878de3b889db01698465e6e0fee2e82db487e0513e52ff8e878daa603a409b0"
+  },
+  {
+    "source": "运营/订单调度_无弹窗完整页/assets/selected.svg",
+    "url": "/delivery-assets/ops-orders/selected.svg",
+    "sha256": "59cae2b6c61d56d5addfc92f8eb7ccf39134afd3a5c5b8ebfdec12435e287772"
+  },
+  {
+    "source": "运营/订单调度_无弹窗完整页/assets/unselected.svg",
+    "url": "/delivery-assets/ops-orders/unselected.svg",
+    "sha256": "bd08a6bda754ea645c1f790a7a5455cfcfb77b2fd173308c3b317a5f53f9de49"
+  },
+  {
+    "source": "运营/订单调度_无弹窗完整页/assets/agent-device.png",
+    "url": "/delivery-assets/ops-orders/agent-device.png",
+    "sha256": "e354544fd6205fdfe2cbe7c87f506cfaeb023db4fb22fe66de48a6b69507cb4b"
+  },
+  {
+    "source": "运营/订单调度_无弹窗完整页/assets/check-pass.svg",
+    "url": "/delivery-assets/ops-orders/check-pass.svg",
+    "sha256": "be7d12dacdd6679904fed072d2ca6a334973c2647871990c37264eb55b65ddc0"
+  },
+  {
+    "source": "运营/订单调度_无弹窗完整页/assets/fonts/NotoSansSC-VF.ttf",
+    "url": "/delivery-assets/user-send-success/fonts/NotoSansSC-VF.ttf",
+    "sha256": "763146584cf0710223441356b4395e279021b0806c196614377a7a0174ae074a"
+  },
+  {
+    "source": "运营/调度运营登录页面/assets/brand-logo.svg",
+    "url": "/delivery-assets/user-stations/brand-logo.svg",
+    "sha256": "4f5ec5a4b6f2ef7010e786ec13ec573e6b907c418b55a68302a1180f557b1b84"
+  },
+  {
+    "source": "运营/调度运营登录页面/assets/login-background.png",
+    "url": "/delivery-assets/forgot-password/recovery-background.png",
+    "sha256": "ca0a2341f102e05166c2007df389c15fa4c664b1209358d66896fd4d46d8b184"
+  },
+  {
+    "source": "运营/调度运营登录页面/assets/feature-order.svg",
+    "url": "/delivery-assets/auth-user/feature-order.svg",
+    "sha256": "fef1313766a2f224c0b78204d986df60289e8847c01872d93b5652f8897c1693"
+  },
+  {
+    "source": "运营/调度运营登录页面/assets/feature-tracking.svg",
+    "url": "/delivery-assets/auth-user/feature-tracking.svg",
+    "sha256": "7af26f04b64024c847afe83330b60b5fae7a747de2f5a4e13cdae039f70ef66e"
+  },
+  {
+    "source": "运营/调度运营登录页面/assets/feature-safety.svg",
+    "url": "/delivery-assets/auth-user/feature-safety.svg",
+    "sha256": "be3a23e0ce3d654536faa5a3e63df99053ec376e22e4ef41ed0ab3513bf77dd2"
+  },
+  {
+    "source": "运营/调度运营登录页面/assets/role-user-inactive.svg",
+    "url": "/delivery-assets/fidelity/4aefe612345c4fdcc7d5.svg",
+    "sha256": "4aefe612345c4fdcc7d56bc07e933b929a2ac6156af1d469fc732b72419222a1"
+  },
+  {
+    "source": "运营/调度运营登录页面/assets/role-dispatch-active.svg",
+    "url": "/delivery-assets/fidelity/855ba358caea8a88984c.svg",
+    "sha256": "855ba358caea8a88984c64f3cd52bcfb06cd068c04a65f9cf6837812c4d2a6e3"
+  },
+  {
+    "source": "运营/调度运营登录页面/assets/input-account.svg",
+    "url": "/delivery-assets/fidelity/a15cbdf44f269c4d76cf.svg",
+    "sha256": "a15cbdf44f269c4d76cf303ea62b027fc30712a2fd3e8d155ba102253c0ab09d"
+  },
+  {
+    "source": "运营/调度运营登录页面/assets/input-lock.svg",
+    "url": "/delivery-assets/auth-user/input-lock.svg",
+    "sha256": "3117ee778e8ea4e6197e36e4317cadaed3ac4b60c5ebc9db6dc38e190f3a944b"
+  },
+  {
+    "source": "运营/调度运营登录页面/assets/password-hidden.svg",
+    "url": "/delivery-assets/forgot-password/password-hidden.svg",
+    "sha256": "1f492828c2b22db60f55364baaa7d0e5c3c275fcbe9c4e3eba9e5f5d1a4ae947"
+  },
+  {
+    "source": "运营/调度运营登录页面/assets/password-visible.svg",
+    "url": "/delivery-assets/forgot-password/password-visible.svg",
+    "sha256": "18d355f51c0cd31c6958a700762433d68272039f7e36eaf4e8255fd9d9ca1632"
+  },
+  {
+    "source": "运营/调度运营登录页面/assets/input-shield.svg",
+    "url": "/delivery-assets/auth-user/input-shield.svg",
+    "sha256": "6e5672a4fddc1e3051e553a83edf85e9f02a259a969572139b698c789d6e876a"
+  },
+  {
+    "source": "运营/调度运营登录页面/assets/captcha-noise.svg",
+    "url": "/delivery-assets/fidelity/c187983367537366df53.svg",
+    "sha256": "c187983367537366df53adc74a04c4a85f27fb18ac602c6985d73875bc095c3d"
+  },
+  {
+    "source": "运营/调度运营登录页面/assets/captcha-refresh.svg",
+    "url": "/delivery-assets/fidelity/1ce9dc55db9d12971cec.svg",
+    "sha256": "1ce9dc55db9d12971cec433b2bb1baa9629da552d7ae45c95b8cb9dd7e128920"
+  },
+  {
+    "source": "运营/调度运营登录页面/assets/account-info.svg",
+    "url": "/delivery-assets/fidelity/fc25fc0be4f85f37c8e6.svg",
+    "sha256": "fc25fc0be4f85f37c8e6e25dc9faec3f661471e82491c740a2930d887bbfe854"
+  },
+  {
+    "source": "运营/调度运营登录页面/assets/fonts/NotoSansSC-VF.ttf",
+    "url": "/delivery-assets/user-send-success/fonts/NotoSansSC-VF.ttf",
+    "sha256": "763146584cf0710223441356b4395e279021b0806c196614377a7a0174ae074a"
+  },
+  {
+    "source": "运营/调度运营端首页/assets/brand-navigation.svg",
+    "url": "/delivery-assets/ops-workbench-notifications/brand-navigation.svg",
+    "sha256": "5813c9277a34a76f5fe57424783251ae431a291de61e32a053ead2612b3a6268"
+  },
+  {
+    "source": "运营/调度运营端首页/assets/account-avatar.svg",
+    "url": "/delivery-assets/ops-home/account-avatar.svg",
+    "sha256": "c268b241bd555dbf339186251e2fbb5b80c7b582ab786eea74ac7bb8a8270e3d"
+  },
+  {
+    "source": "运营/调度运营端首页/assets/notification-bell.svg",
+    "url": "/delivery-assets/ops-workbench-notifications/notification-bell.svg",
+    "sha256": "d55aecc6de95411e93597affabeb0c0b0a0fe64b2928da943ce641d95cc5ed6d"
+  },
+  {
+    "source": "运营/调度运营端首页/assets/hero-background.png",
+    "url": "/delivery-assets/ops-home/hero-background.png",
+    "sha256": "35243fbc4fd51280cb67235fdb49a15de2fca1d3e06e6d2a076c3bc50fc817e9"
+  },
+  {
+    "source": "运营/调度运营端首页/assets/brand-cargo.svg",
+    "url": "/delivery-assets/ops-home/brand-cargo.svg",
+    "sha256": "df870adef74fccf698bf5bc42d08cf7755d32245cc680809ef0d6de15a539931"
+  },
+  {
+    "source": "运营/调度运营端首页/assets/pending-parcel.svg",
+    "url": "/delivery-assets/ops-home/pending-parcel.svg",
+    "sha256": "44108eb4226f69df21633658131bf12197f19ae61d190dd8d91384fad9def161"
+  },
+  {
+    "source": "运营/调度运营端首页/assets/pending-warning.svg",
+    "url": "/delivery-assets/ops-home/pending-warning.svg",
+    "sha256": "07035fde6850ea7374c5739634ff67e89fb5c6554052414b283746d0de946805"
+  },
+  {
+    "source": "运营/调度运营端首页/assets/entry-order.svg",
+    "url": "/delivery-assets/ops-home/entry-order.svg",
+    "sha256": "5d97993a8018e01af5372f24b434f77c1831e82b6eeb3833ff1e626311a13276"
+  },
+  {
+    "source": "运营/调度运营端首页/assets/entry-monitor.svg",
+    "url": "/delivery-assets/ops-home/entry-monitor.svg",
+    "sha256": "5e3d0047bd108cb6c1cecab5819b4bce9e5a5bff9956ae356600abdd4e08cb45"
+  },
+  {
+    "source": "运营/调度运营端首页/assets/entry-exception.svg",
+    "url": "/delivery-assets/ops-home/entry-exception.svg",
+    "sha256": "b8386cafdf9c4a0e0cb5723531eac9c14cdcae44480393f1d1000a4300abec54"
+  },
+  {
+    "source": "运营/调度运营端首页/assets/entry-preflight.svg",
+    "url": "/delivery-assets/ops-home/entry-preflight.svg",
+    "sha256": "b1e6986b9450d12a7f99deb865a6dcdc98db13942e9ce5530653c50fb10c69d4"
+  },
+  {
+    "source": "运营/调度运营端首页/assets/fonts/NotoSansSC-VF.ttf",
+    "url": "/delivery-assets/user-send-success/fonts/NotoSansSC-VF.ttf",
+    "sha256": "763146584cf0710223441356b4395e279021b0806c196614377a7a0174ae074a"
+  },
+  {
+    "source": "运营/运营工作台_导航统一/assets/brand-navigation.svg",
+    "url": "/delivery-assets/ops-workbench-notifications/brand-navigation.svg",
+    "sha256": "5813c9277a34a76f5fe57424783251ae431a291de61e32a053ead2612b3a6268"
+  },
+  {
+    "source": "运营/运营工作台_导航统一/assets/operator-avatar.png",
+    "url": "/delivery-assets/ops-workbench/operator-avatar.png",
+    "sha256": "37515924ff7f0e52442c29321631c1c91bfe8b9be532752e3d6de5b2d7e4c899"
+  },
+  {
+    "source": "运营/运营工作台_导航统一/assets/notification-bell.svg",
+    "url": "/delivery-assets/ops-workbench-notifications/notification-bell.svg",
+    "sha256": "d55aecc6de95411e93597affabeb0c0b0a0fe64b2928da943ce641d95cc5ed6d"
+  },
+  {
+    "source": "运营/运营工作台_导航统一/assets/refresh.svg",
+    "url": "/delivery-assets/ops-workbench/refresh.svg",
+    "sha256": "bcfd48c939c5ed6d34ff3a0bb9c96b48f776b167ec3406a1f1e5953e0e190b80"
+  },
+  {
+    "source": "运营/运营工作台_导航统一/assets/stat-orders.svg",
+    "url": "/delivery-assets/ops-workbench/stat-orders.svg",
+    "sha256": "0bbb640e13f18cd272538f78f97cfcd165d203cbe75af77850a6924734c650f3"
+  },
+  {
+    "source": "运营/运营工作台_导航统一/assets/stat-delivery.svg",
+    "url": "/delivery-assets/ops-workbench/stat-delivery.svg",
+    "sha256": "ab3677652ba3d828485e44e8899e3e08aebafe2fc1f667592f8f29bcbd68211f"
+  },
+  {
+    "source": "运营/运营工作台_导航统一/assets/stat-online.svg",
+    "url": "/delivery-assets/ops-workbench/stat-online.svg",
+    "sha256": "59cf4fefa0482eaec050ee088de7090e8eb6bce53cb7f06514b2efa92b530a02"
+  },
+  {
+    "source": "运营/运营工作台_导航统一/assets/stat-alert.svg",
+    "url": "/delivery-assets/ops-workbench/stat-alert.svg",
+    "sha256": "6f227d974c9ee7346d0c6d7c1e74cc73c9ce0aea05d891ef3a9b32f8c947d254"
+  },
+  {
+    "source": "运营/运营工作台_导航统一/assets/chevron-right.svg",
+    "url": "/delivery-assets/ops-workbench/chevron-right.svg",
+    "sha256": "cd1f9a7044a16b144946340e45e2e3a28bf46dc564a0242ef7b368ea8815f739"
+  },
+  {
+    "source": "运营/运营工作台_导航统一/assets/uav-01.svg",
+    "url": "/delivery-assets/ops-workbench/uav-01.svg",
+    "sha256": "92332497e1c1c753dea645e8012ebf6c652da75d5d07d064025c2ad28a4592f3"
+  },
+  {
+    "source": "运营/运营工作台_导航统一/assets/signal-connected.svg",
+    "url": "/delivery-assets/ops-workbench/signal-connected.svg",
+    "sha256": "7a80b577e260b65aa1ae24d996398f572793bbc3258ace8edbc6117faeb50e94"
+  },
+  {
+    "source": "运营/运营工作台_导航统一/assets/uav-02.svg",
+    "url": "/delivery-assets/ops-workbench/uav-02.svg",
+    "sha256": "f64d007452098210fb1eed28869ce906d5c989b992d12b83f3516b8905b82913"
+  },
+  {
+    "source": "运营/运营工作台_导航统一/assets/uav-03.svg",
+    "url": "/delivery-assets/ops-workbench/uav-03.svg",
+    "sha256": "c4a2dfa2d0e1f406d426df8fc730b5c27cc4bcb07cc3fe2540fc1cb87c3ca711"
+  },
+  {
+    "source": "运营/运营工作台_导航统一/assets/signal-disconnected.svg",
+    "url": "/delivery-assets/ops-workbench/signal-disconnected.svg",
+    "sha256": "d1d5bc85ba72d224e14b9e3b27a61226016ff5f841df621f327a611c48cc920b"
+  },
+  {
+    "source": "运营/运营工作台_导航统一/assets/legend-station.svg",
+    "url": "/delivery-assets/ops-workbench/map-station.svg",
+    "sha256": "0e42482eb3dcb2b0fa5f6ac73fa003ccc0bca0400c2c85b062dba2e6dc1d7550"
+  },
+  {
+    "source": "运营/运营工作台_导航统一/assets/legend-pin.svg",
+    "url": "/delivery-assets/ops-workbench/legend-pin.svg",
+    "sha256": "73f8119d6a512d578acbf2bce09268178cc0740f6c9c1716688b30895ad46fe1"
+  },
+  {
+    "source": "运营/运营工作台_导航统一/assets/legend-drone.svg",
+    "url": "/delivery-assets/ops-workbench/map-drone.svg",
+    "sha256": "6d745ae94b6080e4230a94f8a548a0323ad988aca1170ede5f7efd8b7cbd40a1"
+  },
+  {
+    "source": "运营/运营工作台_导航统一/assets/map-background.jpg",
+    "url": "/delivery-assets/ops-workbench/map-background.jpg",
+    "sha256": "c409513f2c7d40c93ccdf626f01817c1273f5c61034fb3b16ebc5370b11ef3ad"
+  },
+  {
+    "source": "运营/运营工作台_导航统一/assets/flight-routes.svg",
+    "url": "/delivery-assets/ops-workbench/flight-routes.svg",
+    "sha256": "a490e4d5cfe4a5046815a41ed959e9a78a22e20d3eed5b99972b24ec92710d53"
+  },
+  {
+    "source": "运营/运营工作台_导航统一/assets/map-station.svg",
+    "url": "/delivery-assets/ops-workbench/map-station.svg",
+    "sha256": "0e42482eb3dcb2b0fa5f6ac73fa003ccc0bca0400c2c85b062dba2e6dc1d7550"
+  },
+  {
+    "source": "运营/运营工作台_导航统一/assets/map-pin.svg",
+    "url": "/delivery-assets/ops-workbench/map-pin.svg",
+    "sha256": "71ed715005b669149bcfe9b519eb7d86e849d18a15e72c56c060caf656a49800"
+  },
+  {
+    "source": "运营/运营工作台_导航统一/assets/map-drone.svg",
+    "url": "/delivery-assets/ops-workbench/map-drone.svg",
+    "sha256": "6d745ae94b6080e4230a94f8a548a0323ad988aca1170ede5f7efd8b7cbd40a1"
+  },
+  {
+    "source": "运营/运营工作台_导航统一/assets/map-locate.svg",
+    "url": "/delivery-assets/ops-workbench/map-locate.svg",
+    "sha256": "17cbf5a8d7994a824b06acc299afac86bcf4e1c04394055229c57fa3ff035a81"
+  },
+  {
+    "source": "运营/运营工作台_导航统一/assets/event-takeoff.svg",
+    "url": "/delivery-assets/ops-workbench/event-takeoff.svg",
+    "sha256": "190bcb594289dd58e236b83959c193f0f62036a7a21800df6a12e9847c53a802"
+  },
+  {
+    "source": "运营/运营工作台_导航统一/assets/event-info.svg",
+    "url": "/delivery-assets/ops-workbench/event-info.svg",
+    "sha256": "8599d74bd9d103d9178882eeeaa61893838e939f228dc3dd94118e021134bc5f"
+  },
+  {
+    "source": "运营/运营工作台_导航统一/assets/event-alert.svg",
+    "url": "/delivery-assets/ops-workbench/event-alert.svg",
+    "sha256": "64902a0c5b3ec1989d628819cefb536715db2795f578606049043b6e36d0f9c4"
+  },
+  {
+    "source": "运营/运营工作台_导航统一/assets/event-delivered.svg",
+    "url": "/delivery-assets/ops-workbench/event-delivered.svg",
+    "sha256": "acbe928648f4e522a4ab26f94ed9deb6257a33eedf311945069c9cdae56e971d"
+  },
+  {
+    "source": "运营/运营工作台_导航统一/assets/event-check.svg",
+    "url": "/delivery-assets/ops-workbench/event-check.svg",
+    "sha256": "aa6da401722e967759ae235e15a3d2bc16198a5187e85ebd8e2c0c391d432ff8"
+  },
+  {
+    "source": "运营/运营工作台_导航统一/assets/fonts/NotoSansSC-VF.ttf",
+    "url": "/delivery-assets/user-send-success/fonts/NotoSansSC-VF.ttf",
+    "sha256": "763146584cf0710223441356b4395e279021b0806c196614377a7a0174ae074a"
+  },
+  {
+    "source": "运营/运营工作台_消息通知抽屉/assets/brand-navigation.svg",
+    "url": "/delivery-assets/ops-workbench-notifications/brand-navigation.svg",
+    "sha256": "5813c9277a34a76f5fe57424783251ae431a291de61e32a053ead2612b3a6268"
+  },
+  {
+    "source": "运营/运营工作台_消息通知抽屉/assets/operator-avatar.png",
+    "url": "/delivery-assets/ops-workbench-notifications/operator-avatar.png",
+    "sha256": "353df005a54e34e1273822c7f43c86475819bacd2ba515fc6dd3095e1b094181"
+  },
+  {
+    "source": "运营/运营工作台_消息通知抽屉/assets/notification-bell.svg",
+    "url": "/delivery-assets/ops-workbench-notifications/notification-bell.svg",
+    "sha256": "d55aecc6de95411e93597affabeb0c0b0a0fe64b2928da943ce641d95cc5ed6d"
+  },
+  {
+    "source": "运营/运营工作台_消息通知抽屉/assets/stat-orders.svg",
+    "url": "/delivery-assets/ops-workbench-notifications/stat-orders.svg",
+    "sha256": "be98879983b6be2c7d1bb924cdb8aae4325ddccdf12502ae1a31e6b952b3ca35"
+  },
+  {
+    "source": "运营/运营工作台_消息通知抽屉/assets/stat-delivery.svg",
+    "url": "/delivery-assets/ops-workbench-notifications/stat-delivery.svg",
+    "sha256": "9d3256bd5ed5bb841adcd7f008aca8193193f9cb60fa513ff432fb3fc9679ebf"
+  },
+  {
+    "source": "运营/运营工作台_消息通知抽屉/assets/stat-online.svg",
+    "url": "/delivery-assets/ops-workbench-notifications/stat-online.svg",
+    "sha256": "7b2fe940179dd5d1effae144020c4dc7f20b212aa9feb077a96b0751674c2e5e"
+  },
+  {
+    "source": "运营/运营工作台_消息通知抽屉/assets/stat-alert.svg",
+    "url": "/delivery-assets/ops-workbench-notifications/stat-alert.svg",
+    "sha256": "28b5fc3df05ae54801ab11050b9de0a98c07f122e49f49aa49a168b031fe415c"
+  },
+  {
+    "source": "运营/运营工作台_消息通知抽屉/assets/chevron-right.svg",
+    "url": "/delivery-assets/ops-workbench-notifications/chevron-right.svg",
+    "sha256": "2504413f3e68bbad2ba7cc4ab6bc67c7b70d4edb3d2f6c8bf97e1fe0bbfe1019"
+  },
+  {
+    "source": "运营/运营工作台_消息通知抽屉/assets/drone-device.png",
+    "url": "/delivery-assets/ops-workbench-notifications/drone-device.png",
+    "sha256": "d08691cb004bc32d7f6c72c5cb6f28af8aa26383a4f1c77b5fb02d6b9cc9093c"
+  },
+  {
+    "source": "运营/运营工作台_消息通知抽屉/assets/uav-offline.svg",
+    "url": "/delivery-assets/ops-workbench-notifications/uav-offline.svg",
+    "sha256": "6e8406e58e181c870ec69ac72611800b80ab628456a867c654bfee00dc8408d0"
+  },
+  {
+    "source": "运营/运营工作台_消息通知抽屉/assets/legend-station.svg",
+    "url": "/delivery-assets/ops-workbench-notifications/map-station.svg",
+    "sha256": "12fb96ff5c0d039f32cae8bf43994cbea35700d536c193e13b42b7c1eba80f39"
+  },
+  {
+    "source": "运营/运营工作台_消息通知抽屉/assets/legend-pin.svg",
+    "url": "/delivery-assets/ops-workbench-notifications/legend-pin.svg",
+    "sha256": "d36d1175d4a5b90776f002725b6f1981d90b674d8c200100f696cc6c92354d65"
+  },
+  {
+    "source": "运营/运营工作台_消息通知抽屉/assets/legend-drone.svg",
+    "url": "/delivery-assets/ops-workbench-notifications/map-drone.svg",
+    "sha256": "7c30a090e958f3c8731fb3fbee5b5662caa9e6ed4f0f59a381d829df04c2f859"
+  },
+  {
+    "source": "运营/运营工作台_消息通知抽屉/assets/map-background.png",
+    "url": "/delivery-assets/ops-workbench-notifications/map-background.png",
+    "sha256": "c9c778a6bedb9b75f17f2c9f3daf8c9c78315b27406bc46657afb87e866829ed"
+  },
+  {
+    "source": "运营/运营工作台_消息通知抽屉/assets/flight-routes.svg",
+    "url": "/delivery-assets/ops-workbench-notifications/flight-routes.svg",
+    "sha256": "967cf07f81500287da991f82fe9c289623dc850db7a61b8d67c149b1ac36727f"
+  },
+  {
+    "source": "运营/运营工作台_消息通知抽屉/assets/map-station.svg",
+    "url": "/delivery-assets/ops-workbench-notifications/map-station.svg",
+    "sha256": "12fb96ff5c0d039f32cae8bf43994cbea35700d536c193e13b42b7c1eba80f39"
+  },
+  {
+    "source": "运营/运营工作台_消息通知抽屉/assets/map-pin.svg",
+    "url": "/delivery-assets/ops-workbench-notifications/map-pin.svg",
+    "sha256": "c021bc83accfdd683659cf1695309278c68bbb79012758b92b1dc0fee9855c8c"
+  },
+  {
+    "source": "运营/运营工作台_消息通知抽屉/assets/map-drone.svg",
+    "url": "/delivery-assets/ops-workbench-notifications/map-drone.svg",
+    "sha256": "7c30a090e958f3c8731fb3fbee5b5662caa9e6ed4f0f59a381d829df04c2f859"
+  },
+  {
+    "source": "运营/运营工作台_消息通知抽屉/assets/plus.svg",
+    "url": "/delivery-assets/ops-workbench-notifications/plus.svg",
+    "sha256": "e4ad17f33df5370eff65748ba58bf00fe537cbb5bce9b630761ea2a73f69a9be"
+  },
+  {
+    "source": "运营/运营工作台_消息通知抽屉/assets/minus.svg",
+    "url": "/delivery-assets/ops-workbench-notifications/minus.svg",
+    "sha256": "22f7039e59a553a77abe53fdd0eedbb8adf8bd0547dfb245a0ec6dd892c0612e"
+  },
+  {
+    "source": "运营/运营工作台_消息通知抽屉/assets/map-locate.svg",
+    "url": "/delivery-assets/ops-workbench-notifications/map-locate.svg",
+    "sha256": "22a1e2ac0debe2f70ec344d5f4b1e1caa6de585ceb79b7f844ac98e6de4b1a94"
+  },
+  {
+    "source": "运营/运营工作台_消息通知抽屉/assets/event-takeoff.svg",
+    "url": "/delivery-assets/ops-workbench-notifications/event-takeoff.svg",
+    "sha256": "bd48d533f7fab3b8fcfc7ec820b5db0b34d65a36977a4bea2aa43c22ada3db04"
+  },
+  {
+    "source": "运营/运营工作台_消息通知抽屉/assets/event-info.svg",
+    "url": "/delivery-assets/ops-workbench-notifications/event-info.svg",
+    "sha256": "db60ca727f34f346f202ef138f1bc5a9306e578a30a727303d92137f45f2f731"
+  },
+  {
+    "source": "运营/运营工作台_消息通知抽屉/assets/event-alert.svg",
+    "url": "/delivery-assets/ops-workbench-notifications/event-alert.svg",
+    "sha256": "eb496dfb74f73b0be40ab22e2900ef9d2ad5b94c8fc5a5bc874a84b47a6ab146"
+  },
+  {
+    "source": "运营/运营工作台_消息通知抽屉/assets/event-delivered.svg",
+    "url": "/delivery-assets/ops-workbench-notifications/event-delivered.svg",
+    "sha256": "25af8fb4443685afcd39c9e622ac34d6778bd83ea01c9dd5226ea794686917f9"
+  },
+  {
+    "source": "运营/运营工作台_消息通知抽屉/assets/event-check.svg",
+    "url": "/delivery-assets/ops-workbench-notifications/event-check.svg",
+    "sha256": "75a5660b21392c86b5ff405fc8e9174730f27ee03e0bff459c5c8ecd72e0d207"
+  },
+  {
+    "source": "运营/运营工作台_消息通知抽屉/assets/close.svg",
+    "url": "/delivery-assets/ops-workbench-notifications/close.svg",
+    "sha256": "cece441427bab9febe2fb75c6a1a3267a939768257c2108afecb9d55306ccf38"
+  },
+  {
+    "source": "运营/运营工作台_消息通知抽屉/assets/notice-warning.svg",
+    "url": "/delivery-assets/ops-workbench-notifications/notice-warning.svg",
+    "sha256": "a0c1dcd29771b600cb453ca9e24fdc72a93dbfce6a485e1c98bd17c57621b4d6"
+  },
+  {
+    "source": "运营/运营工作台_消息通知抽屉/assets/notice-order.svg",
+    "url": "/delivery-assets/ops-workbench-notifications/notice-order.svg",
+    "sha256": "7f8a2e8b3c28d94f6e7121369475260ec5e910026949795bdd6a1e1d6a134c20"
+  },
+  {
+    "source": "运营/运营工作台_消息通知抽屉/assets/notice-pin.svg",
+    "url": "/delivery-assets/ops-workbench-notifications/notice-pin.svg",
+    "sha256": "c792756751758cce86aa235e29c9051080e24cb8a39a442ec22c0795ca5f2ae4"
+  },
+  {
+    "source": "运营/运营工作台_消息通知抽屉/assets/notice-heart.svg",
+    "url": "/delivery-assets/ops-workbench-notifications/notice-heart.svg",
+    "sha256": "900fbf4c6e67ac9596f95264d8bf3f08938a48d22f5286b746d7fbd05cced90e"
+  },
+  {
+    "source": "运营/运营工作台_消息通知抽屉/assets/notice-mission.svg",
+    "url": "/delivery-assets/ops-workbench-notifications/notice-mission.svg",
+    "sha256": "3826cdec007ab69915580ca4e7de806a5724865888092c18b2fcb1eedbfab7b8"
+  },
+  {
+    "source": "运营/运营工作台_消息通知抽屉/assets/notice-complete.svg",
+    "url": "/delivery-assets/ops-workbench-notifications/notice-complete.svg",
+    "sha256": "7cbf2f193bcdefddd104146a239b8b9926ae56cd00b8d342e9a7f541ea7eb11a"
+  },
+  {
+    "source": "运营/运营工作台_消息通知抽屉/assets/settings.svg",
+    "url": "/delivery-assets/ops-workbench-notifications/settings.svg",
+    "sha256": "c4c2e9e1936b446219683b603e066c3129aff3a15f7d7dfcf5bef18f51076c70"
+  },
+  {
+    "source": "运营/运营工作台_消息通知抽屉/assets/fonts/NotoSansSC-VF.ttf",
+    "url": "/delivery-assets/user-send-success/fonts/NotoSansSC-VF.ttf",
+    "sha256": "763146584cf0710223441356b4395e279021b0806c196614377a7a0174ae074a"
+  }
+]

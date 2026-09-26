@@ -1,0 +1,106 @@
+[
+  {
+    "id": "brand-navigation",
+    "svg": "brand-navigation.svg",
+    "png": "brand-navigation.png",
+    "pngSize": [1272, 384],
+    "transparent": true,
+    "source": "从已确认 Logo 复用原有路径与颜色，移除标语、调整组合位置"
+  },
+  {
+    "id": "brand-cargo",
+    "svg": "brand-cargo.svg",
+    "png": "brand-cargo.png",
+    "pngSize": [288, 248],
+    "transparent": true,
+    "source": "从已确认 Logo 复用原有路径与颜色，移除标语、调整组合位置"
+  },
+  {
+    "id": "entry-order",
+    "svg": "entry-order.svg",
+    "png": "entry-order.png",
+    "pngSize": [1080, 960],
+    "transparent": true,
+    "source": "按调度运营端首页参考图可见轮廓重绘，真实路径与渐变，无嵌入位图"
+  },
+  {
+    "id": "entry-monitor",
+    "svg": "entry-monitor.svg",
+    "png": "entry-monitor.png",
+    "pngSize": [1080, 960],
+    "transparent": true,
+    "source": "按调度运营端首页参考图可见轮廓重绘，真实路径与渐变，无嵌入位图"
+  },
+  {
+    "id": "entry-exception",
+    "svg": "entry-exception.svg",
+    "png": "entry-exception.png",
+    "pngSize": [1080, 960],
+    "transparent": true,
+    "source": "按调度运营端首页参考图可见轮廓重绘，真实路径与渐变，无嵌入位图"
+  },
+  {
+    "id": "entry-preflight",
+    "svg": "entry-preflight.svg",
+    "png": "entry-preflight.png",
+    "pngSize": [1080, 960],
+    "transparent": true,
+    "source": "按调度运营端首页参考图可见轮廓重绘，真实路径与渐变，无嵌入位图"
+  },
+  {
+    "id": "account-avatar",
+    "svg": "account-avatar.svg",
+    "png": "account-avatar.png",
+    "pngSize": [288, 288],
+    "transparent": true,
+    "source": "按调度运营端首页参考图可见轮廓重绘，真实路径与渐变，无嵌入位图"
+  },
+  {
+    "id": "notification-bell",
+    "svg": "notification-bell.svg",
+    "png": "notification-bell.png",
+    "pngSize": [288, 288],
+    "transparent": true,
+    "source": "按调度运营端首页参考图可见轮廓重绘，真实路径与渐变，无嵌入位图"
+  },
+  {
+    "id": "pending-parcel",
+    "svg": "pending-parcel.svg",
+    "png": "pending-parcel.png",
+    "pngSize": [288, 288],
+    "transparent": true,
+    "source": "按调度运营端首页参考图可见轮廓重绘，真实路径与渐变，无嵌入位图"
+  },
+  {
+    "id": "pending-warning",
+    "svg": "pending-warning.svg",
+    "png": "pending-warning.png",
+    "pngSize": [288, 288],
+    "transparent": true,
+    "source": "按调度运营端首页参考图可见轮廓重绘，真实路径与渐变，无嵌入位图"
+  },
+  {
+    "id": "hero-background",
+    "png": "hero-background.png",
+    "size": [1575, 998],
+    "source": "export/首页/背景图_运营端首页.png，文件原样复制"
+  },
+  {
+    "id": "brand-logo",
+    "svg": "brand-logo.svg",
+    "png": "brand-logo.png",
+    "source": "dashboard-recreation/assets/brand-logo.svg，已确认完整 Logo 原样复用"
+  },
+  {
+    "id": "brand-mark",
+    "svg": "brand-mark.svg",
+    "png": "brand-mark.png",
+    "source": "dashboard-recreation/assets/brand-mark.svg，已确认品牌标记原样复用"
+  },
+  {
+    "id": "font",
+    "file": "fonts/NotoSansSC-VF.ttf",
+    "license": "fonts/OFL.txt",
+    "source": "复用已交付页面的本地 Noto Sans SC"
+  }
+]

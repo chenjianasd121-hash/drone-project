@@ -1,0 +1,5 @@
+cloudwing:
+  registration-enabled: ${CLOUDWING_REGISTRATION_ENABLED:true}
+  operator-registration-invite-code: ${CLOUDWING_OPERATOR_REGISTRATION_INVITE_CODE:1234}
+  # Local IDE/CLI starts use the requested fixed code; explicit environment overrides still win.
+  development-sms-code-enabled: ${CLOUDWING_DEVELOPMENT_SMS_CODE_ENABLED:true}

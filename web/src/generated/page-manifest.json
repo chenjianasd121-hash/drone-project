@@ -1,0 +1,378 @@
+[
+  {
+    "id": "overview",
+    "relative": "系统管理总览_导航展开版/系统管理总览_导航展开版.html",
+    "theme": "d0bfefe324",
+    "component": "Overview",
+    "file": "src/views/admin/pages/Overview.vue"
+  },
+  {
+    "id": "users",
+    "relative": "普通用户管理/普通用户管理/index.html",
+    "theme": "a73a3f90e6",
+    "component": "Users",
+    "file": "src/views/admin/pages/Users.vue"
+  },
+  {
+    "id": "operators",
+    "relative": "调度运营/调度运营管理/index.html",
+    "theme": "1cf18e077b",
+    "component": "Operators",
+    "file": "src/views/admin/pages/Operators.vue"
+  },
+  {
+    "id": "applications",
+    "relative": "调度运营/调度运营注册申请/index.html",
+    "theme": "1cf18e077b",
+    "component": "Applications",
+    "file": "src/views/admin/pages/Applications.vue"
+  },
+  {
+    "id": "roles",
+    "relative": "角色权限管理主页面/index.html",
+    "theme": "18ec11f4a8",
+    "component": "Roles",
+    "file": "src/views/admin/pages/Roles.vue"
+  },
+  {
+    "id": "drones",
+    "relative": "无人机设备管理/无人机设备管理主页面/index.html",
+    "theme": "371d0fafb1",
+    "component": "Drones",
+    "file": "src/views/admin/pages/Drones.vue"
+  },
+  {
+    "id": "agents",
+    "relative": "Agent管理/Agent管理主页面/index.html",
+    "theme": "15a7671f56",
+    "component": "Agents",
+    "file": "src/views/admin/pages/Agents.vue"
+  },
+  {
+    "id": "agent-health",
+    "relative": "Agent管理/Agent连接与服务健康检查页/index.html",
+    "theme": "15a7671f56",
+    "component": "AgentHealth",
+    "file": "src/views/admin/pages/AgentHealth.vue"
+  },
+  {
+    "id": "stations",
+    "relative": "配送站管理/配送站管理主页面/index.html",
+    "theme": "893bd834db",
+    "component": "Stations",
+    "file": "src/views/admin/pages/Stations.vue"
+  },
+  {
+    "id": "nodes",
+    "relative": "收货节点管理/收货节点管理主页面/index.html",
+    "theme": "15a4c80c2f",
+    "component": "Nodes",
+    "file": "src/views/admin/pages/Nodes.vue"
+  },
+  {
+    "id": "node-inspection",
+    "relative": "收货节点管理/节点现场检查与启用页/index.html",
+    "theme": "15a4c80c2f",
+    "component": "NodeInspection",
+    "file": "src/views/admin/pages/NodeInspection.vue"
+  },
+  {
+    "id": "missions",
+    "relative": "Mission管理主页面/Mission管理主页面.html",
+    "theme": "781317a3a3",
+    "component": "Missions",
+    "file": "src/views/admin/pages/Missions.vue"
+  },
+  {
+    "id": "logs",
+    "relative": "系统日志主页面/index.html",
+    "theme": "bb273944de",
+    "component": "Logs",
+    "file": "src/views/admin/pages/Logs.vue"
+  },
+  {
+    "id": "settings-basic",
+    "relative": "系统设置/系统设置主页面_基础信息/index.html",
+    "theme": "4b36146972",
+    "component": "SettingsBasic",
+    "file": "src/views/admin/pages/SettingsBasic.vue"
+  },
+  {
+    "id": "settings-delivery",
+    "relative": "系统设置/系统设置_配送业务规则_无弹窗/index.html",
+    "theme": "17949b2f8c",
+    "component": "SettingsDelivery",
+    "file": "src/views/admin/pages/SettingsDelivery.vue"
+  },
+  {
+    "id": "settings-notifications",
+    "relative": "系统设置/系统设置_通知设置页/index.html",
+    "theme": "4b36146972",
+    "component": "SettingsNotifications",
+    "file": "src/views/admin/pages/SettingsNotifications.vue"
+  },
+  {
+    "id": "settings-security",
+    "relative": "系统设置/系统设置_账号安全页/index.html",
+    "theme": "4b36146972",
+    "component": "SettingsSecurity",
+    "file": "src/views/admin/pages/SettingsSecurity.vue"
+  },
+  {
+    "id": "settings-data",
+    "relative": "系统设置/系统设置_日志与数据/index.html",
+    "theme": "17949b2f8c",
+    "component": "SettingsData",
+    "file": "src/views/admin/pages/SettingsData.vue"
+  },
+  {
+    "id": "settings-status",
+    "relative": "系统设置/系统设置_系统状态_统一布局版/index.html",
+    "theme": "4b36146972",
+    "component": "SettingsStatus",
+    "file": "src/views/admin/pages/SettingsStatus.vue"
+  },
+  {
+    "id": "login",
+    "relative": "管理员登录页面/index.html",
+    "theme": "f8f787a6f9",
+    "component": "Login",
+    "file": "src/views/admin/../auth/Login.vue"
+  },
+  {
+    "id": "user-create",
+    "parent": "users",
+    "next": "user-created",
+    "relative": "普通用户管理/普通用户管理_新建用户弹窗/index.html",
+    "theme": "a73a3f90e6",
+    "component": "UserCreate",
+    "file": "src/views/admin/dialogs/UserCreate.vue"
+  },
+  {
+    "id": "user-created",
+    "parent": "users",
+    "relative": "普通用户管理/普通用户管理_账号创建成功弹窗/index.html",
+    "theme": "a73a3f90e6",
+    "component": "UserCreated",
+    "file": "src/views/admin/dialogs/UserCreated.vue"
+  },
+  {
+    "id": "user-disable",
+    "parent": "users",
+    "next": "user-disabled",
+    "relative": "普通用户管理/停用确认弹窗/index.html",
+    "theme": "a73a3f90e6",
+    "component": "UserDisable",
+    "file": "src/views/admin/dialogs/UserDisable.vue"
+  },
+  {
+    "id": "user-disabled",
+    "parent": "users",
+    "relative": "普通用户管理/普通用户管理_停用成功弹窗/index.html",
+    "theme": "a73a3f90e6",
+    "component": "UserDisabled",
+    "file": "src/views/admin/dialogs/UserDisabled.vue"
+  },
+  {
+    "id": "user-enable",
+    "parent": "users",
+    "next": "user-enabled",
+    "relative": "普通用户管理/普通用户管理_重新启用确认弹窗/index.html",
+    "theme": "a73a3f90e6",
+    "component": "UserEnable",
+    "file": "src/views/admin/dialogs/UserEnable.vue"
+  },
+  {
+    "id": "user-enabled",
+    "parent": "users",
+    "relative": "普通用户管理/普通用户管理_重新启用成功弹窗/index.html",
+    "theme": "a73a3f90e6",
+    "component": "UserEnabled",
+    "file": "src/views/admin/dialogs/UserEnabled.vue"
+  },
+  {
+    "id": "drone-create",
+    "parent": "drones",
+    "next": "drone-created",
+    "relative": "无人机设备管理/无人机设备管理_新增无人机弹窗/index.html",
+    "theme": "371d0fafb1",
+    "component": "DroneCreate",
+    "file": "src/views/admin/dialogs/DroneCreate.vue"
+  },
+  {
+    "id": "drone-created",
+    "parent": "drones",
+    "relative": "无人机设备管理/无人机设备管理_登记成功弹窗/index.html",
+    "theme": "371d0fafb1",
+    "component": "DroneCreated",
+    "file": "src/views/admin/dialogs/DroneCreated.vue"
+  },
+  {
+    "id": "drone-disable",
+    "parent": "drones",
+    "next": "drone-disabled",
+    "relative": "无人机设备管理/无人机设备管理_停用确认弹窗/index.html",
+    "theme": "371d0fafb1",
+    "component": "DroneDisable",
+    "file": "src/views/admin/dialogs/DroneDisable.vue"
+  },
+  {
+    "id": "drone-disabled",
+    "parent": "drones",
+    "relative": "无人机设备管理/无人机设备管理_停用成功弹窗/index.html",
+    "theme": "371d0fafb1",
+    "component": "DroneDisabled",
+    "file": "src/views/admin/dialogs/DroneDisabled.vue"
+  },
+  {
+    "id": "drone-enable",
+    "parent": "drones",
+    "next": "drone-enabled",
+    "relative": "无人机设备管理/无人机设备管理_重新启用确认弹窗/index.html",
+    "theme": "371d0fafb1",
+    "component": "DroneEnable",
+    "file": "src/views/admin/dialogs/DroneEnable.vue"
+  },
+  {
+    "id": "drone-enabled",
+    "parent": "drones",
+    "relative": "无人机设备管理/无人机设备管理_重新启用成功弹窗/index.html",
+    "theme": "371d0fafb1",
+    "component": "DroneEnabled",
+    "file": "src/views/admin/dialogs/DroneEnabled.vue"
+  },
+  {
+    "id": "agent-create",
+    "parent": "agents",
+    "next": "agent-created",
+    "relative": "Agent管理/注册Agent弹窗/index.html",
+    "theme": "15a7671f56",
+    "component": "AgentCreate",
+    "file": "src/views/admin/dialogs/AgentCreate.vue"
+  },
+  {
+    "id": "agent-created",
+    "parent": "agents",
+    "relative": "Agent管理/注册成功弹窗/index.html",
+    "theme": "15a7671f56",
+    "component": "AgentCreated",
+    "file": "src/views/admin/dialogs/AgentCreated.vue"
+  },
+  {
+    "id": "agent-restored",
+    "parent": "agent-health",
+    "relative": "Agent管理/恢复业务可用弹窗/index.html",
+    "theme": "15a7671f56",
+    "component": "AgentRestored",
+    "file": "src/views/admin/dialogs/AgentRestored.vue"
+  },
+  {
+    "id": "node-create",
+    "parent": "nodes",
+    "next": "node-created",
+    "relative": "收货节点管理/收货节点管理_新增收货节点弹窗/index.html",
+    "theme": "15a4c80c2f",
+    "component": "NodeCreate",
+    "file": "src/views/admin/dialogs/NodeCreate.vue"
+  },
+  {
+    "id": "node-created",
+    "parent": "nodes",
+    "relative": "收货节点管理/收货节点管理_创建成功弹窗/index.html",
+    "theme": "15a4c80c2f",
+    "component": "NodeCreated",
+    "file": "src/views/admin/dialogs/NodeCreated.vue"
+  },
+  {
+    "id": "node-enabled",
+    "parent": "node-inspection",
+    "relative": "收货节点管理/节点现场检查_启用成功弹窗/index.html",
+    "theme": "15a4c80c2f",
+    "component": "NodeEnabled",
+    "file": "src/views/admin/dialogs/NodeEnabled.vue"
+  },
+  {
+    "id": "application-review",
+    "parent": "applications",
+    "relative": "调度运营/注册申请审核抽屉/index.html",
+    "theme": "6609a2a9c4",
+    "component": "ApplicationReview",
+    "file": "src/views/admin/dialogs/ApplicationReview.vue"
+  },
+  {
+    "id": "delivery-confirm",
+    "parent": "settings-delivery",
+    "next": "delivery-saved",
+    "relative": "系统设置/配送业务规则_保存确认弹窗/index.html",
+    "theme": "17949b2f8c",
+    "component": "DeliveryConfirm",
+    "file": "src/views/admin/dialogs/DeliveryConfirm.vue"
+  },
+  {
+    "id": "delivery-saved",
+    "parent": "settings-delivery",
+    "relative": "配送业务规则_保存成功弹窗/index.html",
+    "theme": "fe12fdfb49",
+    "component": "DeliverySaved",
+    "file": "src/views/admin/dialogs/DeliverySaved.vue"
+  },
+  {
+    "id": "notifications-confirm",
+    "parent": "settings-notifications",
+    "next": "notifications-saved",
+    "relative": "系统设置/通知设置_保存确认弹窗/index.html",
+    "theme": "17949b2f8c",
+    "component": "NotificationsConfirm",
+    "file": "src/views/admin/dialogs/NotificationsConfirm.vue"
+  },
+  {
+    "id": "notifications-saved",
+    "parent": "settings-notifications",
+    "relative": "系统设置/通知设置_保存成功弹窗/index.html",
+    "theme": "17949b2f8c",
+    "component": "NotificationsSaved",
+    "file": "src/views/admin/dialogs/NotificationsSaved.vue"
+  },
+  {
+    "id": "security-confirm",
+    "parent": "settings-security",
+    "next": "security-saved",
+    "relative": "系统设置/账号安全_保存确认弹窗/index.html",
+    "theme": "4b36146972",
+    "component": "SecurityConfirm",
+    "file": "src/views/admin/dialogs/SecurityConfirm.vue"
+  },
+  {
+    "id": "security-saved",
+    "parent": "settings-security",
+    "relative": "系统设置/账号安全_保存成功弹窗/index.html",
+    "theme": "4b36146972",
+    "component": "SecuritySaved",
+    "file": "src/views/admin/dialogs/SecuritySaved.vue"
+  },
+  {
+    "id": "data-confirm",
+    "parent": "settings-data",
+    "next": "data-saved",
+    "relative": "系统设置/系统设置_日志与数据_保存确认弹窗/index.html",
+    "theme": "17949b2f8c",
+    "component": "DataConfirm",
+    "file": "src/views/admin/dialogs/DataConfirm.vue"
+  },
+  {
+    "id": "data-saved",
+    "parent": "settings-data",
+    "relative": "系统设置/系统设置_日志与数据_保存成功弹窗/index.html",
+    "theme": "17949b2f8c",
+    "component": "DataSaved",
+    "file": "src/views/admin/dialogs/DataSaved.vue"
+  },
+  {
+    "id": "station-created",
+    "parent": "stations",
+    "relative": "配送站管理/配送站管理_创建成功弹窗/index.html",
+    "theme": "893bd834db",
+    "component": "StationCreated",
+    "file": "src/views/admin/dialogs/StationCreated.vue"
+  }
+]

@@ -1,0 +1,142 @@
+/* Shared sizing follows the send page (user) and workbench (operator). */
+html:where([data-app-surface='delivery']),
+:where(html[data-app-surface='delivery']) body,
+:where(html[data-app-surface='delivery']) #app {
+  min-width: 320px;
+}
+:where(html[data-app-surface='delivery'])
+  :is([data-fidelity^='user-'], [data-fidelity='about'], .send-parcel-page) {
+  --workspace-gutter: 3.5vw;
+  --workspace-header-height: 102px;
+}
+:where(html[data-app-surface='delivery']) [data-fidelity^='ops-'] {
+  --workspace-gutter: 2.412698vw;
+  --workspace-header-height: 102px;
+}
+:where(html[data-app-surface='delivery']) [data-fidelity].fidelity-page {
+  --gutter: var(--workspace-gutter);
+  --gutter-left: var(--workspace-gutter);
+  --gutter-right: var(--workspace-gutter);
+  --page-left: var(--workspace-gutter);
+  --header-height: var(--workspace-header-height);
+}
+:where(html[data-app-surface='delivery']) [data-fidelity].fidelity-page > main,
+:where(html[data-app-surface='delivery']) .send-parcel-page > main.page-shell {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 26px var(--workspace-gutter) 42px;
+  min-height: calc(100svh - var(--workspace-header-height));
+}
+:where(html[data-app-surface='delivery']) .send-parcel-page > main .page-layout,
+:where(html[data-app-surface='delivery']) [data-fidelity='user-error'].fidelity-page > main .page-layout {
+  margin: 0;
+}
+:where(html[data-app-surface='delivery']) [data-fidelity='user-success'].fidelity-page .success-card {
+  margin: 0;
+}
+:where(html[data-app-surface='delivery']) :is([data-fidelity^='user-'], .send-parcel-page) main h1 {
+  font-size: 37px;
+  line-height: 1.4;
+  letter-spacing: 0;
+}
+:where(html[data-app-surface='delivery'])
+  :is([data-fidelity='user-orders'], [data-fidelity='user-logout']).fidelity-page
+  main {
+  padding: 0;
+}
+:where(html[data-app-surface='delivery'])
+  :is([data-fidelity='user-orders'], [data-fidelity='user-logout']).fidelity-page
+  :is(.page-banner, .filter-bar, .orders) {
+  padding-inline: var(--workspace-gutter);
+}
+:where(html[data-app-surface='delivery'])
+  :is([data-fidelity='user-profile'], [data-fidelity='user-notifications']).fidelity-page
+  .account-layout {
+  grid-template-columns: 276px minmax(0, 1fr);
+  gap: 24px;
+}
+:where(html[data-app-surface='delivery']) [data-fidelity^='ops-'].fidelity-page > main {
+  padding-top: 0;
+}
+:where(html[data-app-surface='delivery']) [data-fidelity^='ops-'].fidelity-page main h1 {
+  font-size: 31px;
+  line-height: 1.5;
+  letter-spacing: 0;
+}
+:where(html[data-app-surface='delivery'])
+  [data-fidelity='ops-orders'].fidelity-page
+  :is(.workspace, .action-bar, .page-heading) {
+  margin-inline: 0;
+}
+:where(html[data-app-surface='delivery']) [data-fidelity='ops-order-confirm'].fidelity-page > .action-bar {
+  margin-inline: var(--workspace-gutter);
+}
+:where(html[data-app-surface='delivery'])
+  [data-fidelity^='ops-'].fidelity-page
+  main
+  > :is(.page-heading, .page-header) {
+  min-height: 73px;
+  margin-block: 0;
+  padding-block: 12px;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px 20px;
+}
+:where(html[data-app-surface='delivery'])
+  [data-fidelity='ops-notifications'].fidelity-page
+  .notifications-drawer,
+:where(html[data-app-surface='delivery']) [data-fidelity='user-node'].fidelity-page .node-drawer {
+  top: var(--workspace-header-height);
+  height: calc(100dvh - var(--workspace-header-height));
+  max-height: calc(100dvh - var(--workspace-header-height));
+}
+/* Public feature bands retain their full-bleed artwork. */
+:where(html[data-app-surface='delivery'])
+  :is([data-fidelity='about'], [data-fidelity='home-send-login']).fidelity-page
+  > main {
+  padding: 0;
+}
+:where(html[data-app-surface='delivery']) [data-fidelity='about'].fidelity-page {
+  --workspace-gutter: 3.5vw;
+}
+:where(html[data-app-surface='delivery']) [data-fidelity='ops-home'].fidelity-page main h1 {
+  font-size: 52px;
+}
+@media (max-width: 1450px) {
+  :where(html[data-app-surface='delivery'])
+    :is([data-fidelity^='user-'], [data-fidelity='about'], .send-parcel-page) {
+    --workspace-gutter: 3vw;
+  }
+}
+@media (max-width: 900px) {
+  :where(html[data-app-surface='delivery'])
+    :is([data-fidelity='user-profile'], [data-fidelity='user-notifications']).fidelity-page
+    .account-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 650px) {
+  :where(html[data-app-surface='delivery']) :is([data-fidelity], .send-parcel-page) {
+    --workspace-gutter: 16px;
+  }
+  :where(html[data-app-surface='delivery']) [data-fidelity].fidelity-page > main,
+  :where(html[data-app-surface='delivery']) .send-parcel-page > main.page-shell {
+    padding-block: 20px 28px;
+  }
+  :where(html[data-app-surface='delivery']) :is([data-fidelity^='user-'], .send-parcel-page) main h1 {
+    font-size: 28px;
+  }
+  :where(html[data-app-surface='delivery']) [data-fidelity^='ops-'].fidelity-page main h1 {
+    font-size: 27px;
+  }
+  :where(html[data-app-surface='delivery']) [data-fidelity='ops-home'].fidelity-page main h1 {
+    font-size: 32px;
+  }
+  :where(html[data-app-surface='delivery'])
+    :is([data-fidelity='about'], [data-fidelity='home-send-login']).fidelity-page
+    > main {
+    padding: 0;
+  }
+}

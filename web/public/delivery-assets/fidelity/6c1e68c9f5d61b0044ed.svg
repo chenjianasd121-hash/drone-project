@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="132" height="136" viewBox="0 0 132 136" role="img" aria-labelledby="title">
+  <title id="title">橙色订单定位标记</title>
+  <defs>
+    <radialGradient id="disc" cx="48%" cy="38%" r="78%"><stop stop-color="#fcebe3"/><stop offset=".65" stop-color="#fbe7de"/><stop offset="1" stop-color="#fadfd2"/></radialGradient>
+    <linearGradient id="pin" x1=".24" y1="0" x2=".73" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#ff5c18"/><stop offset=".28" stop-color="#ff3a04"/><stop offset=".71" stop-color="#ef2d00"/><stop offset="1" stop-color="#fa4107"/></linearGradient>
+    <radialGradient id="face" cx="40%" cy="29%" r="67%"><stop stop-color="#ff9b46" stop-opacity=".72"/><stop offset=".55" stop-color="#ff550b" stop-opacity=".2"/><stop offset="1" stop-color="#e62500" stop-opacity="0"/></radialGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffcf9a"/><stop offset=".42" stop-color="#ff6f2b"/><stop offset="1" stop-color="#e72c00"/></linearGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fffefd"/><stop offset=".68" stop-color="#fff8ed"/><stop offset="1" stop-color="#ffe2bf"/></linearGradient>
+    <clipPath id="circle"><ellipse cx="66" cy="68" rx="64.5" ry="66.5"/></clipPath>
+    <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="1.05"/></filter>
+    <filter id="glow" x="-100%" y="-60%" width="300%" height="220%"><feGaussianBlur stdDeviation="1.4"/></filter>
+  </defs>
+  <g clip-path="url(#circle)">
+    <ellipse cx="66" cy="68" rx="64.5" ry="66.5" fill="url(#disc)"/>
+    <ellipse cx="66" cy="111" rx="56.5" ry="21" fill="#fff7ee" opacity=".34" stroke="#fbd5c2" stroke-width="2.3"/>
+    <ellipse cx="66" cy="111" rx="42.5" ry="13.5" fill="#fff8ef" opacity=".65" stroke="#fbd3bf" stroke-width="2"/>
+    <path d="M24 110c1 8 20 14 42 14 23 0 42-6 43-14v4c-3 9-22 14-43 14-22 0-40-6-42-14Z" fill="#fad0bb" opacity=".7"/>
+    <path d="m13 103-8 11m19 0-9 10m94-10 10 10" fill="none" stroke="#fad9c8" stroke-width="2.5"/>
+    <ellipse cx="66" cy="104.5" rx="25.5" ry="6.2" fill="#fbcbb5" opacity=".6"/>
+    <ellipse cx="66" cy="104.5" rx="10" ry="2.6" fill="#fa9866" opacity=".26" filter="url(#shadow)"/>
+  </g>
+  <path d="M66 28.1c-15.8 0-27.8 12.4-27.8 28.2 0 14.1 16.4 34 26.4 46.1.8 1 1.8 1 2.6 0C77.4 90.5 94 70.3 94 56.3 94 40.5 81.6 28.1 66 28.1Z" fill="url(#pin)" stroke="#fff6e9" stroke-width="2"/>
+  <path d="M66 30c-14.6 0-25.8 11.7-25.8 26.3 0 13.1 15.7 33 25.8 45.1 10.2-12.1 26-32 26-45.1C92 41.6 80.4 30 66 30Z" fill="url(#face)" stroke="url(#rim)" stroke-width="1.25"/>
+  <path d="M62 32c-10.5 1.5-19.4 10.8-20 22" fill="none" stroke="#ffbd83" stroke-width="1.6" stroke-linecap="round" opacity=".85"/>
+  <path d="M88.8 44c2.9 6 3.5 14.3 1.6 20" fill="none" stroke="#ff7a30" stroke-width="2.5" stroke-linecap="round" opacity=".6" filter="url(#glow)"/>
+  <path d="M55.8 48.9h21.4v25.7a3 3 0 0 1-3 3H58.5a3 3 0 0 1-3-3Z" fill="#a32905" opacity=".35" filter="url(#shadow)"/>
+  <rect x="53.9" y="47.1" width="24.5" height="27.9" rx="2.9" fill="url(#paper)" stroke="#ffceaa" stroke-width=".9"/>
+  <path d="M61.8 48.2v-3.1c0-.9.6-1.5 1.5-1.5h6c.9 0 1.5.6 1.5 1.5v3.1" fill="url(#paper)" stroke="#fff4e2" stroke-width="1"/>
+  <path d="M57.3 50.5h17.8v20.7H57.3Z" fill="#fff7ec"/>
+  <path d="M58.5 53h15.1v3H58.5Zm0 6.1h15.1v3H58.5Zm0 6.2h9.1v3h-9.1Z" fill="#ee400f"/>
+  <path d="M55.1 72.4c0 .9.8 1.5 1.5 1.5H75" fill="none" stroke="#ffd1ad" stroke-width=".8"/>
+</svg>

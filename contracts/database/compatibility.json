@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0.0",
+  "migration_tool": "Flyway",
+  "migration_path": "server/src/main/resources/db/migration",
+  "migration_pattern": "^V[0-9]+(?:_[0-9]+)*__[a-z0-9_]+\\.sql$",
+  "database": "MySQL 8.x",
+  "charset": "utf8mb4",
+  "timezone": "UTC",
+  "compatible_changes": [
+    {
+      "id": "REGISTRATION-20260909",
+      "scope": "Local USER and invitation-authorized OPERATOR registration",
+      "changes": ["V3 adds nullable profile references and consent versions/time to existing accounts"],
+      "existing_data_action": "Existing accounts and ownership are preserved; no default phones or consent are fabricated",
+      "agent_compatibility": "No MQTT or flight-control changes",
+      "rollback": "Disable registration through configuration and preserve created accounts"
+    },
+    {
+      "id": "PHONE-LOGIN-20260909",
+      "scope": "Username or bound mainland mobile phone login",
+      "changes": ["V2 adds nullable unique user_account.phone with format validation; ambiguous aliases are rejected"],
+      "existing_data_action": "Preserve existing user IDs, order ownership and unbound phone values. Local account renames are explicit DML, not migration seed data.",
+      "agent_compatibility": "No MQTT, Agent or state-machine changes",
+      "rollback": "Preserve the additive phone column and existing accounts; do not drop user data"
+    },
+    {
+      "id": "HTTP-VALIDATION-DETAILS-20260907",
+      "scope": "HTTP validation diagnostics; Bearer authentication unchanged",
+      "changes": ["Existing ErrorResponse.details may contain generated ParameterErrorDetails for HTTP 400 validation failures"],
+      "existing_data_action": "No database migration, password changes, or automatic account initialization",
+      "agent_compatibility": "No MQTT, Agent configuration, shared enums or state-machine changes",
+      "rollback": "Clients may ignore optional ErrorResponse.details"
+    }
+  ],
+  "migration_checksums": {
+    "V1__initial_schema.sql": "5cbf5b9b10298848ac91650df47f256ec53dbe4dd8388144d1303fda11b45496",
+    "V2__user_phone_login.sql": "1f06d684d75f1febe7b4f41b49cb0e225c095dff45c60971a808fc1d2146d574",
+    "V3__registration_profile_and_consent.sql": "703498388507fd2774d98100057dc4cf47e63030721ff391684a6ebfe6f27465"
+  },
+  "breaking_changes": [
+    {
+      "id": "HTTP-BACKEND-IMPLEMENTATION-1",
+      "scope": "Initial Java backend, MySQL V1",
+      "changes": [
+        "MissionCreateRequest requires expected_order_version to prevent stale assignment",
+        "DroneSummary and AgentSummary add optional online/busy/reconciliation/allocation fields; AgentSummary exposes registered config_version"
+      ],
+      "existing_data_action": "Only migrate dedicated empty cloudwing or isolated cloudwing_test_* schemas. Flyway baseline/clean disabled; refuse nonempty schemas without history. No existing Agent SQLite changes.",
+      "agent_compatibility": "MQTT payloads, MissionSummary, topics and state transitions unchanged; regenerate embedded shared schema only.",
+      "rollback": "Stop this server; preserve schemas, inbox/outbox and Agent evidence. Do not downgrade or clear running missions.",
+      "acceptance_sql": "SELECT version, success FROM flyway_schema_history; SELECT mission_id FROM mission WHERE active_drone_key IS NOT NULL;"
+    },
+    {
+      "id": "HTTP-BACKEND-BASELINE-1",
+      "scope": "HTTP design before server implementation",
+      "changes": [
+        "Collection arrays become explicit page objects, excluding bounded event/track streams",
+        "OrderSummary requires version",
+        "Mission start/abort 202 returns CommandSummary and exposes a command query resource",
+        "Station/node creation no longer accepts client-assigned IDs"
+      ],
+      "existing_data_action": "No HTTP server or MySQL migrations exist yet; no database changes in this revision. Regenerate clients, mocks and Apifox import before implementation.",
+      "agent_compatibility": "MQTT schemas, topics, MissionSummary and state-machine transitions remain unchanged. Regenerate the Agent contract artifact because it embeds the shared schema."
+    }
+  ]
+}

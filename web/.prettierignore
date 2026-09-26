@@ -1,0 +1,12 @@
+node_modules
+dist
+src/generated
+src/auto-imports.d.ts
+src/components.d.ts
+src/styles/prototypes
+public/assets
+test-results
+qa
+playwright-report
+public/delivery-assets
+src/modules/delivery/views/fidelity/*.css

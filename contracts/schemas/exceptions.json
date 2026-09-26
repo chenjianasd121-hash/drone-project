@@ -1,0 +1,99 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$defs": {
+    "ExceptionStatus": {"type": "string", "enum": ["PENDING", "PROCESSING", "CLOSED"]},
+    "ExceptionSeverity": {"type": "string", "enum": ["HIGH", "MEDIUM", "LOW"]},
+    "ExceptionType": {"type": "string", "enum": ["LOW_BATTERY", "HEARTBEAT_TIMEOUT", "VISION_FAILURE", "MISSION_FAILURE", "DEVICE_HEALTH", "RECONCILIATION"]},
+    "ExceptionMethod": {"type": "string", "enum": ["MONITOR", "CONTACT_SAFETY", "RESOLVED", "FALSE_POSITIVE"]},
+    "ExceptionSummary": {
+      "type": "object", "additionalProperties": false,
+      "required": ["exception_id", "exception_no", "type", "severity", "status", "title", "description", "mission_id", "order_id", "drone_id", "agent_id", "is_simulated", "detected_at", "last_seen_at", "condition_resolved_at", "closed_at", "version"],
+      "properties": {
+        "exception_id": {"type": "string"}, "exception_no": {"type": "string"},
+        "type": {"$ref": "#/$defs/ExceptionType"}, "severity": {"$ref": "#/$defs/ExceptionSeverity"},
+        "status": {"$ref": "#/$defs/ExceptionStatus"}, "title": {"type": "string"}, "description": {"type": "string"},
+        "mission_id": {"type": "string"}, "order_id": {"type": "string"}, "drone_id": {"type": "string"}, "agent_id": {"type": "string"},
+        "is_simulated": {"type": "boolean"}, "detected_at": {"type": "string", "format": "date-time"},
+        "last_seen_at": {"type": "string", "format": "date-time"},
+        "condition_resolved_at": {"type": ["string", "null"], "format": "date-time"},
+        "closed_at": {"type": ["string", "null"], "format": "date-time"}, "version": {"type": "integer", "minimum": 0}
+      }
+    },
+    "ExceptionPage": {
+      "type": "object", "additionalProperties": false, "required": ["items", "page_no", "page_size", "total", "total_pages"],
+      "properties": {
+        "items": {"type": "array", "items": {"$ref": "#/$defs/ExceptionSummary"}},
+        "page_no": {"type": "integer", "minimum": 1}, "page_size": {"type": "integer", "minimum": 1, "maximum": 100},
+        "total": {"type": "integer", "minimum": 0}, "total_pages": {"type": "integer", "minimum": 0}
+      }
+    },
+    "ExceptionStats": {
+      "type": "object", "additionalProperties": false, "required": ["pending", "high_priority", "processing", "closed_today", "as_of", "timezone"],
+      "properties": {
+        "pending": {"type": "integer"}, "high_priority": {"type": "integer"}, "processing": {"type": "integer"}, "closed_today": {"type": "integer"},
+        "as_of": {"type": "string", "format": "date-time"}, "timezone": {"type": "string"}
+      }
+    },
+    "ExceptionDraft": {
+      "type": "object", "additionalProperties": false, "required": ["method", "note", "version", "updated_at"],
+      "properties": {
+        "method": {"type": ["string", "null"]}, "note": {"type": "string"}, "version": {"type": "integer", "minimum": 0},
+        "updated_at": {"type": ["string", "null"], "format": "date-time"}
+      }
+    },
+    "ExceptionDraftRequest": {
+      "type": "object", "additionalProperties": false, "required": ["note", "expected_version"],
+      "properties": {
+        "method": {"type": ["string", "null"], "maxLength": 32}, "note": {"type": "string", "maxLength": 2000},
+        "expected_version": {"type": "integer", "minimum": 0}
+      }
+    },
+    "ExceptionDispositionRequest": {
+      "type": "object", "additionalProperties": false, "required": ["method", "note", "confirmed", "expected_version"],
+      "properties": {
+        "method": {"$ref": "#/$defs/ExceptionMethod"}, "note": {"type": "string", "minLength": 1, "maxLength": 2000},
+        "confirmed": {"type": "boolean"}, "expected_version": {"type": "integer", "minimum": 0}
+      }
+    },
+    "ExceptionDisposition": {
+      "type": "object", "additionalProperties": false,
+      "required": ["record_id", "exception_id", "exception_title", "operator_id", "operator_name", "method", "note", "result_status", "command_id", "created_at"],
+      "properties": {
+        "record_id": {"type": "string"}, "exception_id": {"type": "string"}, "exception_title": {"type": "string"},
+        "operator_id": {"type": "string"}, "operator_name": {"type": "string"}, "method": {"type": "string"}, "note": {"type": "string"},
+        "result_status": {"$ref": "#/$defs/ExceptionStatus"}, "command_id": {"type": ["string", "null"]}, "created_at": {"type": "string", "format": "date-time"}
+      }
+    },
+    "ExceptionContext": {
+      "type": "object", "additionalProperties": false,
+      "required": ["mission_status", "order_no", "station_name", "node_name", "drone_name", "agent_online", "last_heartbeat_at", "telemetry_current", "captured_at", "battery_remaining_pct", "ground_speed_m_s", "relative_altitude_m", "latitude_deg", "longitude_deg"],
+      "properties": {
+        "mission_status": {"type": "string"}, "order_no": {"type": "string"}, "station_name": {"type": "string"}, "node_name": {"type": "string"},
+        "drone_name": {"type": "string"}, "agent_online": {"type": "boolean"}, "last_heartbeat_at": {"type": ["string", "null"], "format": "date-time"},
+        "telemetry_current": {"type": "boolean"}, "captured_at": {"type": ["string", "null"], "format": "date-time"},
+        "battery_remaining_pct": {"type": ["number", "null"]}, "ground_speed_m_s": {"type": ["number", "null"]}, "relative_altitude_m": {"type": ["number", "null"]},
+        "latitude_deg": {"type": ["number", "null"]}, "longitude_deg": {"type": ["number", "null"]}
+      }
+    },
+    "ExceptionDetail": {
+      "type": "object", "additionalProperties": false,
+      "required": ["exception", "risk_description", "source_snapshot", "context", "draft", "records", "record_count"],
+      "properties": {
+        "exception": {"$ref": "#/$defs/ExceptionSummary"}, "risk_description": {"type": "string"}, "source_snapshot": {"type": "object", "additionalProperties": true},
+        "context": {"$ref": "#/$defs/ExceptionContext"}, "draft": {"$ref": "#/$defs/ExceptionDraft"},
+        "records": {"type": "array", "items": {"$ref": "#/$defs/ExceptionDisposition"}}, "record_count": {"type": "integer", "minimum": 0}
+      }
+    },
+    "ExceptionAbortRequest": {
+      "type": "object", "additionalProperties": false, "required": ["reason", "confirmed", "expected_version", "expected_mission_version"],
+      "properties": {
+        "reason": {"type": "string", "minLength": 1, "maxLength": 500}, "confirmed": {"type": "boolean"},
+        "expected_version": {"type": "integer", "minimum": 0}, "expected_mission_version": {"type": "integer", "minimum": 0}
+      }
+    },
+    "ExceptionAbortResult": {
+      "type": "object", "additionalProperties": false, "required": ["command", "record"],
+      "properties": {"command": {"$ref": "http.json#/$defs/CommandSummary"}, "record": {"$ref": "#/$defs/ExceptionDisposition"}}
+    }
+  }
+}

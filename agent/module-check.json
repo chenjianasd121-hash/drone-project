@@ -1,0 +1,31 @@
+{
+  "manual_commands": [
+    {"name": "mqtt-integration", "command": "python scripts/module_check.py mqtt-integration"}
+  ],
+  "commands": [
+    {
+      "name": "contract-generation",
+      "command": "python scripts/module_check.py contract-generation"
+    },
+    {
+      "name": "lint",
+      "command": "python scripts/module_check.py lint"
+    },
+    {
+      "name": "type-check",
+      "command": "python scripts/module_check.py type-check"
+    },
+    {
+      "name": "pytest",
+      "command": "python scripts/module_check.py pytest"
+    },
+    {
+      "name": "agent-smoke",
+      "command": "python scripts/module_check.py agent-smoke"
+    },
+    {
+      "name": "package-import",
+      "command": "python scripts/module_check.py build-import"
+    }
+  ]
+}

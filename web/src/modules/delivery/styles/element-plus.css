@@ -1,0 +1,21 @@
+:root:where([data-app-surface='delivery']) {
+  --el-color-primary: var(--brand-orange);
+  --el-color-primary-light-3: #f9a45e;
+  --el-color-primary-light-5: #fbc18f;
+  --el-color-primary-light-7: #fdd9bd;
+  --el-color-primary-light-9: #fff4eb;
+  --el-color-primary-dark-2: var(--brand-orange-dark);
+  --el-border-radius-base: var(--radius-sm);
+  --el-font-family: 'Noto Sans SC', 'Microsoft YaHei', sans-serif;
+}
+:where(html[data-app-surface='delivery']) .el-button {
+  font-weight: 600;
+}
+:where(html[data-app-surface='delivery']) .el-dialog {
+  border-radius: var(--radius-lg);
+}
+:where(html[data-app-surface='delivery']) .el-drawer__header {
+  margin-bottom: 0;
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--line);
+}

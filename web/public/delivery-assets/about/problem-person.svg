@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" role="img" aria-label="老人等群体"><title>老人等群体</title><defs>
+ <linearGradient id="shell" x1="0" y1="0" x2="0.2" y2="1"><stop stop-color="#fff"/><stop offset=".53" stop-color="#f6f7f7"/><stop offset="1" stop-color="#aab1b6"/></linearGradient>
+ <linearGradient id="navy" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#435e7b"/><stop offset="1" stop-color="#112a46"/></linearGradient>
+ <linearGradient id="pad" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#7fcaee"/><stop offset="1" stop-color="#438fc4"/></linearGradient>
+ <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#a9e1ff" stop-opacity=".17"/><stop offset="1" stop-color="#299deb" stop-opacity=".45"/></linearGradient>
+ <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#41a7ff"/><stop offset="1" stop-color="#0080ff"/></linearGradient>
+ <filter id="blur"><feGaussianBlur stdDeviation=".55"/></filter>
+ </defs><g fill="none" stroke="#ff4b13" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="15" cy="10" r="4.1"/><path d="M9 24H5.5v-3.5c0-4.9 6.5-6.4 10-3.6M11 25v-4.2M19 22c-4-2-3-8 1-8s5 6 1 8M17 25h7v-2c0-3-7-3-7 0Z"/></g></svg>

@@ -1,0 +1,234 @@
+[
+  {
+    "file": "brand-navigation.svg",
+    "source": "成品/运营/调度运营端首页/assets/brand-navigation.svg",
+    "reusedUnchanged": true,
+    "sha256": "5813c9277a34a76f5fe57424783251ae431a291de61e32a053ead2612b3a6268"
+  },
+  {
+    "file": "brand-navigation.png",
+    "source": "成品/运营/调度运营端首页/assets/brand-navigation.png",
+    "reusedUnchanged": true,
+    "sha256": "5936ddded3454f5bc20fbbb5ace6a7db9b31a949ba08c173da67cd44431d956d"
+  },
+  {
+    "file": "brand-mark.svg",
+    "source": "成品/运营/调度运营端首页/assets/brand-mark.svg",
+    "reusedUnchanged": true,
+    "sha256": "1fdc9c3f71a2db2b573010d37d0a62b524ca949b382cd5f66ceb4cc8ae3d7336"
+  },
+  {
+    "file": "brand-mark.png",
+    "source": "成品/运营/调度运营端首页/assets/brand-mark.png",
+    "reusedUnchanged": true,
+    "sha256": "f3b0f16f17dd578a7fd37ba618ed892af80f8a1a0cc905a912f5c6ed412069f0"
+  },
+  {
+    "file": "account-avatar.svg",
+    "source": "成品/运营/调度运营端首页/assets/account-avatar.svg",
+    "reusedUnchanged": true,
+    "sha256": "c268b241bd555dbf339186251e2fbb5b80c7b582ab786eea74ac7bb8a8270e3d"
+  },
+  {
+    "file": "account-avatar.png",
+    "source": "成品/运营/调度运营端首页/assets/account-avatar.png",
+    "reusedUnchanged": true,
+    "sha256": "4e7adc55bc8485a070f222da7c37a2405aec5e89e257d87aa83e2f7e78e50ae0"
+  },
+  {
+    "file": "notification-bell.svg",
+    "source": "成品/运营/调度运营端首页/assets/notification-bell.svg",
+    "reusedUnchanged": true,
+    "sha256": "d55aecc6de95411e93597affabeb0c0b0a0fe64b2928da943ce641d95cc5ed6d"
+  },
+  {
+    "file": "notification-bell.png",
+    "source": "成品/运营/调度运营端首页/assets/notification-bell.png",
+    "reusedUnchanged": true,
+    "sha256": "acbcc3a1e3dbd30ac2a8e955f14f2a8efe81cdf60ecf39e101538541e720c210"
+  },
+  {
+    "file": "fonts/NotoSansSC-VF.ttf",
+    "source": "成品/运营/调度运营端首页/assets/fonts/NotoSansSC-VF.ttf",
+    "reusedUnchanged": true,
+    "sha256": "763146584cf0710223441356b4395e279021b0806c196614377a7a0174ae074a"
+  },
+  {
+    "file": "fonts/OFL.txt",
+    "source": "成品/运营/调度运营端首页/assets/fonts/OFL.txt",
+    "reusedUnchanged": true,
+    "sha256": "760eb2367844e6c3f700cc04ebf39ceb9a1a9678d8dd4633cb72184d1926ef19"
+  },
+  {
+    "id": "warning-red",
+    "svg": "warning-red.svg",
+    "png": "warning-red.png",
+    "svgSize": [40, 40],
+    "pngSize": [240, 240],
+    "transparent": true,
+    "source": "按本次参考图可辨轮廓、颜色和线条绘制；无嵌入位图"
+  },
+  {
+    "id": "warning-orange",
+    "svg": "warning-orange.svg",
+    "png": "warning-orange.png",
+    "svgSize": [40, 40],
+    "pngSize": [240, 240],
+    "transparent": true,
+    "source": "按本次参考图可辨轮廓、颜色和线条绘制；无嵌入位图"
+  },
+  {
+    "id": "warning-action",
+    "svg": "warning-action.svg",
+    "png": "warning-action.png",
+    "svgSize": [40, 40],
+    "pngSize": [240, 240],
+    "transparent": true,
+    "source": "按本次参考图可辨轮廓、颜色和线条绘制；无嵌入位图"
+  },
+  {
+    "id": "priority-shield",
+    "svg": "priority-shield.svg",
+    "png": "priority-shield.png",
+    "svgSize": [40, 40],
+    "pngSize": [240, 240],
+    "transparent": true,
+    "source": "按本次参考图可辨轮廓、颜色和线条绘制；无嵌入位图"
+  },
+  {
+    "id": "processing-clock",
+    "svg": "processing-clock.svg",
+    "png": "processing-clock.png",
+    "svgSize": [40, 40],
+    "pngSize": [240, 240],
+    "transparent": true,
+    "source": "按本次参考图可辨轮廓、颜色和线条绘制；无嵌入位图"
+  },
+  {
+    "id": "success-check",
+    "svg": "success-check.svg",
+    "png": "success-check.png",
+    "svgSize": [40, 40],
+    "pngSize": [240, 240],
+    "transparent": true,
+    "source": "按本次参考图可辨轮廓、颜色和线条绘制；无嵌入位图"
+  },
+  {
+    "id": "information-blue",
+    "svg": "information-blue.svg",
+    "png": "information-blue.png",
+    "svgSize": [40, 40],
+    "pngSize": [240, 240],
+    "transparent": true,
+    "source": "按本次参考图可辨轮廓、颜色和线条绘制；无嵌入位图"
+  },
+  {
+    "id": "notice-orange",
+    "svg": "notice-orange.svg",
+    "png": "notice-orange.png",
+    "svgSize": [20, 20],
+    "pngSize": [120, 120],
+    "transparent": true,
+    "source": "按本次参考图可辨轮廓、颜色和线条绘制；无嵌入位图"
+  },
+  {
+    "id": "safety-shield",
+    "svg": "safety-shield.svg",
+    "png": "safety-shield.png",
+    "svgSize": [24, 26],
+    "pngSize": [144, 156],
+    "transparent": true,
+    "source": "按本次参考图可辨轮廓、颜色和线条绘制；无嵌入位图"
+  },
+  {
+    "id": "filter",
+    "svg": "filter.svg",
+    "png": "filter.png",
+    "svgSize": [24, 24],
+    "pngSize": [144, 144],
+    "transparent": true,
+    "source": "按本次参考图可辨轮廓、颜色和线条绘制；无嵌入位图"
+  },
+  {
+    "id": "chevron-down",
+    "svg": "chevron-down.svg",
+    "png": "chevron-down.png",
+    "svgSize": [20, 20],
+    "pngSize": [120, 120],
+    "transparent": true,
+    "source": "按本次参考图可辨轮廓、颜色和线条绘制；无嵌入位图"
+  },
+  {
+    "id": "external-link",
+    "svg": "external-link.svg",
+    "png": "external-link.png",
+    "svgSize": [20, 20],
+    "pngSize": [120, 120],
+    "transparent": true,
+    "source": "按本次参考图可辨轮廓、颜色和线条绘制；无嵌入位图"
+  },
+  {
+    "id": "close",
+    "svg": "close.svg",
+    "png": "close.png",
+    "svgSize": [20, 20],
+    "pngSize": [120, 120],
+    "transparent": true,
+    "source": "按本次参考图可辨轮廓、颜色和线条绘制；无嵌入位图"
+  },
+  {
+    "id": "flow-arrow",
+    "svg": "flow-arrow.svg",
+    "png": "flow-arrow.png",
+    "svgSize": [58, 14],
+    "pngSize": [348, 84],
+    "transparent": true,
+    "source": "按本次参考图可辨轮廓、颜色和线条绘制；无嵌入位图"
+  },
+  {
+    "id": "map-origin",
+    "svg": "map-origin.svg",
+    "png": "map-origin.png",
+    "svgSize": [24, 32],
+    "pngSize": [144, 192],
+    "transparent": true,
+    "source": "按本次参考图可辨轮廓、颜色和线条绘制；无嵌入位图"
+  },
+  {
+    "id": "map-destination",
+    "svg": "map-destination.svg",
+    "png": "map-destination.png",
+    "svgSize": [24, 32],
+    "pngSize": [144, 192],
+    "transparent": true,
+    "source": "按本次参考图可辨轮廓、颜色和线条绘制；无嵌入位图"
+  },
+  {
+    "id": "map-position",
+    "svg": "map-position.svg",
+    "png": "map-position.png",
+    "svgSize": [28, 28],
+    "pngSize": [168, 168],
+    "transparent": true,
+    "source": "按本次参考图可辨轮廓、颜色和线条绘制；无嵌入位图"
+  },
+  {
+    "id": "map-route",
+    "svg": "map-route.svg",
+    "png": "map-route.png",
+    "svgSize": [176, 117],
+    "pngSize": [1056, 702],
+    "transparent": true,
+    "source": "按本次参考图可辨轮廓、颜色和线条绘制；无嵌入位图"
+  },
+  {
+    "id": "map-base",
+    "svg": "map-base.svg",
+    "png": "map-base.png",
+    "svgSize": [176, 117],
+    "pngSize": [1056, 702],
+    "transparent": true,
+    "source": "按本次参考图可辨轮廓、颜色和线条绘制；无嵌入位图",
+    "note": "简单道路底图的矢量重绘；道路分块及微小地物有差异，不是原始地理数据。"
+  }
+]

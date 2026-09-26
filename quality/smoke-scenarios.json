@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0.0",
+  "required_scenarios": [
+    "delivery_happy_path",
+    "duplicate_drop_blocked",
+    "agent_disconnect_reconcile",
+    "telemetry_stale",
+    "video_interrupted_business_continues",
+    "unauthorized_operation_blocked"
+  ],
+  "agent_scenarios": {
+    "delivery_happy_path_agent": {"scope": "AGENT_ONLY", "is_simulated": true},
+    "duplicate_drop_blocked": {"scope": "AGENT_ONLY", "is_simulated": true},
+    "agent_restart_reconcile": {"scope": "AGENT_ONLY", "is_simulated": true},
+    "communication_disconnect_outbox": {"scope": "AGENT_ONLY", "is_simulated": true},
+    "invalid_transition_blocked": {"scope": "AGENT_ONLY", "is_simulated": true},
+    "expired_or_duplicate_command_blocked": {"scope": "AGENT_ONLY", "is_simulated": true}
+  },
+  "scenarios": {
+    "delivery_happy_path": {
+      "mode": "SIMULATED_FLIGHT_CONTROLLER",
+      "steps": [
+        "login_user",
+        "create_order",
+        "login_operator",
+        "confirm_order",
+        "create_mission",
+        "start_mission",
+        "agent_ack_received",
+        "simulated_takeoff",
+        "telemetry_visible",
+        "vision_aligned",
+        "payload_released_once",
+        "return_home",
+        "mission_completed",
+        "order_completed"
+      ]
+    },
+    "duplicate_drop_blocked": {
+      "mode": "SIMULATED_FLIGHT_CONTROLLER",
+      "steps": ["reach_hover", "request_drop_twice", "assert_single_delivery_event"]
+    },
+    "agent_disconnect_reconcile": {
+      "mode": "SIMULATED_FLIGHT_CONTROLLER",
+      "steps": ["disconnect_agent", "reconnect_agent", "reconcile_state", "assert_drop_not_replayed"]
+    },
+    "telemetry_stale": {
+      "mode": "SIMULATED_FLIGHT_CONTROLLER",
+      "steps": ["publish_telemetry", "pause_telemetry", "assert_map_stale"]
+    },
+    "video_interrupted_business_continues": {
+      "mode": "SIMULATED_VIDEO",
+      "steps": ["start_video", "interrupt_video", "assert_media_interrupted", "assert_mission_continues"]
+    },
+    "unauthorized_operation_blocked": {
+      "mode": "API",
+      "steps": ["login_user", "attempt_start_mission", "assert_forbidden"]
+    }
+  }
+}

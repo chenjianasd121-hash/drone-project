@@ -1,0 +1,238 @@
+[
+  {
+    "file": "brand-logo.svg",
+    "source": "成品/首页/首页/assets/brand-logo.svg",
+    "method": "已确认公共素材原样复制",
+    "sha256": "4f5ec5a4b6f2ef7010e786ec13ec573e6b907c418b55a68302a1180f557b1b84"
+  },
+  {
+    "file": "brand-logo.png",
+    "source": "成品/首页/首页/assets/brand-logo.png",
+    "method": "已确认公共素材原样复制",
+    "sha256": "2f81ba2538e33cf84291d36e34d78f1595161490b19a3860c606aff95bf07da6"
+  },
+  {
+    "file": "brand-mark.svg",
+    "source": "成品/首页/首页/assets/brand-mark.svg",
+    "method": "已确认公共素材原样复制",
+    "sha256": "1fdc9c3f71a2db2b573010d37d0a62b524ca949b382cd5f66ceb4cc8ae3d7336"
+  },
+  {
+    "file": "brand-mark.png",
+    "source": "成品/首页/首页/assets/brand-mark.png",
+    "method": "已确认公共素材原样复制",
+    "sha256": "f3b0f16f17dd578a7fd37ba618ed892af80f8a1a0cc905a912f5c6ed412069f0"
+  },
+  {
+    "file": "utility-headset.svg",
+    "source": "成品/首页/首页/assets/utility-headset.svg",
+    "method": "已确认公共素材原样复制",
+    "sha256": "741a1b1cd908cf5f11014af7f7c8408f172d9c2d10fd49c47ff77689e5d29864"
+  },
+  {
+    "file": "utility-headset.png",
+    "source": "成品/首页/首页/assets/utility-headset.png",
+    "method": "已确认公共素材原样复制",
+    "sha256": "833128b3d4b13a1c5866345acd17a6dea30f7ca2fbc3c59af70d86505eb04c18"
+  },
+  {
+    "file": "utility-help.svg",
+    "source": "成品/首页/首页/assets/utility-help.svg",
+    "method": "已确认公共素材原样复制",
+    "sha256": "f08de9fead0091bc1553f05d38a4d07b8b666f6f9b4af562c499c712e7fbb4e1"
+  },
+  {
+    "file": "utility-help.png",
+    "source": "成品/首页/首页/assets/utility-help.png",
+    "method": "已确认公共素材原样复制",
+    "sha256": "638c211a035d8009af581c0584d9c9fcf73c5bcb5b4d70d3082ff341bb99aa05"
+  },
+  {
+    "file": "utility-globe.svg",
+    "source": "成品/首页/首页/assets/utility-globe.svg",
+    "method": "已确认公共素材原样复制",
+    "sha256": "67d1ff0c4510bc85894b90d29aa3737c9adac68adad053d24f0c8a1f6d483274"
+  },
+  {
+    "file": "utility-globe.png",
+    "source": "成品/首页/首页/assets/utility-globe.png",
+    "method": "已确认公共素材原样复制",
+    "sha256": "22335393ceadfb91c7471c6a9551c7c03e326c868762b9f74b3309a503a7f510"
+  },
+  {
+    "file": "utility-chevron.svg",
+    "source": "成品/首页/首页/assets/utility-chevron.svg",
+    "method": "已确认公共素材原样复制",
+    "sha256": "13d191c3f3dcd79639799c60ad3a2f1d57924e0451701e398cc4968f445e7495"
+  },
+  {
+    "file": "utility-chevron.png",
+    "source": "成品/首页/首页/assets/utility-chevron.png",
+    "method": "已确认公共素材原样复制",
+    "sha256": "9fc74d80b1f4758d934c847a736a56e6432884c4e98b437dcc1e4465dac7dbde"
+  },
+  {
+    "file": "utility-user.svg",
+    "source": "成品/首页/首页/assets/utility-user.svg",
+    "method": "已确认公共素材原样复制",
+    "sha256": "6814dabf3dddea730568f37877813a0bc66a5dd734e867b2a397d90d03706c45"
+  },
+  {
+    "file": "utility-user.png",
+    "source": "成品/首页/首页/assets/utility-user.png",
+    "method": "已确认公共素材原样复制",
+    "sha256": "30f92fdee5d3036ff49ba62644e9b3b1e7e00f19d203f06205834473096dc24e"
+  },
+  {
+    "file": "search.svg",
+    "source": "成品/首页/首页/assets/search.svg",
+    "method": "已确认公共素材原样复制",
+    "sha256": "be816aa4e14882f8d280b39b223429231245b21b3fe8ab02d6a8b81f0b22d0f6"
+  },
+  {
+    "file": "search.png",
+    "source": "成品/首页/首页/assets/search.png",
+    "method": "已确认公共素材原样复制",
+    "sha256": "e5e45080bd1a67054d9618a1094262adc6df27c33016e1a882da0fe9276b0d55"
+  },
+  {
+    "file": "station-drone.svg",
+    "png": "station-drone.png",
+    "svgDimensions": [48, 48],
+    "pngDimensions": [288, 288],
+    "transparent": true,
+    "method": "按参考轮廓手工绘制的真实矢量，无嵌入位图"
+  },
+  {
+    "file": "node-pin.svg",
+    "png": "node-pin.png",
+    "svgDimensions": [32, 40],
+    "pngDimensions": [192, 240],
+    "transparent": true,
+    "method": "按参考轮廓手工绘制的真实矢量，无嵌入位图"
+  },
+  {
+    "file": "drawer-pin.svg",
+    "png": "drawer-pin.png",
+    "svgDimensions": [32, 38],
+    "pngDimensions": [192, 228],
+    "transparent": true,
+    "method": "按参考轮廓手工绘制的真实矢量，无嵌入位图"
+  },
+  {
+    "file": "filter-building.svg",
+    "png": "filter-building.png",
+    "svgDimensions": [48, 48],
+    "pngDimensions": [288, 288],
+    "transparent": true,
+    "method": "按参考轮廓手工绘制的真实矢量，无嵌入位图"
+  },
+  {
+    "file": "station-count.svg",
+    "png": "station-count.png",
+    "svgDimensions": [48, 48],
+    "pngDimensions": [288, 288],
+    "transparent": true,
+    "method": "按参考轮廓手工绘制的真实矢量，无嵌入位图"
+  },
+  {
+    "file": "chevron-down.svg",
+    "png": "chevron-down.png",
+    "svgDimensions": [32, 32],
+    "pngDimensions": [192, 192],
+    "transparent": true,
+    "method": "按参考轮廓手工绘制的真实矢量，无嵌入位图"
+  },
+  {
+    "file": "close.svg",
+    "png": "close.png",
+    "svgDimensions": [32, 32],
+    "pngDimensions": [192, 192],
+    "transparent": true,
+    "method": "按参考轮廓手工绘制的真实矢量，无嵌入位图"
+  },
+  {
+    "file": "zone-star.svg",
+    "png": "zone-star.png",
+    "svgDimensions": [48, 48],
+    "pngDimensions": [288, 288],
+    "transparent": true,
+    "method": "按参考轮廓手工绘制的真实矢量，无嵌入位图"
+  },
+  {
+    "file": "info.svg",
+    "png": "info.png",
+    "svgDimensions": [48, 48],
+    "pngDimensions": [288, 288],
+    "transparent": true,
+    "method": "按参考轮廓手工绘制的真实矢量，无嵌入位图"
+  },
+  {
+    "file": "benefit-drone.svg",
+    "png": "benefit-drone.png",
+    "svgDimensions": [100, 103],
+    "pngDimensions": [600, 618],
+    "transparent": true,
+    "method": "按参考轮廓手工绘制的真实矢量，无嵌入位图"
+  },
+  {
+    "file": "benefit-shield.svg",
+    "png": "benefit-shield.png",
+    "svgDimensions": [82, 100],
+    "pngDimensions": [492, 600],
+    "transparent": true,
+    "method": "按参考轮廓手工绘制的真实矢量，无嵌入位图"
+  },
+  {
+    "file": "benefit-operator.svg",
+    "png": "benefit-operator.png",
+    "svgDimensions": [60, 85],
+    "pngDimensions": [360, 510],
+    "transparent": true,
+    "method": "按参考轮廓手工绘制的真实矢量，无嵌入位图"
+  },
+  {
+    "file": "benefit-route.svg",
+    "png": "benefit-route.png",
+    "svgDimensions": [140, 112],
+    "pngDimensions": [840, 672],
+    "transparent": true,
+    "method": "按参考轮廓手工绘制的真实矢量，无嵌入位图"
+  },
+  {
+    "file": "benefit-landing.svg",
+    "png": "benefit-landing.png",
+    "svgDimensions": [132, 123],
+    "pngDimensions": [792, 738],
+    "transparent": true,
+    "method": "按参考轮廓手工绘制的真实矢量，无嵌入位图"
+  },
+  {
+    "file": "benefit-monitor.svg",
+    "png": "benefit-monitor.png",
+    "svgDimensions": [124, 111],
+    "pngDimensions": [744, 666],
+    "transparent": true,
+    "method": "按参考轮廓手工绘制的真实矢量，无嵌入位图"
+  },
+  {
+    "file": "map-base.svg",
+    "png": "map-base.png",
+    "svgDimensions": [750, 438],
+    "pngDimensions": [2250, 1314],
+    "transparent": false,
+    "method": "参照可见河流、主路和街区结构绘制的纯矢量示意底图；微小街区近似恢复，无真实地理数据"
+  },
+  {
+    "file": "apriltag-reference.png",
+    "source": "export/用户/服务站点_节点详情抽屉.png",
+    "crop": {
+      "left": 1191,
+      "top": 409,
+      "width": 132,
+      "height": 99
+    },
+    "method": "原始像素照片提取，不放大、不锐化；图像生成工具未返回可保存的重建结果，保留原参考照片",
+    "limitation": "仅132×99像素，没有独立高清母版，不宣称高清；标记仅用于视觉还原"
+  }
+]

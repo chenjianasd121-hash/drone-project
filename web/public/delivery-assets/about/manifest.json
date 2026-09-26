@@ -1,0 +1,202 @@
+{
+  "page": "关于我们页",
+  "assets": [
+    {
+      "file": "brand-logo.svg",
+      "source": "成品/用户/用户服务站点页/assets/brand-logo.svg",
+      "method": "原文件复制",
+      "sha256": "4f5ec5a4b6f2ef7010e786ec13ec573e6b907c418b55a68302a1180f557b1b84",
+      "note": "复用已有公共素材，不修改原文件。"
+    },
+    {
+      "file": "brand-logo.png",
+      "source": "成品/用户/用户服务站点页/assets/brand-logo.png",
+      "method": "原文件复制",
+      "sha256": "2f81ba2538e33cf84291d36e34d78f1595161490b19a3860c606aff95bf07da6",
+      "note": "复用已有公共素材，不修改原文件。"
+    },
+    {
+      "file": "brand-mark.svg",
+      "source": "成品/用户/用户服务站点页/assets/brand-mark.svg",
+      "method": "原文件复制",
+      "sha256": "1fdc9c3f71a2db2b573010d37d0a62b524ca949b382cd5f66ceb4cc8ae3d7336",
+      "note": "复用已有公共素材，不修改原文件。"
+    },
+    {
+      "file": "brand-mark.png",
+      "source": "成品/用户/用户服务站点页/assets/brand-mark.png",
+      "method": "原文件复制",
+      "sha256": "f3b0f16f17dd578a7fd37ba618ed892af80f8a1a0cc905a912f5c6ed412069f0",
+      "note": "复用已有公共素材，不修改原文件。"
+    },
+    {
+      "file": "fonts/NotoSansSC-VF.ttf",
+      "source": "成品/用户/用户服务站点页/assets/fonts/NotoSansSC-VF.ttf",
+      "method": "原文件复制",
+      "sha256": "763146584cf0710223441356b4395e279021b0806c196614377a7a0174ae074a",
+      "note": "复用已有公共素材，不修改原文件。"
+    },
+    {
+      "file": "fonts/OFL.txt",
+      "source": "成品/用户/用户服务站点页/assets/fonts/OFL.txt",
+      "method": "原文件复制",
+      "sha256": "760eb2367844e6c3f700cc04ebf39ceb9a1a9678d8dd4633cb72184d1926ef19",
+      "note": "复用已有公共素材，不修改原文件。"
+    },
+    {
+      "file": "utility-headset.svg",
+      "png": "utility-headset.png",
+      "method": "复用公共矢量轮廓，仅将浅色描边改为深色以适配参考图白色页头"
+    },
+    {
+      "file": "utility-help.svg",
+      "png": "utility-help.png",
+      "method": "复用公共矢量轮廓，仅将浅色描边改为深色以适配参考图白色页头"
+    },
+    {
+      "file": "utility-globe.svg",
+      "png": "utility-globe.png",
+      "method": "复用公共矢量轮廓，仅将浅色描边改为深色以适配参考图白色页头"
+    },
+    {
+      "file": "utility-user.svg",
+      "png": "utility-user.png",
+      "method": "复用公共矢量轮廓，仅将浅色描边改为深色以适配参考图白色页头"
+    },
+    {
+      "file": "utility-chevron.svg",
+      "png": "utility-chevron.png",
+      "method": "复用公共矢量轮廓，仅将浅色描边改为深色以适配参考图白色页头"
+    },
+    {
+      "file": "hero-original.png",
+      "source": "export/背景图_关于我们横幅.png",
+      "method": "原文件复制",
+      "sha256": "d138429b4676df00700c227427afd0bad64ad2f275c7780730dcc8dbff61737d",
+      "note": "独立照片原图，未放大或重新生成；构图可能与效果图不同。"
+    },
+    {
+      "file": "problem-distance.png",
+      "source": "export/背景图_偏远地区取件距离远.png",
+      "method": "原文件复制",
+      "sha256": "e13f86e767f5ffc636ec9dfd4a6438869a52315f152515fe692d642978b59ec1",
+      "note": "独立照片原图，未放大或重新生成；构图可能与效果图不同。"
+    },
+    {
+      "file": "problem-elderly.png",
+      "source": "export/背景图_老人取件不便.png",
+      "method": "原文件复制",
+      "sha256": "c46648a43e8f19cc5a0160f6fd2880b58f7e2e6d5178f97c3c41576e1ec37c80",
+      "note": "独立照片原图，未放大或重新生成；构图可能与效果图不同。"
+    },
+    {
+      "file": "problem-node.png",
+      "source": "export/背景图_固定节点末端配送.png",
+      "method": "原文件复制",
+      "sha256": "371894e74e77a21c634a6e517483f219cf252bc20b2fb0b3e37f35d0006b83b6",
+      "note": "独立照片原图，未放大或重新生成；构图可能与效果图不同。"
+    },
+    {
+      "file": "hero-reference-right.png",
+      "source": "export/用户/云翼乡递_关于我们页.png",
+      "method": "原生像素提取无遮挡摄影区域 x640 y94 w800 h296，不含页面文案和控件",
+      "note": "桌面右侧无人机、收货柜保持效果图构图；仅 800×296，非原始高清母版。左侧以独立照片和 CSS 渐变衔接。"
+    },
+    {
+      "file": "benefit-pin.svg",
+      "png": "benefit-pin.png",
+      "method": "原生 SVG 路径重绘；4 倍尺寸透明 PNG",
+      "note": "依照参考轮廓绘制的原生矢量；小尺寸不可辨细节以形状概括。"
+    },
+    {
+      "file": "benefit-shield.svg",
+      "png": "benefit-shield.png",
+      "method": "原生 SVG 路径重绘；4 倍尺寸透明 PNG",
+      "note": "依照参考轮廓绘制的原生矢量；小尺寸不可辨细节以形状概括。"
+    },
+    {
+      "file": "problem-pin.svg",
+      "png": "problem-pin.png",
+      "method": "原生 SVG 路径重绘；4 倍尺寸透明 PNG",
+      "note": "依照参考轮廓绘制的原生矢量；小尺寸不可辨细节以形状概括。"
+    },
+    {
+      "file": "problem-person.svg",
+      "png": "problem-person.png",
+      "method": "原生 SVG 路径重绘；4 倍尺寸透明 PNG",
+      "note": "依照参考轮廓绘制的原生矢量；小尺寸不可辨细节以形状概括。"
+    },
+    {
+      "file": "problem-cube.svg",
+      "png": "problem-cube.png",
+      "method": "原生 SVG 路径重绘；4 倍尺寸透明 PNG",
+      "note": "依照参考轮廓绘制的原生矢量；小尺寸不可辨细节以形状概括。"
+    },
+    {
+      "file": "step-order.svg",
+      "png": "step-order.png",
+      "method": "原生 SVG 路径重绘；4 倍尺寸透明 PNG",
+      "note": "依照参考轮廓绘制的原生矢量；小尺寸不可辨细节以形状概括。"
+    },
+    {
+      "file": "step-operator.svg",
+      "png": "step-operator.png",
+      "method": "原生 SVG 路径重绘；4 倍尺寸透明 PNG",
+      "note": "依照参考轮廓绘制的原生矢量；小尺寸不可辨细节以形状概括。"
+    },
+    {
+      "file": "step-takeoff.svg",
+      "png": "step-takeoff.png",
+      "method": "原生 SVG 路径重绘；4 倍尺寸透明 PNG",
+      "note": "依照参考轮廓绘制的原生矢量；小尺寸不可辨细节以形状概括。"
+    },
+    {
+      "file": "step-align.svg",
+      "png": "step-align.png",
+      "method": "原生 SVG 路径重绘；4 倍尺寸透明 PNG",
+      "note": "依照参考轮廓绘制的原生矢量；小尺寸不可辨细节以形状概括。"
+    },
+    {
+      "file": "step-deliver.svg",
+      "png": "step-deliver.png",
+      "method": "原生 SVG 路径重绘；4 倍尺寸透明 PNG",
+      "note": "依照参考轮廓绘制的原生矢量；小尺寸不可辨细节以形状概括。"
+    },
+    {
+      "file": "step-return.svg",
+      "png": "step-return.png",
+      "method": "原生 SVG 路径重绘；4 倍尺寸透明 PNG",
+      "note": "依照参考轮廓绘制的原生矢量；小尺寸不可辨细节以形状概括。"
+    },
+    {
+      "file": "guarantee-operator.svg",
+      "png": "guarantee-operator.png",
+      "method": "原生 SVG 路径重绘；4 倍尺寸透明 PNG",
+      "note": "依照参考轮廓绘制的原生矢量；小尺寸不可辨细节以形状概括。"
+    },
+    {
+      "file": "guarantee-sync.svg",
+      "png": "guarantee-sync.png",
+      "method": "原生 SVG 路径重绘；4 倍尺寸透明 PNG",
+      "note": "依照参考轮廓绘制的原生矢量；小尺寸不可辨细节以形状概括。"
+    },
+    {
+      "file": "guarantee-apriltag.svg",
+      "png": "guarantee-apriltag.png",
+      "method": "原生 SVG 路径重绘；4 倍尺寸透明 PNG",
+      "note": "依照参考轮廓绘制的原生矢量；小尺寸不可辨细节以形状概括。"
+    },
+    {
+      "file": "guarantee-takeover.svg",
+      "png": "guarantee-takeover.png",
+      "method": "原生 SVG 路径重绘；4 倍尺寸透明 PNG",
+      "note": "依照参考轮廓绘制的原生矢量；小尺寸不可辨细节以形状概括。"
+    },
+    {
+      "file": "footer-waves.svg",
+      "png": "footer-waves.png",
+      "method": "原生 SVG 路径重绘；4 倍尺寸透明 PNG",
+      "note": "按效果图底部浅蓝波浪轮廓绘制。"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+/.cache/
+/tmp/
+/.ruff_cache/
+/.tools/
+agent/.venv/
+**/__pycache__/
+server/target/
+server/.local/
+infrastructure/emqx/data/
+infrastructure/emqx/log/
+*.local.json
+*.local.yml
+*.log
+
+# 本地依赖、构建结果与测试产物
+**/node_modules/
+**/dist/
+**/test-results/
+**/playwright-report/
+**/.pytest_cache/
+*.pyc
+
+# 本地配置与密钥
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+*.pfx
+*.jks
+*.key

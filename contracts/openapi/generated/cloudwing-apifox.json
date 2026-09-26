@@ -1,0 +1,7198 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "CloudWing API",
+    "version": "0.1.0",
+    "description": "云翼乡递 V0.1 Java 后端契约。RESTful 资源接口，异步控制动作通过受控 POST 子路径表达。最小订单配送后端已编码；真实 MySQL/EMQX 后端闭环验收状态见本地联调指南，不以契约或编译通过替代实际验收。Apifox 导入使用 generated/ 导出文件，不反向维护第二份契约。"
+  },
+  "x-backend-implementation": {
+    "stage": "2026-09-07 已通过本机 Java HTTP + MySQL + EMQX + Python 模拟 Agent 配送闭环；不代表前端、生产 TLS/ACL 或实机验收",
+    "implemented_operations": [
+      "registerAccount",
+      "getRegistrationOptions",
+      "login",
+      "getLoginCaptcha",
+      "verifyPasswordReset",
+      "resetPassword",
+      "getCurrentUser",
+      "createOrder",
+      "listOrders",
+      "getOrder",
+      "confirmOrder",
+      "cancelOrder",
+      "createMission",
+      "listMissions",
+      "getMission",
+      "startMission",
+      "abortMission",
+      "getCommand",
+      "listMissionEvents",
+      "getMissionTrack",
+      "listDrones",
+      "listAgents",
+      "listAvailableStations",
+      "listAvailableNodes",
+      "listExceptions",
+      "getExceptionStats",
+      "listExceptionActivity",
+      "getException",
+      "saveExceptionDraft",
+      "recordExceptionDisposition",
+      "abortExceptionMission",
+      "getAdminOverview",
+      "listAdminAccounts",
+      "createAdminAccount",
+      "setAdminAccountStatus",
+      "listOperatorApplications",
+      "reviewOperatorApplication",
+      "listAdminRoles",
+      "listAdminDrones",
+      "createAdminDrone",
+      "setAdminDroneStatus",
+      "listAdminAgents",
+      "createAdminAgent",
+      "setAdminAgentStatus",
+      "listStations",
+      "createStation",
+      "setAdminStationStatus",
+      "listNodes",
+      "createNode",
+      "setAdminNodeStatus",
+      "listAdminMissions",
+      "listAdminAuditLogs",
+      "getAdminSetting",
+      "updateAdminSetting",
+      "getAdminSystemStatus"
+    ],
+    "not_implemented_operations": [
+      "getMediaPlayback"
+    ]
+  },
+  "x-validation-error-details": {
+    "$ref": "#/components/schemas/ParameterErrorDetails"
+  },
+  "servers": [
+    {
+      "url": "/api/v1"
+    }
+  ],
+  "paths": {
+    "/exceptions": {
+      "get": {
+        "operationId": "listExceptions",
+        "summary": "分页查询真实配送异常",
+        "tags": [
+          "异常处置"
+        ],
+        "x-roles": [
+          "OPERATOR"
+        ],
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/PageNo"
+          },
+          {
+            "$ref": "#/components/parameters/PageSize"
+          },
+          {
+            "name": "status",
+            "in": "query",
+            "schema": {
+              "$ref": "#/components/schemas/ExceptionStatus"
+            }
+          },
+          {
+            "name": "severity",
+            "in": "query",
+            "schema": {
+              "$ref": "#/components/schemas/ExceptionSeverity"
+            }
+          },
+          {
+            "name": "type",
+            "in": "query",
+            "schema": {
+              "$ref": "#/components/schemas/ExceptionType"
+            }
+          },
+          {
+            "name": "keyword",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "maxLength": 100
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Exceptions",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ExceptionPage"
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/Error"
+          },
+          "401": {
+            "$ref": "#/components/responses/Error"
+          },
+          "403": {
+            "$ref": "#/components/responses/Error"
+          },
+          "500": {
+            "$ref": "#/components/responses/Error"
+          }
+        }
+      }
+    },
+    "/exceptions/stats": {
+      "get": {
+        "operationId": "getExceptionStats",
+        "summary": "异常状态统计",
+        "description": "高优先级统计未关闭异常，今日关闭按 Asia/Shanghai 自然日统计，不受列表筛选影响。",
+        "tags": [
+          "异常处置"
+        ],
+        "x-roles": [
+          "OPERATOR"
+        ],
+        "responses": {
+          "200": {
+            "description": "Statistics",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ExceptionStats"
+                }
+              }
+            }
+          },
+          "401": {
+            "$ref": "#/components/responses/Error"
+          },
+          "403": {
+            "$ref": "#/components/responses/Error"
+          },
+          "500": {
+            "$ref": "#/components/responses/Error"
+          }
+        }
+      }
+    },
+    "/exceptions/activity": {
+      "get": {
+        "operationId": "listExceptionActivity",
+        "summary": "最近正式处置记录",
+        "tags": [
+          "异常处置"
+        ],
+        "x-roles": [
+          "OPERATOR"
+        ],
+        "parameters": [
+          {
+            "name": "limit",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 100,
+              "default": 20
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Activity",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/ExceptionDisposition"
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/Error"
+          },
+          "401": {
+            "$ref": "#/components/responses/Error"
+          },
+          "403": {
+            "$ref": "#/components/responses/Error"
+          },
+          "500": {
+            "$ref": "#/components/responses/Error"
+          }
+        }
+      }
+    },
+    "/exceptions/{exception_id}": {
+      "get": {
+        "operationId": "getException",
+        "summary": "异常详情、原始依据及本人草稿",
+        "description": "关联当前任务信息与本任务新鲜遥测；其他任务的无人机遥测不会挪用。返回最近 20 条正式记录及总数。",
+        "tags": [
+          "异常处置"
+        ],
+        "x-roles": [
+          "OPERATOR"
+        ],
+        "parameters": [
+          {
+            "name": "exception_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 64
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Exception detail",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ExceptionDetail"
+                }
+              }
+            }
+          },
+          "401": {
+            "$ref": "#/components/responses/Error"
+          },
+          "403": {
+            "$ref": "#/components/responses/Error"
+          },
+          "404": {
+            "$ref": "#/components/responses/Error"
+          },
+          "500": {
+            "$ref": "#/components/responses/Error"
+          }
+        }
+      }
+    },
+    "/exceptions/{exception_id}/draft": {
+      "post": {
+        "operationId": "saveExceptionDraft",
+        "summary": "暂存本人异常处置草稿",
+        "description": "仅保存当前登录运营的草稿，不变更异常状态；expected_version 为本人草稿版本，首次为 0。",
+        "tags": [
+          "异常处置"
+        ],
+        "x-roles": [
+          "OPERATOR"
+        ],
+        "parameters": [
+          {
+            "name": "exception_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "maxLength": 64
+            }
+          },
+          {
+            "$ref": "#/components/parameters/IdempotencyKey"
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ExceptionDraftRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Saved draft",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ExceptionDraft"
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/Error"
+          },
+          "401": {
+            "$ref": "#/components/responses/Error"
+          },
+          "403": {
+            "$ref": "#/components/responses/Error"
+          },
+          "404": {
+            "$ref": "#/components/responses/Error"
+          },
+          "409": {
+            "$ref": "#/components/responses/Error"
+          },
+          "500": {
+            "$ref": "#/components/responses/Error"
+          }
+        }
+      }
+    },
+    "/exceptions/{exception_id}/records": {
+      "post": {
+        "operationId": "recordExceptionDisposition",
+        "summary": "保存正式人工处置记录",
+        "description": "须核对确认及异常版本；观察/联系安全员变为处理中，恢复/误报变为已关闭。处置人由登录身份决定，不接受前端指定。不控制无人机。",
+        "tags": [
+          "异常处置"
+        ],
+        "x-roles": [
+          "OPERATOR"
+        ],
+        "parameters": [
+          {
+            "name": "exception_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "maxLength": 64
+            }
+          },
+          {
+            "$ref": "#/components/parameters/IdempotencyKey"
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ExceptionDispositionRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Disposition recorded",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ExceptionDisposition"
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/Error"
+          },
+          "401": {
+            "$ref": "#/components/responses/Error"
+          },
+          "403": {
+            "$ref": "#/components/responses/Error"
+          },
+          "404": {
+            "$ref": "#/components/responses/Error"
+          },
+          "409": {
+            "$ref": "#/components/responses/Error"
+          },
+          "500": {
+            "$ref": "#/components/responses/Error"
+          }
+        }
+      }
+    },
+    "/exceptions/{exception_id}/abort": {
+      "post": {
+        "operationId": "abortExceptionMission",
+        "summary": "核实异常后申请人工中止关联任务",
+        "description": "同时校验异常和任务版本、二次确认及原因，沿用 Mission 中止服务并原子保存处置记录。202 仅代表受理，等待 Agent 回执；不直接更改任务为已中止。",
+        "tags": [
+          "异常处置"
+        ],
+        "x-roles": [
+          "OPERATOR"
+        ],
+        "parameters": [
+          {
+            "name": "exception_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "maxLength": 64
+            }
+          },
+          {
+            "$ref": "#/components/parameters/IdempotencyKey"
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ExceptionAbortRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "202": {
+            "description": "Abort accepted, awaiting Agent",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ExceptionAbortResult"
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/Error"
+          },
+          "401": {
+            "$ref": "#/components/responses/Error"
+          },
+          "403": {
+            "$ref": "#/components/responses/Error"
+          },
+          "404": {
+            "$ref": "#/components/responses/Error"
+          },
+          "409": {
+            "$ref": "#/components/responses/Error"
+          },
+          "500": {
+            "$ref": "#/components/responses/Error"
+          }
+        }
+      }
+    },
+    "/auth/registration-options": {
+      "get": {
+        "operationId": "getRegistrationOptions",
+        "summary": "读取公开注册配置及启用站点节点",
+        "description": "仅返回注册可用性、协议版本、站点和节点名称及 ID；不返回邀请码或管理设置。",
+        "tags": [
+          "认证"
+        ],
+        "security": [],
+        "x-roles": [],
+        "responses": {
+          "200": {
+            "description": "Registration options",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/RegistrationOptions"
+                }
+              }
+            }
+          },
+          "500": {
+            "$ref": "#/components/responses/Error"
+          },
+          "503": {
+            "$ref": "#/components/responses/Error"
+          }
+        }
+      }
+    },
+    "/auth/register": {
+      "post": {
+        "operationId": "registerAccount",
+        "summary": "普通用户或邀请码授权运营注册",
+        "description": "本地短信码 1234；运营还须有效邀请码及启用站点。禁止注册 ADMIN。需同意当前版本协议，密码 BCrypt 保存，成功返回短期 JWT。手机号/账号唯一约束避免重复创建；此匿名认证接口不缓存幂等 JWT 响应，超时后应尝试登录核验，不自动重试。",
+        "tags": [
+          "认证"
+        ],
+        "security": [],
+        "x-roles": [],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/RegistrationRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Account created",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/LoginResponse"
+                }
+              }
+            },
+            "headers": {
+              "Location": {
+                "description": "当前用户资源",
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/Error"
+          },
+          "403": {
+            "$ref": "#/components/responses/Error"
+          },
+          "409": {
+            "$ref": "#/components/responses/Error"
+          },
+          "429": {
+            "$ref": "#/components/responses/Error"
+          },
+          "500": {
+            "$ref": "#/components/responses/Error"
+          }
+        }
+      }
+    },
+    "/auth/captcha": {
+      "get": {
+        "operationId": "getLoginCaptcha",
+        "summary": "获取或刷新登录图片验证码",
+        "description": "返回随机 PNG 图片及不透明 ID；120 秒有效，每次校验消耗一次。刷新时可提交 previous_id 作废旧图。全局限流，响应禁止缓存，不返回答案。",
+        "tags": [
+          "认证"
+        ],
+        "x-roles": [],
+        "security": [],
+        "parameters": [
+          {
+            "name": "previous_id",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "maxLength": 64
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Captcha image",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CaptchaResponse"
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/Error"
+          },
+          "429": {
+            "$ref": "#/components/responses/Error"
+          },
+          "500": {
+            "$ref": "#/components/responses/Error"
+          }
+        }
+      }
+    },
+    "/auth/login": {
+      "post": {
+        "operationId": "login",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/LoginRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Logged in",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/LoginResponse"
+                }
+              }
+            },
+            "headers": {
+              "X-Request-Id": {
+                "$ref": "#/components/headers/RequestId"
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/Error"
+          },
+          "401": {
+            "$ref": "#/components/responses/Error"
+          },
+          "429": {
+            "$ref": "#/components/responses/Error"
+          },
+          "500": {
+            "$ref": "#/components/responses/Error"
+          }
+        },
+        "tags": [
+          "认证"
+        ],
+        "summary": "账号密码登录",
+        "description": "真实数据库账号密码登录，服务端决定角色；注册可用性由服务端配置控制。OPERATOR/ADMIN 必须校验图片验证码，USER 可用图片验证码或显式启用的本地开发短信码 1234。错误图片、过期或已使用图片返回 400 CAPTCHA_INVALID；错误开发短信码返回 400 SMS_CODE_INVALID。登录限流，禁用账号拒绝。",
+        "x-roles": [],
+        "security": []
+      }
+    },
+    "/auth/password-reset/verify": {
+      "post": {
+        "operationId": "verifyPasswordReset",
+        "summary": "验证普通用户密码重置身份",
+        "description": "校验启用普通用户绑定手机号、一次性图片验证码及本地开发短信码 1234。成功签发 5 分钟有效的一次性重置凭证；不签发登录 JWT。",
+        "tags": [
+          "认证"
+        ],
+        "security": [],
+        "x-roles": [],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PasswordResetVerifyRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Identity verified",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PasswordResetVerification"
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/Error"
+          },
+          "401": {
+            "$ref": "#/components/responses/Error"
+          },
+          "429": {
+            "$ref": "#/components/responses/Error"
+          },
+          "500": {
+            "$ref": "#/components/responses/Error"
+          }
+        }
+      }
+    },
+    "/auth/password-reset": {
+      "post": {
+        "operationId": "resetPassword",
+        "summary": "使用一次性凭证重置普通用户密码",
+        "description": "一次性重置凭证校验通过后更新 BCrypt 密码并立即消费凭证。新密码须为 8-20 位、同时包含字母和数字且不能与旧密码相同。",
+        "tags": [
+          "认证"
+        ],
+        "security": [],
+        "x-roles": [],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PasswordResetRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Password reset",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PasswordResetResponse"
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/Error"
+          },
+          "401": {
+            "$ref": "#/components/responses/Error"
+          },
+          "409": {
+            "$ref": "#/components/responses/Error"
+          },
+          "429": {
+            "$ref": "#/components/responses/Error"
+          },
+          "500": {
+            "$ref": "#/components/responses/Error"
+          }
+        }
+      }
+    },
+    "/orders": {
+      "post": {
+        "operationId": "createOrder",
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/IdempotencyKey"
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/OrderCreateRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Order created",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/OrderSummary"
+                }
+              }
+            },
+            "headers": {
+              "X-Request-Id": {
+                "$ref": "#/components/headers/RequestId"
+              },
+              "Location": {
+                "$ref": "#/components/headers/Location"
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/Error"
+          },
+          "401": {
+            "$ref": "#/components/responses/Error"
+          },
+          "403": {
+            "$ref": "#/components/responses/Error"
+          },
+          "409": {
+            "$ref": "#/components/responses/Error"
+          },
+          "500": {
+            "$ref": "#/components/responses/Error"
+          }
+        },
+        "tags": [
+          "订单"
+        ],
+        "summary": "创建配送订单",
+        "description": "所属 user_id 来自登录身份。仅生成 CREATED 订单，不启动飞行。",
+        "x-roles": [
+          "USER"
+        ]
+      },
+      "get": {
+        "operationId": "listOrders",
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "成功",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/OrderPage"
+                }
+              }
+            },
+            "headers": {
+              "X-Request-Id": {
+                "$ref": "#/components/headers/RequestId"
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/Error"
+          },
+          "401": {
+            "$ref": "#/components/responses/Error"
+          },
+          "403": {
+            "$ref": "#/components/responses/Error"
+          },
+          "500": {
+            "$ref": "#/components/responses/Error"
+          }
+        },
+        "tags": [
+          "订单"
+        ],
+        "summary": "分页查询订单",
+        "description": "USER 仅查询本人订单；OPERATOR 调度范围；ADMIN 审计范围。",
+        "x-roles": [
+          "USER",
+          "OPERATOR",
+          "ADMIN"
+        ],
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/PageNo"
+          },
+          {
+            "$ref": "#/components/parameters/PageSize"
+          },
+          {
+            "name": "sort_by",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "created_at",
+                "updated_at",
+                "status"
+              ],
+              "default": "created_at"
+            }
+          },
+          {
+            "$ref": "#/components/parameters/SortDirection"
+          },
+          {
+            "name": "status",
+            "in": "query",
+            "schema": {
+              "$ref": "#/components/schemas/OrderStatus"
+            }
+          },
+          {
+            "name": "keyword",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "maxLength": 100
+            },
+            "description": "Search order number, station ID or node ID."
+          },
+          {
+            "name": "created_from",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "format": "date-time"
+            }
+          },
+          {
+            "name": "created_to",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "format": "date-time"
+            },
+            "description": "Exclusive upper bound."
+          }
+        ]
+      }
+    },
+    "/orders/{order_id}": {
+      "get": {
+        "operationId": "getOrder",
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/OrderId"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Order detail",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/OrderDetail"
+                }
+              }
+            },
+            "headers": {
+              "X-Request-Id": {
+                "$ref": "#/components/headers/RequestId"
+              }
+            }
+          },
+          "401": {
+            "$ref": "#/components/responses/Error"
+          },
+          "403": {
+            "$ref": "#/components/responses/Error"
+          },
+          "404": {
+            "$ref": "#/components/responses/Error"
+          },
+          "500": {
+            "$ref": "#/components/responses/Error"
+          }
+        },
+        "tags": [
+          "订单"
+        ],
+        "summary": "查询订单状态快照",
+        "description": "校验订单归属。当前响应为摘要，不包含收件详情和事件时间线。",
+        "x-roles": [
+          "USER",
+          "OPERATOR",
+          "ADMIN"
+        ]
+      }
+    },
+    "/orders/{order_id}/confirm": {
+      "post": {
+        "operationId": "confirmOrder",
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/OrderId"
+          },
+          {
+            "$ref": "#/components/parameters/IdempotencyKey"
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/OrderActionRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Order confirmed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/OrderSummary"
+                }
+              }
+            },
+            "headers": {
+              "X-Request-Id": {
+                "$ref": "#/components/headers/RequestId"
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/Error"
+          },
+          "401": {
+            "$ref": "#/components/responses/Error"
+          },
+          "403": {
+            "$ref": "#/components/responses/Error"
+          },
+          "404": {
+            "$ref": "#/components/responses/Error"
+          },
+          "409": {
+            "$ref": "#/components/responses/Error"
+          },
+          "500": {
+            "$ref": "#/components/responses/Error"
+          }
+        },
+        "tags": [
+          "订单"
+        ],
+        "summary": "确认订单",
+        "description": "按共享状态机及 expected_version 确认；禁止跳过 CREATED/CONFIRMED。",
+        "x-roles": [
+          "OPERATOR"
+        ]
+      }
+    },
+    "/orders/{order_id}/cancel": {
+      "post": {
+        "operationId": "cancelOrder",
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/OrderId"
+          },
+          {
+            "$ref": "#/components/parameters/IdempotencyKey"
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/OrderActionRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Order cancelled",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/OrderSummary"
+                }
+              }
+            },
+            "headers": {
+              "X-Request-Id": {
+                "$ref": "#/components/headers/RequestId"
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/Error"
+          },
+          "401": {
+            "$ref": "#/components/responses/Error"
+          },
+          "403": {
+            "$ref": "#/components/responses/Error"
+          },
+          "404": {
+            "$ref": "#/components/responses/Error"
+          },
+          "409": {
+            "$ref": "#/components/responses/Error"
+          },
+          "500": {
+            "$ref": "#/components/responses/Error"
+          }
+        },
+        "tags": [
+          "订单"
+        ],
+        "summary": "取消未开始配送的订单",
+        "description": "USER 仅本人；只允许起飞前且尚未提交 MISSION_START 的合法取消；已有执行/待发启动命令返回409，请走任务中止。",
+        "x-roles": [
+          "USER",
+          "OPERATOR"
+        ]
+      }
+    },
+    "/missions": {
+      "post": {
+        "operationId": "createMission",
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/IdempotencyKey"
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/MissionCreateRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Mission created",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/MissionSummary"
+                }
+              }
+            },
+            "headers": {
+              "X-Request-Id": {
+                "$ref": "#/components/headers/RequestId"
+              },
+              "Location": {
+                "$ref": "#/components/headers/Location"
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/Error"
+          },
+          "401": {
+            "$ref": "#/components/responses/Error"
+          },
+          "403": {
+            "$ref": "#/components/responses/Error"
+          },
+          "409": {
+            "$ref": "#/components/responses/Error"
+          },
+          "500": {
+            "$ref": "#/components/responses/Error"
+          }
+        },
+        "tags": [
+          "任务"
+        ],
+        "summary": "分配并创建任务",
+        "description": "订单已确认；Drone/Agent 绑定有效且可用。事务内 CREATED→ASSIGNED，冻结目标快照。",
+        "x-roles": [
+          "OPERATOR"
+        ]
+      },
+      "get": {
+        "operationId": "listMissions",
+        "tags": [
+          "任务"
+        ],
+        "summary": "分页查询任务",
+        "description": "USER仅本人订单；OPERATOR调度范围；ADMIN审计范围。",
+        "x-roles": [
+          "USER",
+          "OPERATOR",
+          "ADMIN"
+        ],
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "成功",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/MissionPage"
+                }
+              }
+            },
+            "headers": {
+              "X-Request-Id": {
+                "$ref": "#/components/headers/RequestId"
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/Error"
+          },
+          "401": {
+            "$ref": "#/components/responses/Error"
+          },
+          "403": {
+            "$ref": "#/components/responses/Error"
+          },
+          "500": {
+            "$ref": "#/components/responses/Error"
+          }
+        },
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/PageNo"
+          },
+          {
+            "$ref": "#/components/parameters/PageSize"
+          },
+          {
+            "name": "sort_by",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "created_at",
+                "updated_at",
+                "status"
+              ],
+              "default": "created_at"
+            }
+          },
+          {
+            "$ref": "#/components/parameters/SortDirection"
+          },
+          {
+            "name": "status",
+            "in": "query",
+            "schema": {
+              "$ref": "#/components/schemas/MissionStatus"
+            }
+          }
+        ]
+      }
+    },
+    "/missions/{mission_id}": {
+      "get": {
+        "operationId": "getMission",
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/MissionId"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Mission detail",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/MissionDetail"
+                }
+              }
+            },
+            "headers": {
+              "X-Request-Id": {
+                "$ref": "#/components/headers/RequestId"
+              }
+            }
+          },
+          "401": {
+            "$ref": "#/components/responses/Error"
+          },
+          "403": {
+            "$ref": "#/components/responses/Error"
+          },
+          "404": {
+            "$ref": "#/components/responses/Error"
+          },
+          "500": {
+            "$ref": "#/components/responses/Error"
+          }
+        },
+        "tags": [
+          "任务"
+        ],
+        "summary": "查询任务快照",
+        "description": "USER 必须拥有绑定订单；快照不能由客户端任意更新。",
+        "x-roles": [
+          "USER",
+          "OPERATOR",
+          "ADMIN"
+        ]
+      }
+    },
+    "/missions/{mission_id}/start": {
+      "post": {
+        "operationId": "startMission",
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/MissionId"
+          },
+          {
+            "$ref": "#/components/parameters/IdempotencyKey"
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/MissionActionRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "202": {
+            "description": "命令已持久化受理，尚未证明执行成功",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CommandSummary"
+                }
+              }
+            },
+            "headers": {
+              "X-Request-Id": {
+                "$ref": "#/components/headers/RequestId"
+              },
+              "Location": {
+                "$ref": "#/components/headers/Location"
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/Error"
+          },
+          "401": {
+            "$ref": "#/components/responses/Error"
+          },
+          "403": {
+            "$ref": "#/components/responses/Error"
+          },
+          "404": {
+            "$ref": "#/components/responses/Error"
+          },
+          "409": {
+            "$ref": "#/components/responses/Error"
+          },
+          "500": {
+            "$ref": "#/components/responses/Error"
+          }
+        },
+        "tags": [
+          "任务"
+        ],
+        "summary": "受理任务启动命令",
+        "description": "事务写入命令和 outbox，返回202和CommandSummary；不代表已发送、已起飞或完成。",
+        "x-roles": [
+          "OPERATOR"
+        ]
+      }
+    },
+    "/missions/{mission_id}/abort": {
+      "post": {
+        "operationId": "abortMission",
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/MissionId"
+          },
+          {
+            "$ref": "#/components/parameters/IdempotencyKey"
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/MissionActionRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "202": {
+            "description": "命令已持久化受理，尚未证明执行成功",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CommandSummary"
+                }
+              }
+            },
+            "headers": {
+              "X-Request-Id": {
+                "$ref": "#/components/headers/RequestId"
+              },
+              "Location": {
+                "$ref": "#/components/headers/Location"
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/Error"
+          },
+          "401": {
+            "$ref": "#/components/responses/Error"
+          },
+          "403": {
+            "$ref": "#/components/responses/Error"
+          },
+          "404": {
+            "$ref": "#/components/responses/Error"
+          },
+          "409": {
+            "$ref": "#/components/responses/Error"
+          },
+          "500": {
+            "$ref": "#/components/responses/Error"
+          }
+        },
+        "tags": [
+          "任务"
+        ],
+        "summary": "受理任务中止命令",
+        "description": "校验版本和合法阶段；禁止新业务动作，等待Agent事实，不把受理直接写成ABORTED。",
+        "x-roles": [
+          "OPERATOR"
+        ]
+      }
+    },
+    "/missions/{mission_id}/events": {
+      "get": {
+        "operationId": "listMissionEvents",
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/MissionId"
+          },
+          {
+            "name": "after_sequence",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          {
+            "$ref": "#/components/parameters/EventLimit"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Mission events",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/MissionEvent"
+                  }
+                }
+              }
+            },
+            "headers": {
+              "X-Request-Id": {
+                "$ref": "#/components/headers/RequestId"
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/Error"
+          },
+          "401": {
+            "$ref": "#/components/responses/Error"
+          },
+          "403": {
+            "$ref": "#/components/responses/Error"
+          },
+          "404": {
+            "$ref": "#/components/responses/Error"
+          },
+          "500": {
+            "$ref": "#/components/responses/Error"
+          }
+        },
+        "tags": [
+          "任务"
+        ],
+        "summary": "增量查询任务事件",
+        "description": "按sequence升序，after_sequence为独占游标。USER仅本人订单；只返回允许展示的业务事件。",
+        "x-roles": [
+          "USER",
+          "OPERATOR",
+          "ADMIN"
+        ]
+      }
+    },
+    "/missions/{mission_id}/track": {
+      "get": {
+        "operationId": "getMissionTrack",
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/MissionId"
+          },
+          {
+            "$ref": "#/components/parameters/FromTime"
+          },
+          {
+            "$ref": "#/components/parameters/ToTime"
+          },
+          {
+            "$ref": "#/components/parameters/TrackLimit"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Mission track",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/TrackPoint"
+                  }
+                }
+              }
+            },
+            "headers": {
+              "X-Request-Id": {
+                "$ref": "#/components/headers/RequestId"
+              }
+            }
+          },
+          "401": {
+            "$ref": "#/components/responses/Error"
+          },
+          "403": {
+            "$ref": "#/components/responses/Error"
+          },
+          "404": {
+            "$ref": "#/components/responses/Error"
+          },
+          "500": {
+            "$ref": "#/components/responses/Error"
+          }
+        },
+        "tags": [
+          "任务"
+        ],
+        "summary": "查询有界轨迹窗口",
+        "description": "USER仅本人订单。默认最近15分钟，最大24小时；达到limit时缩小时间窗口继续查询，不宣称返回全部历史。",
+        "x-roles": [
+          "USER",
+          "OPERATOR",
+          "ADMIN"
+        ]
+      }
+    },
+    "/drones": {
+      "get": {
+        "operationId": "listDrones",
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "成功",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/DronePage"
+                }
+              }
+            },
+            "headers": {
+              "X-Request-Id": {
+                "$ref": "#/components/headers/RequestId"
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/Error"
+          },
+          "401": {
+            "$ref": "#/components/responses/Error"
+          },
+          "403": {
+            "$ref": "#/components/responses/Error"
+          },
+          "500": {
+            "$ref": "#/components/responses/Error"
+          }
+        },
+        "tags": [
+          "设备"
+        ],
+        "summary": "分页查询无人机",
+        "description": "资产与实际在线/活动任务状态分开，不能因列表查询自动释放设备。",
+        "x-roles": [
+          "OPERATOR",
+          "ADMIN"
+        ],
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/PageNo"
+          },
+          {
+            "$ref": "#/components/parameters/PageSize"
+          },
+          {
+            "name": "sort_by",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "drone_id",
+                "drone_name",
+                "status"
+              ],
+              "default": "drone_id"
+            }
+          },
+          {
+            "$ref": "#/components/parameters/SortDirection"
+          },
+          {
+            "name": "status",
+            "in": "query",
+            "schema": {
+              "$ref": "#/components/schemas/DroneStatus"
+            }
+          }
+        ]
+      }
+    },
+    "/agents": {
+      "get": {
+        "operationId": "listAgents",
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "成功",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AgentPage"
+                }
+              }
+            },
+            "headers": {
+              "X-Request-Id": {
+                "$ref": "#/components/headers/RequestId"
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/Error"
+          },
+          "401": {
+            "$ref": "#/components/responses/Error"
+          },
+          "403": {
+            "$ref": "#/components/responses/Error"
+          },
+          "500": {
+            "$ref": "#/components/responses/Error"
+          }
+        },
+        "tags": [
+          "设备"
+        ],
+        "summary": "分页查询Agent",
+        "description": "last_heartbeat_at必须结合有效期判断；retained不代表实时。",
+        "x-roles": [
+          "OPERATOR",
+          "ADMIN"
+        ],
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/PageNo"
+          },
+          {
+            "$ref": "#/components/parameters/PageSize"
+          },
+          {
+            "name": "sort_by",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "agent_id",
+                "last_heartbeat_at",
+                "status"
+              ],
+              "default": "agent_id"
+            }
+          },
+          {
+            "$ref": "#/components/parameters/SortDirection"
+          },
+          {
+            "name": "status",
+            "in": "query",
+            "schema": {
+              "$ref": "#/components/schemas/AgentStatus"
+            }
+          }
+        ]
+      }
+    },
+    "/admin/stations": {
+      "get": {
+        "operationId": "listStations",
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "成功",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AdminStationPage"
+                }
+              }
+            },
+            "headers": {
+              "X-Request-Id": {
+                "$ref": "#/components/headers/RequestId"
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/Error"
+          },
+          "401": {
+            "$ref": "#/components/responses/Error"
+          },
+          "403": {
+            "$ref": "#/components/responses/Error"
+          },
+          "500": {
+            "$ref": "#/components/responses/Error"
+          }
+        },
+        "tags": [
+          "基础数据"
+        ],
+        "summary": "管理端分页查询配送站",
+        "description": "包含启用和停用主数据。",
+        "x-roles": [
+          "ADMIN"
+        ],
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/PageNo"
+          },
+          {
+            "$ref": "#/components/parameters/PageSize"
+          },
+          {
+            "name": "sort_by",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "station_id",
+                "station_name"
+              ],
+              "default": "station_id"
+            }
+          },
+          {
+            "$ref": "#/components/parameters/SortDirection"
+          }
+        ]
+      },
+      "post": {
+        "operationId": "createStation",
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/StationCreateRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Station created",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AdminStationSummary"
+                }
+              }
+            },
+            "headers": {
+              "X-Request-Id": {
+                "$ref": "#/components/headers/RequestId"
+              },
+              "Location": {
+                "$ref": "#/components/headers/Location"
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/Error"
+          },
+          "401": {
+            "$ref": "#/components/responses/Error"
+          },
+          "403": {
+            "$ref": "#/components/responses/Error"
+          },
+          "409": {
+            "$ref": "#/components/responses/Error"
+          },
+          "500": {
+            "$ref": "#/components/responses/Error"
+          }
+        },
+        "tags": [
+          "基础数据"
+        ],
+        "summary": "创建配送站",
+        "description": "station_id由后端生成；坐标保存WGS84。",
+        "x-roles": [
+          "ADMIN"
+        ],
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/IdempotencyKey"
+          }
+        ]
+      }
+    },
+    "/admin/nodes": {
+      "get": {
+        "operationId": "listNodes",
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "成功",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AdminNodePage"
+                }
+              }
+            },
+            "headers": {
+              "X-Request-Id": {
+                "$ref": "#/components/headers/RequestId"
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/Error"
+          },
+          "401": {
+            "$ref": "#/components/responses/Error"
+          },
+          "403": {
+            "$ref": "#/components/responses/Error"
+          },
+          "500": {
+            "$ref": "#/components/responses/Error"
+          }
+        },
+        "tags": [
+          "基础数据"
+        ],
+        "summary": "管理端分页查询收货节点",
+        "description": "包含启用和停用主数据。",
+        "x-roles": [
+          "ADMIN"
+        ],
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/PageNo"
+          },
+          {
+            "$ref": "#/components/parameters/PageSize"
+          },
+          {
+            "name": "sort_by",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "node_id",
+                "node_name"
+              ],
+              "default": "node_id"
+            }
+          },
+          {
+            "$ref": "#/components/parameters/SortDirection"
+          }
+        ]
+      },
+      "post": {
+        "operationId": "createNode",
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/NodeCreateRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Node created",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AdminNodeSummary"
+                }
+              }
+            },
+            "headers": {
+              "X-Request-Id": {
+                "$ref": "#/components/headers/RequestId"
+              },
+              "Location": {
+                "$ref": "#/components/headers/Location"
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/Error"
+          },
+          "401": {
+            "$ref": "#/components/responses/Error"
+          },
+          "403": {
+            "$ref": "#/components/responses/Error"
+          },
+          "409": {
+            "$ref": "#/components/responses/Error"
+          },
+          "500": {
+            "$ref": "#/components/responses/Error"
+          }
+        },
+        "tags": [
+          "基础数据"
+        ],
+        "summary": "创建收货节点",
+        "description": "node_id由后端生成；启用节点的Tag必须唯一。",
+        "x-roles": [
+          "ADMIN"
+        ],
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/IdempotencyKey"
+          }
+        ]
+      }
+    },
+    "/media-streams/{drone_id}/playback": {
+      "get": {
+        "operationId": "getMediaPlayback",
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/DroneId"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Authorized playback",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/MediaPlaybackResponse"
+                }
+              }
+            },
+            "headers": {
+              "X-Request-Id": {
+                "$ref": "#/components/headers/RequestId"
+              }
+            }
+          },
+          "401": {
+            "$ref": "#/components/responses/Error"
+          },
+          "403": {
+            "$ref": "#/components/responses/Error"
+          },
+          "404": {
+            "$ref": "#/components/responses/Error"
+          },
+          "500": {
+            "$ref": "#/components/responses/Error"
+          }
+        },
+        "tags": [
+          "媒体"
+        ],
+        "summary": "获取授权播放信息",
+        "description": "媒体为后续模块；未实现时不能返回伪造播放地址。仅授权业务，不转发视频。",
+        "x-roles": [
+          "OPERATOR"
+        ]
+      }
+    },
+    "/auth/me": {
+      "get": {
+        "operationId": "getCurrentUser",
+        "tags": [
+          "认证"
+        ],
+        "summary": "查询当前用户",
+        "description": "从服务端登录上下文读取，不信任前端传来的角色。",
+        "x-roles": [
+          "USER",
+          "OPERATOR",
+          "ADMIN"
+        ],
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "成功",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CurrentUser"
+                }
+              }
+            },
+            "headers": {
+              "X-Request-Id": {
+                "$ref": "#/components/headers/RequestId"
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/Error"
+          },
+          "401": {
+            "$ref": "#/components/responses/Error"
+          },
+          "403": {
+            "$ref": "#/components/responses/Error"
+          },
+          "500": {
+            "$ref": "#/components/responses/Error"
+          }
+        }
+      }
+    },
+    "/commands/{command_id}": {
+      "get": {
+        "operationId": "getCommand",
+        "tags": [
+          "命令"
+        ],
+        "summary": "查询异步命令结果",
+        "description": "返回当前处理状态而非首次202快照；按任务运营/审计范围授权。",
+        "x-roles": [
+          "OPERATOR",
+          "ADMIN"
+        ],
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "成功",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CommandSummary"
+                }
+              }
+            },
+            "headers": {
+              "X-Request-Id": {
+                "$ref": "#/components/headers/RequestId"
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/Error"
+          },
+          "401": {
+            "$ref": "#/components/responses/Error"
+          },
+          "403": {
+            "$ref": "#/components/responses/Error"
+          },
+          "404": {
+            "$ref": "#/components/responses/Error"
+          },
+          "500": {
+            "$ref": "#/components/responses/Error"
+          }
+        },
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/CommandId"
+          }
+        ]
+      }
+    },
+    "/stations": {
+      "get": {
+        "operationId": "listAvailableStations",
+        "tags": [
+          "基础数据"
+        ],
+        "summary": "查询可下单配送站",
+        "description": "只返回ENABLED站点，供下单选择。",
+        "x-roles": [
+          "USER",
+          "OPERATOR",
+          "ADMIN"
+        ],
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "成功",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/StationPage"
+                }
+              }
+            },
+            "headers": {
+              "X-Request-Id": {
+                "$ref": "#/components/headers/RequestId"
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/Error"
+          },
+          "401": {
+            "$ref": "#/components/responses/Error"
+          },
+          "403": {
+            "$ref": "#/components/responses/Error"
+          },
+          "500": {
+            "$ref": "#/components/responses/Error"
+          }
+        },
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/PageNo"
+          },
+          {
+            "$ref": "#/components/parameters/PageSize"
+          },
+          {
+            "name": "sort_by",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "station_id",
+                "station_name"
+              ],
+              "default": "station_id"
+            }
+          },
+          {
+            "$ref": "#/components/parameters/SortDirection"
+          }
+        ]
+      }
+    },
+    "/nodes": {
+      "get": {
+        "operationId": "listAvailableNodes",
+        "tags": [
+          "基础数据"
+        ],
+        "summary": "查询可下单收货节点",
+        "description": "只返回ENABLED节点，供下单选择。",
+        "x-roles": [
+          "USER",
+          "OPERATOR",
+          "ADMIN"
+        ],
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "成功",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/NodePage"
+                }
+              }
+            },
+            "headers": {
+              "X-Request-Id": {
+                "$ref": "#/components/headers/RequestId"
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/Error"
+          },
+          "401": {
+            "$ref": "#/components/responses/Error"
+          },
+          "403": {
+            "$ref": "#/components/responses/Error"
+          },
+          "500": {
+            "$ref": "#/components/responses/Error"
+          }
+        },
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/PageNo"
+          },
+          {
+            "$ref": "#/components/parameters/PageSize"
+          },
+          {
+            "name": "sort_by",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "node_id",
+                "node_name"
+              ],
+              "default": "node_id"
+            }
+          },
+          {
+            "$ref": "#/components/parameters/SortDirection"
+          }
+        ]
+      }
+    },
+    "/admin/overview": {
+      "get": {
+        "operationId": "getAdminOverview",
+        "summary": "读取管理员总览统计",
+        "description": "返回当前数据库中的账号、主数据、Mission 和审计数量；不包含实时地图或视频。",
+        "tags": [
+          "管理员"
+        ],
+        "x-roles": [
+          "ADMIN"
+        ],
+        "responses": {
+          "200": {
+            "description": "成功",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AdminOverview"
+                }
+              }
+            }
+          },
+          "401": {
+            "$ref": "#/components/responses/Error"
+          },
+          "403": {
+            "$ref": "#/components/responses/Error"
+          },
+          "500": {
+            "$ref": "#/components/responses/Error"
+          }
+        }
+      }
+    },
+    "/admin/accounts": {
+      "get": {
+        "operationId": "listAdminAccounts",
+        "summary": "分页查询管理账号",
+        "tags": [
+          "管理员"
+        ],
+        "x-roles": [
+          "ADMIN"
+        ],
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/PageNo"
+          },
+          {
+            "$ref": "#/components/parameters/PageSize"
+          },
+          {
+            "name": "sort_by",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "created_at",
+                "display_name",
+                "user_id"
+              ],
+              "default": "created_at"
+            }
+          },
+          {
+            "$ref": "#/components/parameters/SortDirection"
+          },
+          {
+            "name": "role",
+            "in": "query",
+            "schema": {
+              "$ref": "#/components/schemas/RoleCode"
+            }
+          },
+          {
+            "name": "enabled",
+            "in": "query",
+            "schema": {
+              "type": "boolean"
+            }
+          },
+          {
+            "name": "keyword",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "maxLength": 100
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "成功",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AdminAccountPage"
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/Error"
+          },
+          "401": {
+            "$ref": "#/components/responses/Error"
+          },
+          "403": {
+            "$ref": "#/components/responses/Error"
+          },
+          "500": {
+            "$ref": "#/components/responses/Error"
+          }
+        }
+      },
+      "post": {
+        "operationId": "createAdminAccount",
+        "summary": "管理员创建普通用户或运营账号",
+        "description": "新账号使用不可预测的初始密码哈希；普通用户通过既有开发找回流程设置密码，不发送真实短信。",
+        "tags": [
+          "管理员"
+        ],
+        "x-roles": [
+          "ADMIN"
+        ],
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/IdempotencyKey"
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AdminAccountCreateRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "已创建",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AdminAccountSummary"
+                }
+              }
+            },
+            "headers": {
+              "Location": {
+                "$ref": "#/components/headers/Location"
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/Error"
+          },
+          "401": {
+            "$ref": "#/components/responses/Error"
+          },
+          "403": {
+            "$ref": "#/components/responses/Error"
+          },
+          "409": {
+            "$ref": "#/components/responses/Error"
+          },
+          "500": {
+            "$ref": "#/components/responses/Error"
+          }
+        }
+      }
+    },
+    "/admin/accounts/{user_id}/status": {
+      "post": {
+        "operationId": "setAdminAccountStatus",
+        "summary": "启用或停用账号",
+        "tags": [
+          "管理员"
+        ],
+        "x-roles": [
+          "ADMIN"
+        ],
+        "parameters": [
+          {
+            "name": "user_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          {
+            "$ref": "#/components/parameters/IdempotencyKey"
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AdminStatusUpdateRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "已更新",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AdminAccountSummary"
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/Error"
+          },
+          "401": {
+            "$ref": "#/components/responses/Error"
+          },
+          "403": {
+            "$ref": "#/components/responses/Error"
+          },
+          "404": {
+            "$ref": "#/components/responses/Error"
+          },
+          "409": {
+            "$ref": "#/components/responses/Error"
+          },
+          "500": {
+            "$ref": "#/components/responses/Error"
+          }
+        }
+      }
+    },
+    "/admin/operator-applications": {
+      "get": {
+        "operationId": "listOperatorApplications",
+        "summary": "分页查询运营注册申请",
+        "description": "邀请码 1234 的既有直接注册流程保持不变；本接口为已有或后续导入的申请记录提供管理能力。",
+        "tags": [
+          "管理员"
+        ],
+        "x-roles": [
+          "ADMIN"
+        ],
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/PageNo"
+          },
+          {
+            "$ref": "#/components/parameters/PageSize"
+          },
+          {
+            "name": "sort_by",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "created_at",
+                "applicant_name",
+                "status"
+              ],
+              "default": "created_at"
+            }
+          },
+          {
+            "$ref": "#/components/parameters/SortDirection"
+          },
+          {
+            "name": "status",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "PENDING",
+                "APPROVED",
+                "REJECTED"
+              ]
+            }
+          },
+          {
+            "name": "keyword",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "maxLength": 100
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "成功",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AdminOperatorApplicationPage"
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/Error"
+          },
+          "401": {
+            "$ref": "#/components/responses/Error"
+          },
+          "403": {
+            "$ref": "#/components/responses/Error"
+          },
+          "500": {
+            "$ref": "#/components/responses/Error"
+          }
+        }
+      }
+    },
+    "/admin/operator-applications/{application_id}/review": {
+      "post": {
+        "operationId": "reviewOperatorApplication",
+        "summary": "审核运营注册申请",
+        "tags": [
+          "管理员"
+        ],
+        "x-roles": [
+          "ADMIN"
+        ],
+        "parameters": [
+          {
+            "name": "application_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          {
+            "$ref": "#/components/parameters/IdempotencyKey"
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AdminApplicationReviewRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "已审核",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AdminOperatorApplicationSummary"
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/Error"
+          },
+          "401": {
+            "$ref": "#/components/responses/Error"
+          },
+          "403": {
+            "$ref": "#/components/responses/Error"
+          },
+          "404": {
+            "$ref": "#/components/responses/Error"
+          },
+          "409": {
+            "$ref": "#/components/responses/Error"
+          },
+          "500": {
+            "$ref": "#/components/responses/Error"
+          }
+        }
+      }
+    },
+    "/admin/roles": {
+      "get": {
+        "operationId": "listAdminRoles",
+        "summary": "读取固定角色权限",
+        "description": "第一阶段固定 USER、OPERATOR、ADMIN，只读且不可动态授权。",
+        "tags": [
+          "管理员"
+        ],
+        "x-roles": [
+          "ADMIN"
+        ],
+        "responses": {
+          "200": {
+            "description": "成功",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AdminRoleList"
+                }
+              }
+            }
+          },
+          "401": {
+            "$ref": "#/components/responses/Error"
+          },
+          "403": {
+            "$ref": "#/components/responses/Error"
+          },
+          "500": {
+            "$ref": "#/components/responses/Error"
+          }
+        }
+      }
+    },
+    "/admin/drones": {
+      "get": {
+        "operationId": "listAdminDrones",
+        "summary": "分页查询全部无人机",
+        "tags": [
+          "管理员"
+        ],
+        "x-roles": [
+          "ADMIN"
+        ],
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/PageNo"
+          },
+          {
+            "$ref": "#/components/parameters/PageSize"
+          },
+          {
+            "name": "sort_by",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "created_at",
+                "drone_name",
+                "drone_id"
+              ],
+              "default": "created_at"
+            }
+          },
+          {
+            "$ref": "#/components/parameters/SortDirection"
+          },
+          {
+            "name": "enabled",
+            "in": "query",
+            "schema": {
+              "type": "boolean"
+            }
+          },
+          {
+            "name": "keyword",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "maxLength": 100
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "成功",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AdminDronePage"
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/Error"
+          },
+          "401": {
+            "$ref": "#/components/responses/Error"
+          },
+          "403": {
+            "$ref": "#/components/responses/Error"
+          },
+          "500": {
+            "$ref": "#/components/responses/Error"
+          }
+        }
+      },
+      "post": {
+        "operationId": "createAdminDrone",
+        "summary": "登记无人机",
+        "tags": [
+          "管理员"
+        ],
+        "x-roles": [
+          "ADMIN"
+        ],
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/IdempotencyKey"
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AdminDroneCreateRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "已创建",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AdminDroneSummary"
+                }
+              }
+            },
+            "headers": {
+              "Location": {
+                "$ref": "#/components/headers/Location"
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/Error"
+          },
+          "401": {
+            "$ref": "#/components/responses/Error"
+          },
+          "403": {
+            "$ref": "#/components/responses/Error"
+          },
+          "409": {
+            "$ref": "#/components/responses/Error"
+          },
+          "500": {
+            "$ref": "#/components/responses/Error"
+          }
+        }
+      }
+    },
+    "/admin/drones/{drone_id}/status": {
+      "post": {
+        "operationId": "setAdminDroneStatus",
+        "summary": "启用或停用无人机",
+        "tags": [
+          "管理员"
+        ],
+        "x-roles": [
+          "ADMIN"
+        ],
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/DroneId"
+          },
+          {
+            "$ref": "#/components/parameters/IdempotencyKey"
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AdminStatusUpdateRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "已更新",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AdminDroneSummary"
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/Error"
+          },
+          "401": {
+            "$ref": "#/components/responses/Error"
+          },
+          "403": {
+            "$ref": "#/components/responses/Error"
+          },
+          "404": {
+            "$ref": "#/components/responses/Error"
+          },
+          "409": {
+            "$ref": "#/components/responses/Error"
+          },
+          "500": {
+            "$ref": "#/components/responses/Error"
+          }
+        }
+      }
+    },
+    "/admin/agents": {
+      "get": {
+        "operationId": "listAdminAgents",
+        "summary": "分页查询全部 Agent",
+        "tags": [
+          "管理员"
+        ],
+        "x-roles": [
+          "ADMIN"
+        ],
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/PageNo"
+          },
+          {
+            "$ref": "#/components/parameters/PageSize"
+          },
+          {
+            "name": "sort_by",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "created_at",
+                "agent_name",
+                "agent_id"
+              ],
+              "default": "created_at"
+            }
+          },
+          {
+            "$ref": "#/components/parameters/SortDirection"
+          },
+          {
+            "name": "enabled",
+            "in": "query",
+            "schema": {
+              "type": "boolean"
+            }
+          },
+          {
+            "name": "keyword",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "maxLength": 100
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "成功",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AdminAgentPage"
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/Error"
+          },
+          "401": {
+            "$ref": "#/components/responses/Error"
+          },
+          "403": {
+            "$ref": "#/components/responses/Error"
+          },
+          "500": {
+            "$ref": "#/components/responses/Error"
+          }
+        }
+      },
+      "post": {
+        "operationId": "createAdminAgent",
+        "summary": "注册 Agent",
+        "description": "仅登记主数据，不执行实机连接或健康检查。",
+        "tags": [
+          "管理员"
+        ],
+        "x-roles": [
+          "ADMIN"
+        ],
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/IdempotencyKey"
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AdminAgentCreateRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "已创建",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AdminAgentSummary"
+                }
+              }
+            },
+            "headers": {
+              "Location": {
+                "$ref": "#/components/headers/Location"
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/Error"
+          },
+          "401": {
+            "$ref": "#/components/responses/Error"
+          },
+          "403": {
+            "$ref": "#/components/responses/Error"
+          },
+          "409": {
+            "$ref": "#/components/responses/Error"
+          },
+          "500": {
+            "$ref": "#/components/responses/Error"
+          }
+        }
+      }
+    },
+    "/admin/agents/{agent_id}/status": {
+      "post": {
+        "operationId": "setAdminAgentStatus",
+        "summary": "启用或停用 Agent",
+        "tags": [
+          "管理员"
+        ],
+        "x-roles": [
+          "ADMIN"
+        ],
+        "parameters": [
+          {
+            "name": "agent_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          {
+            "$ref": "#/components/parameters/IdempotencyKey"
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AdminStatusUpdateRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "已更新",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AdminAgentSummary"
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/Error"
+          },
+          "401": {
+            "$ref": "#/components/responses/Error"
+          },
+          "403": {
+            "$ref": "#/components/responses/Error"
+          },
+          "404": {
+            "$ref": "#/components/responses/Error"
+          },
+          "409": {
+            "$ref": "#/components/responses/Error"
+          },
+          "500": {
+            "$ref": "#/components/responses/Error"
+          }
+        }
+      }
+    },
+    "/admin/stations/{station_id}/status": {
+      "post": {
+        "operationId": "setAdminStationStatus",
+        "summary": "启用或停用配送站",
+        "tags": [
+          "管理员"
+        ],
+        "x-roles": [
+          "ADMIN"
+        ],
+        "parameters": [
+          {
+            "name": "station_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          {
+            "$ref": "#/components/parameters/IdempotencyKey"
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AdminStatusUpdateRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "已更新",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AdminStationSummary"
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/Error"
+          },
+          "401": {
+            "$ref": "#/components/responses/Error"
+          },
+          "403": {
+            "$ref": "#/components/responses/Error"
+          },
+          "404": {
+            "$ref": "#/components/responses/Error"
+          },
+          "409": {
+            "$ref": "#/components/responses/Error"
+          },
+          "500": {
+            "$ref": "#/components/responses/Error"
+          }
+        }
+      }
+    },
+    "/admin/nodes/{node_id}/status": {
+      "post": {
+        "operationId": "setAdminNodeStatus",
+        "summary": "启用或停用收货节点",
+        "tags": [
+          "管理员"
+        ],
+        "x-roles": [
+          "ADMIN"
+        ],
+        "parameters": [
+          {
+            "name": "node_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          {
+            "$ref": "#/components/parameters/IdempotencyKey"
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AdminStatusUpdateRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "已更新",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AdminNodeSummary"
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/Error"
+          },
+          "401": {
+            "$ref": "#/components/responses/Error"
+          },
+          "403": {
+            "$ref": "#/components/responses/Error"
+          },
+          "404": {
+            "$ref": "#/components/responses/Error"
+          },
+          "409": {
+            "$ref": "#/components/responses/Error"
+          },
+          "500": {
+            "$ref": "#/components/responses/Error"
+          }
+        }
+      }
+    },
+    "/admin/missions": {
+      "get": {
+        "operationId": "listAdminMissions",
+        "summary": "分页查询 Mission 普通列表",
+        "description": "只返回数据库快照，不提供实时地图、配送进度推送、视频或监控动作。",
+        "tags": [
+          "管理员"
+        ],
+        "x-roles": [
+          "ADMIN"
+        ],
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/PageNo"
+          },
+          {
+            "$ref": "#/components/parameters/PageSize"
+          },
+          {
+            "name": "sort_by",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "created_at",
+                "updated_at",
+                "status"
+              ],
+              "default": "created_at"
+            }
+          },
+          {
+            "$ref": "#/components/parameters/SortDirection"
+          },
+          {
+            "name": "status",
+            "in": "query",
+            "schema": {
+              "$ref": "#/components/schemas/MissionStatus"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "成功",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/MissionPage"
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/Error"
+          },
+          "401": {
+            "$ref": "#/components/responses/Error"
+          },
+          "403": {
+            "$ref": "#/components/responses/Error"
+          },
+          "500": {
+            "$ref": "#/components/responses/Error"
+          }
+        }
+      }
+    },
+    "/admin/audit-logs": {
+      "get": {
+        "operationId": "listAdminAuditLogs",
+        "summary": "分页查询审计日志",
+        "tags": [
+          "管理员"
+        ],
+        "x-roles": [
+          "ADMIN"
+        ],
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/PageNo"
+          },
+          {
+            "$ref": "#/components/parameters/PageSize"
+          },
+          {
+            "name": "sort_by",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "occurred_at",
+                "action",
+                "actor_id"
+              ],
+              "default": "occurred_at"
+            }
+          },
+          {
+            "$ref": "#/components/parameters/SortDirection"
+          },
+          {
+            "name": "keyword",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "maxLength": 100
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "成功",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AdminAuditLogPage"
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/Error"
+          },
+          "401": {
+            "$ref": "#/components/responses/Error"
+          },
+          "403": {
+            "$ref": "#/components/responses/Error"
+          },
+          "500": {
+            "$ref": "#/components/responses/Error"
+          }
+        }
+      }
+    },
+    "/admin/settings/{section}": {
+      "get": {
+        "operationId": "getAdminSetting",
+        "summary": "读取系统设置分区",
+        "tags": [
+          "管理员"
+        ],
+        "x-roles": [
+          "ADMIN"
+        ],
+        "parameters": [
+          {
+            "name": "section",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "basic",
+                "delivery",
+                "notifications",
+                "security",
+                "data"
+              ]
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "成功",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AdminSetting"
+                }
+              }
+            }
+          },
+          "401": {
+            "$ref": "#/components/responses/Error"
+          },
+          "403": {
+            "$ref": "#/components/responses/Error"
+          },
+          "404": {
+            "$ref": "#/components/responses/Error"
+          },
+          "500": {
+            "$ref": "#/components/responses/Error"
+          }
+        }
+      },
+      "put": {
+        "operationId": "updateAdminSetting",
+        "summary": "完整替换系统设置分区",
+        "description": "保存配置并记录审计；通知、清理和备份配置只持久化，不执行外部动作。",
+        "tags": [
+          "管理员"
+        ],
+        "x-roles": [
+          "ADMIN"
+        ],
+        "parameters": [
+          {
+            "name": "section",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "basic",
+                "delivery",
+                "notifications",
+                "security",
+                "data"
+              ]
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AdminSettingUpdateRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "已保存",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AdminSetting"
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/Error"
+          },
+          "401": {
+            "$ref": "#/components/responses/Error"
+          },
+          "403": {
+            "$ref": "#/components/responses/Error"
+          },
+          "404": {
+            "$ref": "#/components/responses/Error"
+          },
+          "409": {
+            "$ref": "#/components/responses/Error"
+          },
+          "500": {
+            "$ref": "#/components/responses/Error"
+          }
+        }
+      }
+    },
+    "/admin/system-status": {
+      "get": {
+        "operationId": "getAdminSystemStatus",
+        "summary": "读取非实机系统状态",
+        "description": "只检查 Web 应用和数据库；MQTT、Agent、飞控与媒体健康检查标记为延期。",
+        "tags": [
+          "管理员"
+        ],
+        "x-roles": [
+          "ADMIN"
+        ],
+        "responses": {
+          "200": {
+            "description": "成功",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AdminSystemStatus"
+                }
+              }
+            }
+          },
+          "401": {
+            "$ref": "#/components/responses/Error"
+          },
+          "403": {
+            "$ref": "#/components/responses/Error"
+          },
+          "500": {
+            "$ref": "#/components/responses/Error"
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "securitySchemes": {
+      "bearerAuth": {
+        "type": "http",
+        "scheme": "bearer",
+        "bearerFormat": "JWT"
+      }
+    },
+    "parameters": {
+      "IdempotencyKey": {
+        "name": "Idempotency-Key",
+        "in": "header",
+        "required": true,
+        "schema": {
+          "type": "string",
+          "minLength": 8,
+          "maxLength": 128
+        },
+        "description": "按主体+HTTP方法+规范化路径隔离。同键同请求返回原HTTP状态及原响应，同键不同请求409；未知结果禁止换键盲目重试。"
+      },
+      "OrderId": {
+        "name": "order_id",
+        "in": "path",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      },
+      "MissionId": {
+        "name": "mission_id",
+        "in": "path",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      },
+      "DroneId": {
+        "name": "drone_id",
+        "in": "path",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      },
+      "FromTime": {
+        "name": "from",
+        "in": "query",
+        "required": false,
+        "schema": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "ToTime": {
+        "name": "to",
+        "in": "query",
+        "required": false,
+        "schema": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "PageNo": {
+        "name": "page_no",
+        "in": "query",
+        "schema": {
+          "type": "integer",
+          "minimum": 1,
+          "default": 1
+        }
+      },
+      "PageSize": {
+        "name": "page_size",
+        "in": "query",
+        "schema": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 100,
+          "default": 20
+        }
+      },
+      "SortDirection": {
+        "name": "sort_direction",
+        "in": "query",
+        "schema": {
+          "type": "string",
+          "enum": [
+            "asc",
+            "desc"
+          ],
+          "default": "desc"
+        }
+      },
+      "CommandId": {
+        "name": "command_id",
+        "in": "path",
+        "required": true,
+        "schema": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "EventLimit": {
+        "name": "limit",
+        "in": "query",
+        "schema": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 100,
+          "default": 100
+        }
+      },
+      "TrackLimit": {
+        "name": "limit",
+        "in": "query",
+        "schema": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 1000,
+          "default": 1000
+        }
+      }
+    },
+    "responses": {
+      "Error": {
+        "description": "Error response",
+        "content": {
+          "application/json": {
+            "schema": {
+              "$ref": "#/components/schemas/ErrorResponse"
+            }
+          }
+        },
+        "headers": {
+          "X-Request-Id": {
+            "$ref": "#/components/headers/RequestId"
+          }
+        }
+      }
+    },
+    "headers": {
+      "RequestId": {
+        "description": "服务端请求追踪ID",
+        "schema": {
+          "type": "string"
+        }
+      },
+      "Location": {
+        "description": "新建资源或异步命令查询地址",
+        "schema": {
+          "type": "string"
+        }
+      }
+    },
+    "schemas": {
+      "ParameterErrorDetails": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "violations"
+        ],
+        "properties": {
+          "violations": {
+            "type": "array",
+            "maxItems": 20,
+            "items": {
+              "$ref": "#/components/schemas/ParameterViolation"
+            }
+          }
+        },
+        "description": "HTTP 参数验证失败时 ErrorResponse.details 的结构；不返回密码、Token、请求原文或异常堆栈。"
+      },
+      "ParameterViolation": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "field",
+          "reason"
+        ],
+        "properties": {
+          "field": {
+            "type": "string",
+            "description": "出错字段或请求头名称，不包含提交值。"
+          },
+          "reason": {
+            "type": "string",
+            "description": "参数错误类别，例如 REQUIRED_HEADER、INVALID_JSON、INVALID_TYPE、CONSTRAINT_VIOLATION。"
+          }
+        }
+      },
+      "ExceptionStatus": {
+        "type": "string",
+        "enum": [
+          "PENDING",
+          "PROCESSING",
+          "CLOSED"
+        ]
+      },
+      "ExceptionSeverity": {
+        "type": "string",
+        "enum": [
+          "HIGH",
+          "MEDIUM",
+          "LOW"
+        ]
+      },
+      "ExceptionType": {
+        "type": "string",
+        "enum": [
+          "LOW_BATTERY",
+          "HEARTBEAT_TIMEOUT",
+          "VISION_FAILURE",
+          "MISSION_FAILURE",
+          "DEVICE_HEALTH",
+          "RECONCILIATION"
+        ]
+      },
+      "ExceptionPage": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "items",
+          "page_no",
+          "page_size",
+          "total",
+          "total_pages"
+        ],
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ExceptionSummary"
+            }
+          },
+          "page_no": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "page_size": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 100
+          },
+          "total": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "total_pages": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      },
+      "ExceptionSummary": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "exception_id",
+          "exception_no",
+          "type",
+          "severity",
+          "status",
+          "title",
+          "description",
+          "mission_id",
+          "order_id",
+          "drone_id",
+          "agent_id",
+          "is_simulated",
+          "detected_at",
+          "last_seen_at",
+          "condition_resolved_at",
+          "closed_at",
+          "version"
+        ],
+        "properties": {
+          "exception_id": {
+            "type": "string"
+          },
+          "exception_no": {
+            "type": "string"
+          },
+          "type": {
+            "$ref": "#/components/schemas/ExceptionType"
+          },
+          "severity": {
+            "$ref": "#/components/schemas/ExceptionSeverity"
+          },
+          "status": {
+            "$ref": "#/components/schemas/ExceptionStatus"
+          },
+          "title": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "mission_id": {
+            "type": "string"
+          },
+          "order_id": {
+            "type": "string"
+          },
+          "drone_id": {
+            "type": "string"
+          },
+          "agent_id": {
+            "type": "string"
+          },
+          "is_simulated": {
+            "type": "boolean"
+          },
+          "detected_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "last_seen_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "condition_resolved_at": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
+          },
+          "closed_at": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
+          },
+          "version": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      },
+      "ExceptionStats": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "pending",
+          "high_priority",
+          "processing",
+          "closed_today",
+          "as_of",
+          "timezone"
+        ],
+        "properties": {
+          "pending": {
+            "type": "integer"
+          },
+          "high_priority": {
+            "type": "integer"
+          },
+          "processing": {
+            "type": "integer"
+          },
+          "closed_today": {
+            "type": "integer"
+          },
+          "as_of": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "timezone": {
+            "type": "string"
+          }
+        }
+      },
+      "ExceptionDisposition": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "record_id",
+          "exception_id",
+          "exception_title",
+          "operator_id",
+          "operator_name",
+          "method",
+          "note",
+          "result_status",
+          "command_id",
+          "created_at"
+        ],
+        "properties": {
+          "record_id": {
+            "type": "string"
+          },
+          "exception_id": {
+            "type": "string"
+          },
+          "exception_title": {
+            "type": "string"
+          },
+          "operator_id": {
+            "type": "string"
+          },
+          "operator_name": {
+            "type": "string"
+          },
+          "method": {
+            "type": "string"
+          },
+          "note": {
+            "type": "string"
+          },
+          "result_status": {
+            "$ref": "#/components/schemas/ExceptionStatus"
+          },
+          "command_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "created_at": {
+            "type": "string",
+            "format": "date-time"
+          }
+        }
+      },
+      "ExceptionDetail": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "exception",
+          "risk_description",
+          "source_snapshot",
+          "context",
+          "draft",
+          "records",
+          "record_count"
+        ],
+        "properties": {
+          "exception": {
+            "$ref": "#/components/schemas/ExceptionSummary"
+          },
+          "risk_description": {
+            "type": "string"
+          },
+          "source_snapshot": {
+            "type": "object",
+            "additionalProperties": true
+          },
+          "context": {
+            "$ref": "#/components/schemas/ExceptionContext"
+          },
+          "draft": {
+            "$ref": "#/components/schemas/ExceptionDraft"
+          },
+          "records": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ExceptionDisposition"
+            }
+          },
+          "record_count": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      },
+      "ExceptionContext": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "mission_status",
+          "order_no",
+          "station_name",
+          "node_name",
+          "drone_name",
+          "agent_online",
+          "last_heartbeat_at",
+          "telemetry_current",
+          "captured_at",
+          "battery_remaining_pct",
+          "ground_speed_m_s",
+          "relative_altitude_m",
+          "latitude_deg",
+          "longitude_deg"
+        ],
+        "properties": {
+          "mission_status": {
+            "type": "string"
+          },
+          "order_no": {
+            "type": "string"
+          },
+          "station_name": {
+            "type": "string"
+          },
+          "node_name": {
+            "type": "string"
+          },
+          "drone_name": {
+            "type": "string"
+          },
+          "agent_online": {
+            "type": "boolean"
+          },
+          "last_heartbeat_at": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
+          },
+          "telemetry_current": {
+            "type": "boolean"
+          },
+          "captured_at": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
+          },
+          "battery_remaining_pct": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "ground_speed_m_s": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "relative_altitude_m": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "latitude_deg": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "longitude_deg": {
+            "type": [
+              "number",
+              "null"
+            ]
+          }
+        }
+      },
+      "ExceptionDraft": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "method",
+          "note",
+          "version",
+          "updated_at"
+        ],
+        "properties": {
+          "method": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "note": {
+            "type": "string"
+          },
+          "version": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "updated_at": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
+          }
+        }
+      },
+      "ExceptionDraftRequest": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "note",
+          "expected_version"
+        ],
+        "properties": {
+          "method": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "maxLength": 32
+          },
+          "note": {
+            "type": "string",
+            "maxLength": 2000
+          },
+          "expected_version": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      },
+      "ExceptionDispositionRequest": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "method",
+          "note",
+          "confirmed",
+          "expected_version"
+        ],
+        "properties": {
+          "method": {
+            "$ref": "#/components/schemas/ExceptionMethod"
+          },
+          "note": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 2000
+          },
+          "confirmed": {
+            "type": "boolean"
+          },
+          "expected_version": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      },
+      "ExceptionMethod": {
+        "type": "string",
+        "enum": [
+          "MONITOR",
+          "CONTACT_SAFETY",
+          "RESOLVED",
+          "FALSE_POSITIVE"
+        ]
+      },
+      "ExceptionAbortRequest": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "reason",
+          "confirmed",
+          "expected_version",
+          "expected_mission_version"
+        ],
+        "properties": {
+          "reason": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 500
+          },
+          "confirmed": {
+            "type": "boolean"
+          },
+          "expected_version": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "expected_mission_version": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      },
+      "ExceptionAbortResult": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "command",
+          "record"
+        ],
+        "properties": {
+          "command": {
+            "$ref": "#/components/schemas/CommandSummary"
+          },
+          "record": {
+            "$ref": "#/components/schemas/ExceptionDisposition"
+          }
+        }
+      },
+      "CommandSummary": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "command_id",
+          "mission_id",
+          "command_type",
+          "status",
+          "issued_at",
+          "expires_at",
+          "updated_at"
+        ],
+        "properties": {
+          "command_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "mission_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "command_type": {
+            "$ref": "#/components/schemas/mqtt_payloads_MissionCommand_properties_command_type"
+          },
+          "status": {
+            "$ref": "#/components/schemas/CommandStatus"
+          },
+          "issued_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "expires_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "error_code": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "message": {
+            "type": "string"
+          },
+          "updated_at": {
+            "type": "string",
+            "format": "date-time"
+          }
+        },
+        "description": "HTTP 命令受理/查询快照；不是 MQTT CommandAck，202 不代表飞行动作完成。"
+      },
+      "mqtt_payloads_MissionCommand_properties_command_type": {
+        "type": "string",
+        "enum": [
+          "MISSION_START",
+          "MISSION_ABORT",
+          "STATE_QUERY"
+        ]
+      },
+      "CommandStatus": {
+        "type": "string",
+        "enum": [
+          "CREATED",
+          "SENT",
+          "RECEIVED",
+          "ACKNOWLEDGED",
+          "EXECUTING",
+          "SUCCEEDED",
+          "REJECTED",
+          "FAILED",
+          "TIMED_OUT"
+        ]
+      },
+      "RegistrationOptions": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "registration_enabled",
+          "operator_registration_enabled",
+          "terms_version",
+          "privacy_version",
+          "locations"
+        ],
+        "properties": {
+          "registration_enabled": {
+            "type": "boolean"
+          },
+          "operator_registration_enabled": {
+            "type": "boolean"
+          },
+          "terms_version": {
+            "type": "string",
+            "enum": [
+              "2026-09-09-v1"
+            ]
+          },
+          "privacy_version": {
+            "type": "string",
+            "enum": [
+              "2026-09-09-v1"
+            ]
+          },
+          "locations": {
+            "$ref": "#/components/schemas/RegistrationLocations"
+          }
+        }
+      },
+      "RegistrationLocations": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "stations",
+          "nodes"
+        ],
+        "properties": {
+          "stations": {
+            "type": "array",
+            "maxItems": 1000,
+            "items": {
+              "$ref": "#/components/schemas/RegistrationStationOption"
+            }
+          },
+          "nodes": {
+            "type": "array",
+            "maxItems": 1000,
+            "items": {
+              "$ref": "#/components/schemas/RegistrationNodeOption"
+            }
+          }
+        }
+      },
+      "RegistrationStationOption": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "station_id",
+          "station_name"
+        ],
+        "properties": {
+          "station_id": {
+            "type": "string"
+          },
+          "station_name": {
+            "type": "string"
+          }
+        }
+      },
+      "RegistrationNodeOption": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "node_id",
+          "node_name"
+        ],
+        "properties": {
+          "node_id": {
+            "type": "string"
+          },
+          "node_name": {
+            "type": "string"
+          }
+        }
+      },
+      "RegistrationRequest": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "phone",
+          "sms_code",
+          "password",
+          "display_name",
+          "role",
+          "agreed",
+          "terms_version",
+          "privacy_version"
+        ],
+        "properties": {
+          "phone": {
+            "type": "string",
+            "minLength": 11,
+            "maxLength": 11,
+            "description": "中国大陆手机号，同时作为新账号登录名。"
+          },
+          "sms_code": {
+            "type": "string",
+            "minLength": 4,
+            "maxLength": 4
+          },
+          "password": {
+            "type": "string",
+            "minLength": 8,
+            "maxLength": 18,
+            "description": "8-18 位，须包含英文字母和数字，最多 72 个 UTF-8 字节。"
+          },
+          "display_name": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 100
+          },
+          "role": {
+            "type": "string",
+            "enum": [
+              "USER",
+              "OPERATOR"
+            ]
+          },
+          "preferred_node_id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 64
+          },
+          "station_id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 64
+          },
+          "invitation_code": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 128
+          },
+          "agreed": {
+            "type": "boolean",
+            "description": "必须主动勾选为 true，不接受默认代勾。"
+          },
+          "terms_version": {
+            "type": "string",
+            "enum": [
+              "2026-09-09-v1"
+            ]
+          },
+          "privacy_version": {
+            "type": "string",
+            "enum": [
+              "2026-09-09-v1"
+            ]
+          }
+        }
+      },
+      "LoginResponse": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "access_token",
+          "expires_at",
+          "user_id",
+          "display_name",
+          "roles"
+        ],
+        "properties": {
+          "access_token": {
+            "type": "string"
+          },
+          "expires_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "user_id": {
+            "type": "string"
+          },
+          "display_name": {
+            "type": "string"
+          },
+          "roles": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/RoleCode"
+            },
+            "uniqueItems": true
+          }
+        }
+      },
+      "RoleCode": {
+        "type": "string",
+        "enum": [
+          "USER",
+          "OPERATOR",
+          "ADMIN"
+        ]
+      },
+      "CaptchaResponse": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "captcha_id",
+          "image_data_url",
+          "expires_at"
+        ],
+        "properties": {
+          "captcha_id": {
+            "type": "string"
+          },
+          "image_data_url": {
+            "type": "string",
+            "description": "PNG data URL，只包含图片，不返回验证码答案。"
+          },
+          "expires_at": {
+            "type": "string",
+            "format": "date-time"
+          }
+        }
+      },
+      "LoginRequest": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "username",
+          "password"
+        ],
+        "properties": {
+          "username": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 100,
+            "description": "登录账号或已绑定的中国大陆 11 位手机号。字段名保留 username，服务端去除首尾空白；有歧义的账号/手机号匹配拒绝登录。"
+          },
+          "password": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 72
+          },
+          "sms_code": {
+            "type": "string",
+            "maxLength": 4,
+            "description": "仅 USER 本地开发登录使用固定 1234；服务端需显式启用开发配置，不发送短信。"
+          },
+          "captcha_id": {
+            "type": "string",
+            "maxLength": 64
+          },
+          "captcha_code": {
+            "type": "string",
+            "maxLength": 4,
+            "description": "图片验证码，不区分大小写。OPERATOR/ADMIN 必填，单次使用，120 秒过期。"
+          }
+        }
+      },
+      "PasswordResetVerifyRequest": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "phone",
+          "sms_code",
+          "captcha_id",
+          "captcha_code"
+        ],
+        "properties": {
+          "phone": {
+            "type": "string",
+            "minLength": 11,
+            "maxLength": 11
+          },
+          "sms_code": {
+            "type": "string",
+            "minLength": 4,
+            "maxLength": 4
+          },
+          "captcha_id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 64
+          },
+          "captcha_code": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 16
+          }
+        }
+      },
+      "PasswordResetVerification": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "reset_token",
+          "phone_masked",
+          "expires_at"
+        ],
+        "properties": {
+          "reset_token": {
+            "type": "string",
+            "description": "一次性短期密码重置凭证，不是登录 JWT。"
+          },
+          "phone_masked": {
+            "type": "string"
+          },
+          "expires_at": {
+            "type": "string",
+            "format": "date-time"
+          }
+        }
+      },
+      "PasswordResetRequest": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "reset_token",
+          "new_password"
+        ],
+        "properties": {
+          "reset_token": {
+            "type": "string",
+            "minLength": 20,
+            "maxLength": 256
+          },
+          "new_password": {
+            "type": "string",
+            "minLength": 8,
+            "maxLength": 20,
+            "description": "8-20 位，须包含英文字母和数字，不能与旧密码相同，最多 72 个 UTF-8 字节。"
+          }
+        }
+      },
+      "PasswordResetResponse": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "reset_at"
+        ],
+        "properties": {
+          "reset_at": {
+            "type": "string",
+            "format": "date-time"
+          }
+        }
+      },
+      "OrderCreateRequest": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "station_id",
+          "node_id",
+          "recipient_name",
+          "recipient_phone",
+          "package_name",
+          "package_type",
+          "package_quantity",
+          "package_weight_kg"
+        ],
+        "properties": {
+          "station_id": {
+            "type": "string"
+          },
+          "node_id": {
+            "type": "string"
+          },
+          "recipient_name": {
+            "type": "string"
+          },
+          "recipient_phone": {
+            "type": "string"
+          },
+          "package_name": {
+            "type": "string"
+          },
+          "package_type": {
+            "type": "string"
+          },
+          "package_quantity": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "package_weight_kg": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "remark": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      },
+      "OrderSummary": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "order_id",
+          "order_no",
+          "user_id",
+          "station_id",
+          "node_id",
+          "status",
+          "version",
+          "created_at",
+          "updated_at"
+        ],
+        "properties": {
+          "order_id": {
+            "type": "string"
+          },
+          "order_no": {
+            "type": "string"
+          },
+          "user_id": {
+            "type": "string"
+          },
+          "station_id": {
+            "type": "string"
+          },
+          "node_id": {
+            "type": "string"
+          },
+          "status": {
+            "$ref": "#/components/schemas/OrderStatus"
+          },
+          "active_mission_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "version": {
+            "type": "integer",
+            "minimum": 0,
+            "description": "Order version; use expected_version for writes."
+          },
+          "created_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "updated_at": {
+            "type": "string",
+            "format": "date-time"
+          }
+        }
+      },
+      "OrderStatus": {
+        "type": "string",
+        "enum": [
+          "CREATED",
+          "CONFIRMED",
+          "DISPATCHING",
+          "DELIVERING",
+          "DELIVERED",
+          "COMPLETED",
+          "CANCELLED",
+          "FAILED"
+        ]
+      },
+      "OrderPage": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "items",
+          "page_no",
+          "page_size",
+          "total",
+          "total_pages"
+        ],
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/OrderSummary"
+            }
+          },
+          "page_no": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "page_size": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 100
+          },
+          "total": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "total_pages": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      },
+      "OrderDetail": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "order_id",
+          "order_no",
+          "user_id",
+          "station_id",
+          "node_id",
+          "status",
+          "version",
+          "created_at",
+          "updated_at",
+          "recipient_name",
+          "recipient_phone",
+          "package_name",
+          "package_type",
+          "package_quantity",
+          "package_weight_kg"
+        ],
+        "properties": {
+          "order_id": {
+            "type": "string"
+          },
+          "order_no": {
+            "type": "string"
+          },
+          "user_id": {
+            "type": "string"
+          },
+          "station_id": {
+            "type": "string"
+          },
+          "node_id": {
+            "type": "string"
+          },
+          "status": {
+            "$ref": "#/components/schemas/OrderStatus"
+          },
+          "active_mission_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "version": {
+            "type": "integer"
+          },
+          "created_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "updated_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "recipient_name": {
+            "type": "string"
+          },
+          "recipient_phone": {
+            "type": "string"
+          },
+          "package_name": {
+            "type": "string"
+          },
+          "package_type": {
+            "type": "string"
+          },
+          "package_quantity": {
+            "type": "integer"
+          },
+          "package_weight_kg": {
+            "type": "number"
+          },
+          "remark": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "description": "Owner/operator-authorized detail. Recipient data is not returned by order list."
+      },
+      "OrderActionRequest": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "reason",
+          "expected_version"
+        ],
+        "properties": {
+          "reason": {
+            "type": "string"
+          },
+          "expected_version": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      },
+      "MissionCreateRequest": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "order_id",
+          "drone_id",
+          "agent_id",
+          "expected_order_version"
+        ],
+        "properties": {
+          "order_id": {
+            "type": "string"
+          },
+          "drone_id": {
+            "type": "string"
+          },
+          "agent_id": {
+            "type": "string"
+          },
+          "expected_order_version": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      },
+      "MissionSummary": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "mission_id",
+          "order_id",
+          "drone_id",
+          "agent_id",
+          "status",
+          "target_latitude_deg",
+          "target_longitude_deg",
+          "target_april_tag_id",
+          "config_version",
+          "last_event_sequence",
+          "version",
+          "created_at",
+          "updated_at"
+        ],
+        "properties": {
+          "mission_id": {
+            "type": "string"
+          },
+          "order_id": {
+            "type": "string"
+          },
+          "drone_id": {
+            "type": "string"
+          },
+          "agent_id": {
+            "type": "string"
+          },
+          "status": {
+            "$ref": "#/components/schemas/MissionStatus"
+          },
+          "target_latitude_deg": {
+            "type": "number",
+            "minimum": -90,
+            "maximum": 90
+          },
+          "target_longitude_deg": {
+            "type": "number",
+            "minimum": -180,
+            "maximum": 180
+          },
+          "target_april_tag_id": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "config_version": {
+            "type": "string"
+          },
+          "last_event_sequence": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "version": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "created_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "updated_at": {
+            "type": "string",
+            "format": "date-time"
+          }
+        }
+      },
+      "MissionStatus": {
+        "type": "string",
+        "enum": [
+          "CREATED",
+          "ASSIGNED",
+          "PREPARING",
+          "TAKEOFF",
+          "EN_ROUTE",
+          "TARGET_APPROACH",
+          "VISION_SEARCH",
+          "VISION_ALIGN",
+          "HOVER",
+          "DROP",
+          "DELIVERED",
+          "RETURN_HOME",
+          "COMPLETED",
+          "FAILED",
+          "ABORTED"
+        ]
+      },
+      "MissionPage": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "items",
+          "page_no",
+          "page_size",
+          "total",
+          "total_pages"
+        ],
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/MissionSummary"
+            }
+          },
+          "page_no": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "page_size": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 100
+          },
+          "total": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "total_pages": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      },
+      "MissionDetail": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "mission_id",
+          "order_id",
+          "drone_id",
+          "agent_id",
+          "status",
+          "target_latitude_deg",
+          "target_longitude_deg",
+          "target_april_tag_id",
+          "config_version",
+          "last_event_sequence",
+          "version",
+          "created_at",
+          "updated_at",
+          "is_reconciliation_required",
+          "has_event_gap"
+        ],
+        "properties": {
+          "mission_id": {
+            "type": "string"
+          },
+          "order_id": {
+            "type": "string"
+          },
+          "drone_id": {
+            "type": "string"
+          },
+          "agent_id": {
+            "type": "string"
+          },
+          "status": {
+            "$ref": "#/components/schemas/MissionStatus"
+          },
+          "target_latitude_deg": {
+            "type": "number"
+          },
+          "target_longitude_deg": {
+            "type": "number"
+          },
+          "target_april_tag_id": {
+            "type": "integer"
+          },
+          "config_version": {
+            "type": "string"
+          },
+          "last_event_sequence": {
+            "type": "integer"
+          },
+          "version": {
+            "type": "integer"
+          },
+          "created_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "updated_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "start_command_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "is_reconciliation_required": {
+            "type": "boolean"
+          },
+          "has_event_gap": {
+            "type": "boolean"
+          }
+        },
+        "description": "HTTP-only execution controls; does not change the frozen MQTT MissionSummary."
+      },
+      "MissionActionRequest": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "reason",
+          "expected_version"
+        ],
+        "properties": {
+          "reason": {
+            "type": "string"
+          },
+          "expected_version": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      },
+      "MissionEvent": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "event_id",
+          "mission_id",
+          "sequence",
+          "event_type",
+          "occurred_at",
+          "source",
+          "is_simulated"
+        ],
+        "properties": {
+          "event_id": {
+            "type": "string"
+          },
+          "mission_id": {
+            "type": "string"
+          },
+          "sequence": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "event_type": {
+            "type": "string"
+          },
+          "from_state": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "to_state": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "occurred_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "source": {
+            "type": "string"
+          },
+          "is_simulated": {
+            "type": "boolean"
+          }
+        }
+      },
+      "TrackPoint": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "track_point_id",
+          "mission_id",
+          "drone_id",
+          "latitude_deg",
+          "longitude_deg",
+          "captured_at",
+          "is_simulated"
+        ],
+        "properties": {
+          "track_point_id": {
+            "type": "string"
+          },
+          "mission_id": {
+            "type": "string"
+          },
+          "drone_id": {
+            "type": "string"
+          },
+          "latitude_deg": {
+            "type": "number",
+            "minimum": -90,
+            "maximum": 90
+          },
+          "longitude_deg": {
+            "type": "number",
+            "minimum": -180,
+            "maximum": 180
+          },
+          "relative_altitude_m": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "heading_deg": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "captured_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "is_simulated": {
+            "type": "boolean"
+          }
+        }
+      },
+      "DronePage": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "items",
+          "page_no",
+          "page_size",
+          "total",
+          "total_pages"
+        ],
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/DroneSummary"
+            }
+          },
+          "page_no": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "page_size": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 100
+          },
+          "total": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "total_pages": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      },
+      "DroneSummary": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "drone_id",
+          "drone_name",
+          "status"
+        ],
+        "properties": {
+          "drone_id": {
+            "type": "string"
+          },
+          "drone_name": {
+            "type": "string"
+          },
+          "model": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "flight_controller_type": {
+            "type": "string"
+          },
+          "status": {
+            "$ref": "#/components/schemas/DroneStatus"
+          },
+          "agent_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "active_mission_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "is_online": {
+            "type": "boolean"
+          },
+          "is_busy": {
+            "type": "boolean"
+          },
+          "is_reconciliation_required": {
+            "type": "boolean"
+          },
+          "can_assign": {
+            "type": "boolean"
+          }
+        }
+      },
+      "DroneStatus": {
+        "type": "string",
+        "enum": [
+          "OFFLINE",
+          "AVAILABLE",
+          "ASSIGNED",
+          "EXECUTING",
+          "MAINTENANCE",
+          "DISABLED"
+        ]
+      },
+      "AgentPage": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "items",
+          "page_no",
+          "page_size",
+          "total",
+          "total_pages"
+        ],
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/AgentSummary"
+            }
+          },
+          "page_no": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "page_size": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 100
+          },
+          "total": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "total_pages": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      },
+      "AgentSummary": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "agent_id",
+          "drone_id",
+          "agent_version",
+          "status"
+        ],
+        "properties": {
+          "agent_id": {
+            "type": "string"
+          },
+          "drone_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "agent_version": {
+            "type": "string"
+          },
+          "status": {
+            "$ref": "#/components/schemas/AgentStatus"
+          },
+          "last_heartbeat_at": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
+          },
+          "config_version": {
+            "type": "string"
+          },
+          "active_mission_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "is_online": {
+            "type": "boolean"
+          },
+          "is_busy": {
+            "type": "boolean"
+          },
+          "is_reconciliation_required": {
+            "type": "boolean"
+          },
+          "can_assign": {
+            "type": "boolean"
+          }
+        }
+      },
+      "AgentStatus": {
+        "type": "string",
+        "enum": [
+          "OFFLINE",
+          "ONLINE",
+          "BUSY",
+          "DISABLED"
+        ]
+      },
+      "AdminStationPage": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "items",
+          "page_no",
+          "page_size",
+          "total",
+          "total_pages"
+        ],
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/AdminStationSummary"
+            }
+          },
+          "page_no": {
+            "type": "integer"
+          },
+          "page_size": {
+            "type": "integer"
+          },
+          "total": {
+            "type": "integer"
+          },
+          "total_pages": {
+            "type": "integer"
+          }
+        }
+      },
+      "AdminStationSummary": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "station_id",
+          "station_name",
+          "latitude_deg",
+          "longitude_deg",
+          "status",
+          "version",
+          "created_at",
+          "updated_at"
+        ],
+        "properties": {
+          "station_id": {
+            "type": "string"
+          },
+          "station_name": {
+            "type": "string"
+          },
+          "latitude_deg": {
+            "type": "number"
+          },
+          "longitude_deg": {
+            "type": "number"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "ENABLED",
+              "DISABLED"
+            ]
+          },
+          "version": {
+            "type": "integer"
+          },
+          "created_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "updated_at": {
+            "type": "string",
+            "format": "date-time"
+          }
+        }
+      },
+      "StationCreateRequest": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "station_name",
+          "latitude_deg",
+          "longitude_deg",
+          "status"
+        ],
+        "properties": {
+          "station_name": {
+            "$ref": "#/components/schemas/domain__defs_DeliveryStation_properties_station_name"
+          },
+          "latitude_deg": {
+            "$ref": "#/components/schemas/domain__defs_DeliveryStation_properties_latitude_deg"
+          },
+          "longitude_deg": {
+            "$ref": "#/components/schemas/domain__defs_DeliveryStation_properties_longitude_deg"
+          },
+          "status": {
+            "$ref": "#/components/schemas/domain__defs_DeliveryStation_properties_status"
+          }
+        }
+      },
+      "domain__defs_DeliveryStation_properties_station_name": {
+        "type": "string"
+      },
+      "domain__defs_DeliveryStation_properties_latitude_deg": {
+        "type": "number",
+        "minimum": -90,
+        "maximum": 90
+      },
+      "domain__defs_DeliveryStation_properties_longitude_deg": {
+        "type": "number",
+        "minimum": -180,
+        "maximum": 180
+      },
+      "domain__defs_DeliveryStation_properties_status": {
+        "type": "string",
+        "enum": [
+          "ENABLED",
+          "DISABLED"
+        ]
+      },
+      "AdminNodePage": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "items",
+          "page_no",
+          "page_size",
+          "total",
+          "total_pages"
+        ],
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/AdminNodeSummary"
+            }
+          },
+          "page_no": {
+            "type": "integer"
+          },
+          "page_size": {
+            "type": "integer"
+          },
+          "total": {
+            "type": "integer"
+          },
+          "total_pages": {
+            "type": "integer"
+          }
+        }
+      },
+      "AdminNodeSummary": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "node_id",
+          "station_id",
+          "node_name",
+          "latitude_deg",
+          "longitude_deg",
+          "april_tag_id",
+          "status",
+          "version",
+          "created_at",
+          "updated_at"
+        ],
+        "properties": {
+          "node_id": {
+            "type": "string"
+          },
+          "station_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "node_name": {
+            "type": "string"
+          },
+          "location_description": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "node_type": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "latitude_deg": {
+            "type": "number"
+          },
+          "longitude_deg": {
+            "type": "number"
+          },
+          "april_tag_id": {
+            "type": "integer"
+          },
+          "area_length_mm": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "area_width_mm": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "max_payload_kg": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "safety_radius_m": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "ENABLED",
+              "DISABLED"
+            ]
+          },
+          "remark": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "version": {
+            "type": "integer"
+          },
+          "created_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "updated_at": {
+            "type": "string",
+            "format": "date-time"
+          }
+        }
+      },
+      "NodeCreateRequest": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "station_id",
+          "node_name",
+          "latitude_deg",
+          "longitude_deg",
+          "april_tag_id",
+          "status"
+        ],
+        "properties": {
+          "station_id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 64
+          },
+          "node_name": {
+            "$ref": "#/components/schemas/domain__defs_DeliveryNode_properties_node_name"
+          },
+          "latitude_deg": {
+            "$ref": "#/components/schemas/domain__defs_DeliveryNode_properties_latitude_deg"
+          },
+          "longitude_deg": {
+            "$ref": "#/components/schemas/domain__defs_DeliveryNode_properties_longitude_deg"
+          },
+          "april_tag_id": {
+            "$ref": "#/components/schemas/domain__defs_DeliveryNode_properties_april_tag_id"
+          },
+          "status": {
+            "$ref": "#/components/schemas/domain__defs_DeliveryNode_properties_status"
+          },
+          "location_description": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "maxLength": 300
+          },
+          "node_type": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "maxLength": 40
+          },
+          "area_length_mm": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "exclusiveMinimum": 0
+          },
+          "area_width_mm": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "exclusiveMinimum": 0
+          },
+          "max_payload_kg": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "exclusiveMinimum": 0
+          },
+          "safety_radius_m": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "exclusiveMinimum": 0
+          },
+          "remark": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "maxLength": 500
+          }
+        }
+      },
+      "domain__defs_DeliveryNode_properties_node_name": {
+        "type": "string"
+      },
+      "domain__defs_DeliveryNode_properties_latitude_deg": {
+        "type": "number",
+        "minimum": -90,
+        "maximum": 90
+      },
+      "domain__defs_DeliveryNode_properties_longitude_deg": {
+        "type": "number",
+        "minimum": -180,
+        "maximum": 180
+      },
+      "domain__defs_DeliveryNode_properties_april_tag_id": {
+        "type": "integer",
+        "minimum": 0
+      },
+      "domain__defs_DeliveryNode_properties_status": {
+        "type": "string",
+        "enum": [
+          "ENABLED",
+          "DISABLED"
+        ]
+      },
+      "MediaPlaybackResponse": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "stream_id",
+          "drone_id",
+          "status"
+        ],
+        "properties": {
+          "stream_id": {
+            "type": "string"
+          },
+          "drone_id": {
+            "type": "string"
+          },
+          "status": {
+            "$ref": "#/components/schemas/MediaStreamStatus"
+          },
+          "playback_url": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "token_expires_at": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
+          },
+          "last_seen_at": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
+          }
+        }
+      },
+      "MediaStreamStatus": {
+        "type": "string",
+        "enum": [
+          "OFFLINE",
+          "STARTING",
+          "LIVE",
+          "INTERRUPTED"
+        ]
+      },
+      "CurrentUser": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "user_id",
+          "display_name",
+          "roles"
+        ],
+        "properties": {
+          "user_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "display_name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "roles": {
+            "$ref": "#/components/schemas/domain__defs_LoginResponse_properties_roles"
+          }
+        }
+      },
+      "domain__defs_LoginResponse_properties_roles": {
+        "type": "array",
+        "items": {
+          "$ref": "#/components/schemas/RoleCode"
+        },
+        "uniqueItems": true
+      },
+      "StationPage": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "items",
+          "page_no",
+          "page_size",
+          "total",
+          "total_pages"
+        ],
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/DeliveryStation"
+            }
+          },
+          "page_no": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "page_size": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 100
+          },
+          "total": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "total_pages": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      },
+      "DeliveryStation": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "station_id",
+          "station_name",
+          "latitude_deg",
+          "longitude_deg",
+          "status"
+        ],
+        "properties": {
+          "station_id": {
+            "type": "string"
+          },
+          "station_name": {
+            "type": "string"
+          },
+          "latitude_deg": {
+            "type": "number",
+            "minimum": -90,
+            "maximum": 90
+          },
+          "longitude_deg": {
+            "type": "number",
+            "minimum": -180,
+            "maximum": 180
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "ENABLED",
+              "DISABLED"
+            ]
+          }
+        }
+      },
+      "NodePage": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "items",
+          "page_no",
+          "page_size",
+          "total",
+          "total_pages"
+        ],
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/DeliveryNode"
+            }
+          },
+          "page_no": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "page_size": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 100
+          },
+          "total": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "total_pages": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      },
+      "DeliveryNode": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "node_id",
+          "node_name",
+          "latitude_deg",
+          "longitude_deg",
+          "april_tag_id",
+          "status"
+        ],
+        "properties": {
+          "node_id": {
+            "type": "string"
+          },
+          "node_name": {
+            "type": "string"
+          },
+          "station_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "latitude_deg": {
+            "type": "number",
+            "minimum": -90,
+            "maximum": 90
+          },
+          "longitude_deg": {
+            "type": "number",
+            "minimum": -180,
+            "maximum": 180
+          },
+          "april_tag_id": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "ENABLED",
+              "DISABLED"
+            ]
+          }
+        }
+      },
+      "AdminOverview": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "user_count",
+          "enabled_user_count",
+          "operator_count",
+          "pending_application_count",
+          "station_count",
+          "node_count",
+          "drone_count",
+          "agent_count",
+          "mission_count",
+          "audit_count"
+        ],
+        "properties": {
+          "user_count": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "enabled_user_count": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "operator_count": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "pending_application_count": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "station_count": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "node_count": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "drone_count": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "agent_count": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "mission_count": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "audit_count": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      },
+      "AdminAccountPage": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "items",
+          "page_no",
+          "page_size",
+          "total",
+          "total_pages"
+        ],
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/AdminAccountSummary"
+            }
+          },
+          "page_no": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "page_size": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 100
+          },
+          "total": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "total_pages": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      },
+      "AdminAccountSummary": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "user_id",
+          "username",
+          "display_name",
+          "role",
+          "is_enabled",
+          "version",
+          "created_at",
+          "updated_at"
+        ],
+        "properties": {
+          "user_id": {
+            "type": "string"
+          },
+          "username": {
+            "type": "string"
+          },
+          "phone": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "display_name": {
+            "type": "string"
+          },
+          "role": {
+            "$ref": "#/components/schemas/RoleCode"
+          },
+          "is_enabled": {
+            "type": "boolean"
+          },
+          "preferred_node_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "station_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "version": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "created_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "updated_at": {
+            "type": "string",
+            "format": "date-time"
+          }
+        }
+      },
+      "AdminAccountCreateRequest": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "display_name",
+          "phone",
+          "role",
+          "is_enabled",
+          "reason"
+        ],
+        "properties": {
+          "display_name": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 100
+          },
+          "phone": {
+            "type": "string",
+            "minLength": 11,
+            "maxLength": 11
+          },
+          "role": {
+            "type": "string",
+            "enum": [
+              "USER",
+              "OPERATOR"
+            ]
+          },
+          "preferred_node_id": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "maxLength": 64
+          },
+          "station_id": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "maxLength": 64
+          },
+          "is_enabled": {
+            "type": "boolean"
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 500
+          }
+        }
+      },
+      "AdminStatusUpdateRequest": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "enabled",
+          "reason",
+          "expected_version"
+        ],
+        "properties": {
+          "enabled": {
+            "type": "boolean"
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 500
+          },
+          "expected_version": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      },
+      "AdminOperatorApplicationPage": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "items",
+          "page_no",
+          "page_size",
+          "total",
+          "total_pages"
+        ],
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/AdminOperatorApplicationSummary"
+            }
+          },
+          "page_no": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "page_size": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 100
+          },
+          "total": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "total_pages": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      },
+      "AdminOperatorApplicationSummary": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "application_id",
+          "applicant_name",
+          "phone",
+          "station_id",
+          "status",
+          "invitation_code_verified",
+          "version",
+          "created_at",
+          "updated_at"
+        ],
+        "properties": {
+          "application_id": {
+            "type": "string"
+          },
+          "user_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "applicant_name": {
+            "type": "string"
+          },
+          "phone": {
+            "type": "string"
+          },
+          "station_id": {
+            "type": "string"
+          },
+          "statement": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "PENDING",
+              "APPROVED",
+              "REJECTED"
+            ]
+          },
+          "invitation_code_verified": {
+            "type": "boolean"
+          },
+          "reviewed_by": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "review_reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "reviewed_at": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
+          },
+          "version": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "created_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "updated_at": {
+            "type": "string",
+            "format": "date-time"
+          }
+        }
+      },
+      "AdminApplicationReviewRequest": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "accepted",
+          "reason",
+          "expected_version"
+        ],
+        "properties": {
+          "accepted": {
+            "type": "boolean"
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 500
+          },
+          "expected_version": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      },
+      "AdminRoleList": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "items"
+        ],
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/AdminRoleSummary"
+            }
+          }
+        }
+      },
+      "AdminRoleSummary": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "role",
+          "display_name",
+          "description",
+          "permissions"
+        ],
+        "properties": {
+          "role": {
+            "$ref": "#/components/schemas/RoleCode"
+          },
+          "display_name": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "permissions": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "uniqueItems": true
+          }
+        }
+      },
+      "AdminDronePage": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "items",
+          "page_no",
+          "page_size",
+          "total",
+          "total_pages"
+        ],
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/AdminDroneSummary"
+            }
+          },
+          "page_no": {
+            "type": "integer"
+          },
+          "page_size": {
+            "type": "integer"
+          },
+          "total": {
+            "type": "integer"
+          },
+          "total_pages": {
+            "type": "integer"
+          }
+        }
+      },
+      "AdminDroneSummary": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "drone_id",
+          "drone_name",
+          "flight_controller_type",
+          "device_source",
+          "is_enabled",
+          "status",
+          "version",
+          "created_at",
+          "updated_at"
+        ],
+        "properties": {
+          "drone_id": {
+            "type": "string"
+          },
+          "drone_name": {
+            "type": "string"
+          },
+          "serial_number": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "model": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "flight_controller_type": {
+            "type": "string"
+          },
+          "device_source": {
+            "type": "string",
+            "enum": [
+              "HARDWARE",
+              "SIMULATION"
+            ]
+          },
+          "station_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "agent_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "active_mission_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "is_enabled": {
+            "type": "boolean"
+          },
+          "is_online": {
+            "type": "boolean"
+          },
+          "status": {
+            "$ref": "#/components/schemas/DroneStatus"
+          },
+          "max_payload_kg": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "endurance_minutes": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "max_range_km": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "remark": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "version": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "created_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "updated_at": {
+            "type": "string",
+            "format": "date-time"
+          }
+        }
+      },
+      "AdminDroneCreateRequest": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "drone_name",
+          "serial_number",
+          "model",
+          "flight_controller_type",
+          "device_source",
+          "is_enabled"
+        ],
+        "properties": {
+          "drone_name": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 100
+          },
+          "serial_number": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 100
+          },
+          "model": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 100
+          },
+          "flight_controller_type": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 100
+          },
+          "device_source": {
+            "type": "string",
+            "enum": [
+              "HARDWARE",
+              "SIMULATION"
+            ]
+          },
+          "station_id": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "maxLength": 64
+          },
+          "agent_id": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "maxLength": 64
+          },
+          "max_payload_kg": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "exclusiveMinimum": 0
+          },
+          "endurance_minutes": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 1
+          },
+          "max_range_km": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "exclusiveMinimum": 0
+          },
+          "business_purpose": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "maxLength": 300
+          },
+          "remark": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "maxLength": 500
+          },
+          "is_enabled": {
+            "type": "boolean"
+          }
+        }
+      },
+      "AdminAgentPage": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "items",
+          "page_no",
+          "page_size",
+          "total",
+          "total_pages"
+        ],
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/AdminAgentSummary"
+            }
+          },
+          "page_no": {
+            "type": "integer"
+          },
+          "page_size": {
+            "type": "integer"
+          },
+          "total": {
+            "type": "integer"
+          },
+          "total_pages": {
+            "type": "integer"
+          }
+        }
+      },
+      "AdminAgentSummary": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "agent_id",
+          "agent_name",
+          "agent_type",
+          "agent_version",
+          "config_version",
+          "status",
+          "is_enabled",
+          "is_online",
+          "is_healthy",
+          "version",
+          "created_at",
+          "updated_at"
+        ],
+        "properties": {
+          "agent_id": {
+            "type": "string"
+          },
+          "agent_name": {
+            "type": "string"
+          },
+          "agent_identifier": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "agent_type": {
+            "type": "string",
+            "enum": [
+              "REAL",
+              "SIMULATION"
+            ]
+          },
+          "drone_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "agent_version": {
+            "type": "string"
+          },
+          "config_version": {
+            "type": "string"
+          },
+          "protocol": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "status": {
+            "$ref": "#/components/schemas/AgentStatus"
+          },
+          "active_mission_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "last_heartbeat_at": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
+          },
+          "is_enabled": {
+            "type": "boolean"
+          },
+          "is_online": {
+            "type": "boolean"
+          },
+          "is_healthy": {
+            "type": "boolean"
+          },
+          "is_reconciliation_required": {
+            "type": "boolean"
+          },
+          "remark": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "version": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "created_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "updated_at": {
+            "type": "string",
+            "format": "date-time"
+          }
+        }
+      },
+      "AdminAgentCreateRequest": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "agent_name",
+          "agent_identifier",
+          "agent_type",
+          "agent_version",
+          "config_version",
+          "protocol",
+          "is_enabled"
+        ],
+        "properties": {
+          "agent_name": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 100
+          },
+          "agent_identifier": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 100
+          },
+          "agent_type": {
+            "type": "string",
+            "enum": [
+              "REAL",
+              "SIMULATION"
+            ]
+          },
+          "drone_id": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "maxLength": 64
+          },
+          "agent_version": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 64
+          },
+          "config_version": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 64
+          },
+          "protocol": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 40
+          },
+          "remark": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "maxLength": 500
+          },
+          "is_enabled": {
+            "type": "boolean"
+          }
+        }
+      },
+      "AdminAuditLogPage": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "items",
+          "page_no",
+          "page_size",
+          "total",
+          "total_pages"
+        ],
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/AdminAuditLogSummary"
+            }
+          },
+          "page_no": {
+            "type": "integer"
+          },
+          "page_size": {
+            "type": "integer"
+          },
+          "total": {
+            "type": "integer"
+          },
+          "total_pages": {
+            "type": "integer"
+          }
+        }
+      },
+      "AdminAuditLogSummary": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "audit_id",
+          "actor_id",
+          "action",
+          "target_id",
+          "module",
+          "level",
+          "result",
+          "occurred_at"
+        ],
+        "properties": {
+          "audit_id": {
+            "type": "string"
+          },
+          "actor_id": {
+            "type": "string"
+          },
+          "action": {
+            "type": "string"
+          },
+          "target_id": {
+            "type": "string"
+          },
+          "module": {
+            "type": "string"
+          },
+          "level": {
+            "type": "string"
+          },
+          "result": {
+            "type": "string"
+          },
+          "source_ip": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "details": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "occurred_at": {
+            "type": "string",
+            "format": "date-time"
+          }
+        }
+      },
+      "AdminSetting": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "section",
+          "values",
+          "version",
+          "updated_at"
+        ],
+        "properties": {
+          "section": {
+            "type": "string",
+            "enum": [
+              "basic",
+              "delivery",
+              "notifications",
+              "security",
+              "data"
+            ]
+          },
+          "values": {
+            "type": "object"
+          },
+          "version": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "updated_at": {
+            "type": "string",
+            "format": "date-time"
+          }
+        }
+      },
+      "AdminSettingUpdateRequest": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "values",
+          "reason",
+          "expected_version"
+        ],
+        "properties": {
+          "values": {
+            "type": "object"
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 500
+          },
+          "expected_version": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      },
+      "AdminSystemStatus": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "items"
+        ],
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/AdminSystemStatusItem"
+            }
+          }
+        }
+      },
+      "AdminSystemStatusItem": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "component",
+          "description",
+          "status",
+          "checked_at"
+        ],
+        "properties": {
+          "component": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "UP",
+              "DOWN",
+              "DEFERRED"
+            ]
+          },
+          "checked_at": {
+            "type": "string",
+            "format": "date-time"
+          }
+        }
+      },
+      "ErrorResponse": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "error_code",
+          "message",
+          "request_id",
+          "occurred_at"
+        ],
+        "properties": {
+          "error_code": {
+            "type": "string"
+          },
+          "message": {
+            "type": "string"
+          },
+          "request_id": {
+            "type": "string"
+          },
+          "occurred_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "details": {
+            "type": [
+              "object",
+              "null"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "x-contract-revision": "backend-baseline-1",
+  "x-implementation-status": "DESIGN_ONLY",
+  "security": [
+    {
+      "bearerAuth": []
+    }
+  ],
+  "tags": [
+    {
+      "name": "认证"
+    },
+    {
+      "name": "订单"
+    },
+    {
+      "name": "任务"
+    },
+    {
+      "name": "命令"
+    },
+    {
+      "name": "设备"
+    },
+    {
+      "name": "基础数据"
+    },
+    {
+      "name": "媒体"
+    }
+  ],
+  "x-generated-from": "contracts/openapi/cloudwing-api.json (DO NOT EDIT)",
+  "x-source-sha256": {
+    "messages/mqtt.json": "5a4eb4ecb7b85072057032ec1af3c6e4e83e064d1ccfeca7ed427cf51aaefad3",
+    "openapi/cloudwing-api.json": "dc9a2052cd146498309cb3df38e95a96e968fd333390b34849e97f8f7d02485d",
+    "schemas/domain.json": "8ad21a902162690c12263380bd08315a8dd9601cd353e23da4ee1f8f8f2068a1",
+    "schemas/exceptions.json": "98e638660d28c2b58841ad0e693451dfb16b073207997b23236b8654c55b5957",
+    "schemas/http.json": "e409d9577450e639975542409d94a1b212da397326b423ee1bf692a1d73fcca9"
+  }
+}

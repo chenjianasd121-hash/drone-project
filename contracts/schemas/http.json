@@ -1,0 +1,2108 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CloudWing HTTP-only models",
+  "type": "object",
+  "$defs": {
+    "OrderDetail": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "order_id",
+        "order_no",
+        "user_id",
+        "station_id",
+        "node_id",
+        "status",
+        "version",
+        "created_at",
+        "updated_at",
+        "recipient_name",
+        "recipient_phone",
+        "package_name",
+        "package_type",
+        "package_quantity",
+        "package_weight_kg"
+      ],
+      "properties": {
+        "order_id": {
+          "type": "string"
+        },
+        "order_no": {
+          "type": "string"
+        },
+        "user_id": {
+          "type": "string"
+        },
+        "station_id": {
+          "type": "string"
+        },
+        "node_id": {
+          "type": "string"
+        },
+        "status": {
+          "$ref": "domain.json#/$defs/OrderStatus"
+        },
+        "active_mission_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "version": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updated_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "recipient_name": {
+          "type": "string"
+        },
+        "recipient_phone": {
+          "type": "string"
+        },
+        "package_name": {
+          "type": "string"
+        },
+        "package_type": {
+          "type": "string"
+        },
+        "package_quantity": {
+          "type": "integer"
+        },
+        "package_weight_kg": {
+          "type": "number"
+        },
+        "remark": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "description": "Owner/operator-authorized detail. Recipient data is not returned by order list."
+    },
+    "MissionDetail": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "mission_id",
+        "order_id",
+        "drone_id",
+        "agent_id",
+        "status",
+        "target_latitude_deg",
+        "target_longitude_deg",
+        "target_april_tag_id",
+        "config_version",
+        "last_event_sequence",
+        "version",
+        "created_at",
+        "updated_at",
+        "is_reconciliation_required",
+        "has_event_gap"
+      ],
+      "properties": {
+        "mission_id": {
+          "type": "string"
+        },
+        "order_id": {
+          "type": "string"
+        },
+        "drone_id": {
+          "type": "string"
+        },
+        "agent_id": {
+          "type": "string"
+        },
+        "status": {
+          "$ref": "domain.json#/$defs/MissionStatus"
+        },
+        "target_latitude_deg": {
+          "type": "number"
+        },
+        "target_longitude_deg": {
+          "type": "number"
+        },
+        "target_april_tag_id": {
+          "type": "integer"
+        },
+        "config_version": {
+          "type": "string"
+        },
+        "last_event_sequence": {
+          "type": "integer"
+        },
+        "version": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updated_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "start_command_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "is_reconciliation_required": {
+          "type": "boolean"
+        },
+        "has_event_gap": {
+          "type": "boolean"
+        }
+      },
+      "description": "HTTP-only execution controls; does not change the frozen MQTT MissionSummary."
+    },
+    "RegistrationRequest": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "phone",
+        "sms_code",
+        "password",
+        "display_name",
+        "role",
+        "agreed",
+        "terms_version",
+        "privacy_version"
+      ],
+      "properties": {
+        "phone": {
+          "type": "string",
+          "minLength": 11,
+          "maxLength": 11,
+          "description": "中国大陆手机号，同时作为新账号登录名。"
+        },
+        "sms_code": {
+          "type": "string",
+          "minLength": 4,
+          "maxLength": 4
+        },
+        "password": {
+          "type": "string",
+          "minLength": 8,
+          "maxLength": 18,
+          "description": "8-18 位，须包含英文字母和数字，最多 72 个 UTF-8 字节。"
+        },
+        "display_name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100
+        },
+        "role": {
+          "type": "string",
+          "enum": [
+            "USER",
+            "OPERATOR"
+          ]
+        },
+        "preferred_node_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64
+        },
+        "station_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64
+        },
+        "invitation_code": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128
+        },
+        "agreed": {
+          "type": "boolean",
+          "description": "必须主动勾选为 true，不接受默认代勾。"
+        },
+        "terms_version": {
+          "type": "string",
+          "enum": [
+            "2026-09-09-v1"
+          ]
+        },
+        "privacy_version": {
+          "type": "string",
+          "enum": [
+            "2026-09-09-v1"
+          ]
+        }
+      }
+    },
+    "RegistrationStationOption": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "station_id",
+        "station_name"
+      ],
+      "properties": {
+        "station_id": {
+          "type": "string"
+        },
+        "station_name": {
+          "type": "string"
+        }
+      }
+    },
+    "RegistrationNodeOption": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "node_id",
+        "node_name"
+      ],
+      "properties": {
+        "node_id": {
+          "type": "string"
+        },
+        "node_name": {
+          "type": "string"
+        }
+      }
+    },
+    "RegistrationLocations": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "stations",
+        "nodes"
+      ],
+      "properties": {
+        "stations": {
+          "type": "array",
+          "maxItems": 1000,
+          "items": {
+            "$ref": "#/$defs/RegistrationStationOption"
+          }
+        },
+        "nodes": {
+          "type": "array",
+          "maxItems": 1000,
+          "items": {
+            "$ref": "#/$defs/RegistrationNodeOption"
+          }
+        }
+      }
+    },
+    "RegistrationOptions": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "registration_enabled",
+        "operator_registration_enabled",
+        "terms_version",
+        "privacy_version",
+        "locations"
+      ],
+      "properties": {
+        "registration_enabled": {
+          "type": "boolean"
+        },
+        "operator_registration_enabled": {
+          "type": "boolean"
+        },
+        "terms_version": {
+          "type": "string",
+          "enum": [
+            "2026-09-09-v1"
+          ]
+        },
+        "privacy_version": {
+          "type": "string",
+          "enum": [
+            "2026-09-09-v1"
+          ]
+        },
+        "locations": {
+          "$ref": "#/$defs/RegistrationLocations"
+        }
+      }
+    },
+    "CaptchaResponse": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "captcha_id",
+        "image_data_url",
+        "expires_at"
+      ],
+      "properties": {
+        "captcha_id": {
+          "type": "string"
+        },
+        "image_data_url": {
+          "type": "string",
+          "description": "PNG data URL，只包含图片，不返回验证码答案。"
+        },
+        "expires_at": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    },
+    "PasswordResetVerifyRequest": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "phone",
+        "sms_code",
+        "captcha_id",
+        "captcha_code"
+      ],
+      "properties": {
+        "phone": {
+          "type": "string",
+          "minLength": 11,
+          "maxLength": 11
+        },
+        "sms_code": {
+          "type": "string",
+          "minLength": 4,
+          "maxLength": 4
+        },
+        "captcha_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64
+        },
+        "captcha_code": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 16
+        }
+      }
+    },
+    "PasswordResetVerification": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "reset_token",
+        "phone_masked",
+        "expires_at"
+      ],
+      "properties": {
+        "reset_token": {
+          "type": "string",
+          "description": "一次性短期密码重置凭证，不是登录 JWT。"
+        },
+        "phone_masked": {
+          "type": "string"
+        },
+        "expires_at": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    },
+    "PasswordResetRequest": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "reset_token",
+        "new_password"
+      ],
+      "properties": {
+        "reset_token": {
+          "type": "string",
+          "minLength": 20,
+          "maxLength": 256
+        },
+        "new_password": {
+          "type": "string",
+          "minLength": 8,
+          "maxLength": 20,
+          "description": "8-20 位，须包含英文字母和数字，不能与旧密码相同，最多 72 个 UTF-8 字节。"
+        }
+      }
+    },
+    "PasswordResetResponse": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "reset_at"
+      ],
+      "properties": {
+        "reset_at": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    },
+    "ParameterViolation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "field",
+        "reason"
+      ],
+      "properties": {
+        "field": {
+          "type": "string",
+          "description": "出错字段或请求头名称，不包含提交值。"
+        },
+        "reason": {
+          "type": "string",
+          "description": "参数错误类别，例如 REQUIRED_HEADER、INVALID_JSON、INVALID_TYPE、CONSTRAINT_VIOLATION。"
+        }
+      }
+    },
+    "ParameterErrorDetails": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "violations"
+      ],
+      "properties": {
+        "violations": {
+          "type": "array",
+          "maxItems": 20,
+          "items": {
+            "$ref": "#/$defs/ParameterViolation"
+          }
+        }
+      },
+      "description": "HTTP 参数验证失败时 ErrorResponse.details 的结构；不返回密码、Token、请求原文或异常堆栈。"
+    },
+    "OrderPage": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "items",
+        "page_no",
+        "page_size",
+        "total",
+        "total_pages"
+      ],
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "$ref": "domain.json#/$defs/OrderSummary"
+          }
+        },
+        "page_no": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "page_size": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 100
+        },
+        "total": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "total_pages": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "MissionPage": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "items",
+        "page_no",
+        "page_size",
+        "total",
+        "total_pages"
+      ],
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "$ref": "domain.json#/$defs/MissionSummary"
+          }
+        },
+        "page_no": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "page_size": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 100
+        },
+        "total": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "total_pages": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "DronePage": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "items",
+        "page_no",
+        "page_size",
+        "total",
+        "total_pages"
+      ],
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "$ref": "domain.json#/$defs/DroneSummary"
+          }
+        },
+        "page_no": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "page_size": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 100
+        },
+        "total": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "total_pages": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "AgentPage": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "items",
+        "page_no",
+        "page_size",
+        "total",
+        "total_pages"
+      ],
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "$ref": "domain.json#/$defs/AgentSummary"
+          }
+        },
+        "page_no": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "page_size": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 100
+        },
+        "total": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "total_pages": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "StationPage": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "items",
+        "page_no",
+        "page_size",
+        "total",
+        "total_pages"
+      ],
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "$ref": "domain.json#/$defs/DeliveryStation"
+          }
+        },
+        "page_no": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "page_size": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 100
+        },
+        "total": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "total_pages": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "NodePage": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "items",
+        "page_no",
+        "page_size",
+        "total",
+        "total_pages"
+      ],
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "$ref": "domain.json#/$defs/DeliveryNode"
+          }
+        },
+        "page_no": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "page_size": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 100
+        },
+        "total": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "total_pages": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "CurrentUser": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "user_id",
+        "display_name",
+        "roles"
+      ],
+      "properties": {
+        "user_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "display_name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "roles": {
+          "$ref": "domain.json#/$defs/LoginResponse/properties/roles"
+        }
+      }
+    },
+    "CommandSummary": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "command_id",
+        "mission_id",
+        "command_type",
+        "status",
+        "issued_at",
+        "expires_at",
+        "updated_at"
+      ],
+      "properties": {
+        "command_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "mission_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "command_type": {
+          "$ref": "../messages/mqtt.json#/payloads/MissionCommand/properties/command_type"
+        },
+        "status": {
+          "$ref": "domain.json#/$defs/CommandStatus"
+        },
+        "issued_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "expires_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "error_code": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "message": {
+          "type": "string"
+        },
+        "updated_at": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "description": "HTTP 命令受理/查询快照；不是 MQTT CommandAck，202 不代表飞行动作完成。"
+    },
+    "StationCreateRequest": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "station_name",
+        "latitude_deg",
+        "longitude_deg",
+        "status"
+      ],
+      "properties": {
+        "station_name": {
+          "$ref": "domain.json#/$defs/DeliveryStation/properties/station_name"
+        },
+        "latitude_deg": {
+          "$ref": "domain.json#/$defs/DeliveryStation/properties/latitude_deg"
+        },
+        "longitude_deg": {
+          "$ref": "domain.json#/$defs/DeliveryStation/properties/longitude_deg"
+        },
+        "status": {
+          "$ref": "domain.json#/$defs/DeliveryStation/properties/status"
+        }
+      }
+    },
+    "NodeCreateRequest": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "station_id",
+        "node_name",
+        "latitude_deg",
+        "longitude_deg",
+        "april_tag_id",
+        "status"
+      ],
+      "properties": {
+        "station_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64
+        },
+        "node_name": {
+          "$ref": "domain.json#/$defs/DeliveryNode/properties/node_name"
+        },
+        "latitude_deg": {
+          "$ref": "domain.json#/$defs/DeliveryNode/properties/latitude_deg"
+        },
+        "longitude_deg": {
+          "$ref": "domain.json#/$defs/DeliveryNode/properties/longitude_deg"
+        },
+        "april_tag_id": {
+          "$ref": "domain.json#/$defs/DeliveryNode/properties/april_tag_id"
+        },
+        "status": {
+          "$ref": "domain.json#/$defs/DeliveryNode/properties/status"
+        },
+        "location_description": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 300
+        },
+        "node_type": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 40
+        },
+        "area_length_mm": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "exclusiveMinimum": 0
+        },
+        "area_width_mm": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "exclusiveMinimum": 0
+        },
+        "max_payload_kg": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "exclusiveMinimum": 0
+        },
+        "safety_radius_m": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "exclusiveMinimum": 0
+        },
+        "remark": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 500
+        }
+      }
+    },
+    "AdminOverview": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "user_count",
+        "enabled_user_count",
+        "operator_count",
+        "pending_application_count",
+        "station_count",
+        "node_count",
+        "drone_count",
+        "agent_count",
+        "mission_count",
+        "audit_count"
+      ],
+      "properties": {
+        "user_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "enabled_user_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "operator_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "pending_application_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "station_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "node_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "drone_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "agent_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "mission_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "audit_count": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "AdminAccountSummary": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "user_id",
+        "username",
+        "display_name",
+        "role",
+        "is_enabled",
+        "version",
+        "created_at",
+        "updated_at"
+      ],
+      "properties": {
+        "user_id": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "phone": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "display_name": {
+          "type": "string"
+        },
+        "role": {
+          "$ref": "domain.json#/$defs/RoleCode"
+        },
+        "is_enabled": {
+          "type": "boolean"
+        },
+        "preferred_node_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "station_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "version": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "created_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updated_at": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    },
+    "AdminAccountPage": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "items",
+        "page_no",
+        "page_size",
+        "total",
+        "total_pages"
+      ],
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/AdminAccountSummary"
+          }
+        },
+        "page_no": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "page_size": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 100
+        },
+        "total": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "total_pages": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "AdminAccountCreateRequest": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "display_name",
+        "phone",
+        "role",
+        "is_enabled",
+        "reason"
+      ],
+      "properties": {
+        "display_name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100
+        },
+        "phone": {
+          "type": "string",
+          "minLength": 11,
+          "maxLength": 11
+        },
+        "role": {
+          "type": "string",
+          "enum": [
+            "USER",
+            "OPERATOR"
+          ]
+        },
+        "preferred_node_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 64
+        },
+        "station_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 64
+        },
+        "is_enabled": {
+          "type": "boolean"
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500
+        }
+      }
+    },
+    "AdminStatusUpdateRequest": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "enabled",
+        "reason",
+        "expected_version"
+      ],
+      "properties": {
+        "enabled": {
+          "type": "boolean"
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500
+        },
+        "expected_version": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "AdminOperatorApplicationSummary": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "application_id",
+        "applicant_name",
+        "phone",
+        "station_id",
+        "status",
+        "invitation_code_verified",
+        "version",
+        "created_at",
+        "updated_at"
+      ],
+      "properties": {
+        "application_id": {
+          "type": "string"
+        },
+        "user_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "applicant_name": {
+          "type": "string"
+        },
+        "phone": {
+          "type": "string"
+        },
+        "station_id": {
+          "type": "string"
+        },
+        "statement": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "PENDING",
+            "APPROVED",
+            "REJECTED"
+          ]
+        },
+        "invitation_code_verified": {
+          "type": "boolean"
+        },
+        "reviewed_by": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "review_reason": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "reviewed_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        },
+        "version": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "created_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updated_at": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    },
+    "AdminOperatorApplicationPage": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "items",
+        "page_no",
+        "page_size",
+        "total",
+        "total_pages"
+      ],
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/AdminOperatorApplicationSummary"
+          }
+        },
+        "page_no": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "page_size": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 100
+        },
+        "total": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "total_pages": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "AdminApplicationReviewRequest": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "accepted",
+        "reason",
+        "expected_version"
+      ],
+      "properties": {
+        "accepted": {
+          "type": "boolean"
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500
+        },
+        "expected_version": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "AdminRoleSummary": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "role",
+        "display_name",
+        "description",
+        "permissions"
+      ],
+      "properties": {
+        "role": {
+          "$ref": "domain.json#/$defs/RoleCode"
+        },
+        "display_name": {
+          "type": "string"
+        },
+        "description": {
+          "type": "string"
+        },
+        "permissions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        }
+      }
+    },
+    "AdminRoleList": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "items"
+      ],
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/AdminRoleSummary"
+          }
+        }
+      }
+    },
+    "AdminDroneSummary": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "drone_id",
+        "drone_name",
+        "flight_controller_type",
+        "device_source",
+        "is_enabled",
+        "status",
+        "version",
+        "created_at",
+        "updated_at"
+      ],
+      "properties": {
+        "drone_id": {
+          "type": "string"
+        },
+        "drone_name": {
+          "type": "string"
+        },
+        "serial_number": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "model": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "flight_controller_type": {
+          "type": "string"
+        },
+        "device_source": {
+          "type": "string",
+          "enum": [
+            "HARDWARE",
+            "SIMULATION"
+          ]
+        },
+        "station_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "agent_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "active_mission_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "is_enabled": {
+          "type": "boolean"
+        },
+        "is_online": {
+          "type": "boolean"
+        },
+        "status": {
+          "$ref": "domain.json#/$defs/DroneStatus"
+        },
+        "max_payload_kg": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "endurance_minutes": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "max_range_km": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "remark": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "version": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "created_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updated_at": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    },
+    "AdminDronePage": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "items",
+        "page_no",
+        "page_size",
+        "total",
+        "total_pages"
+      ],
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/AdminDroneSummary"
+          }
+        },
+        "page_no": {
+          "type": "integer"
+        },
+        "page_size": {
+          "type": "integer"
+        },
+        "total": {
+          "type": "integer"
+        },
+        "total_pages": {
+          "type": "integer"
+        }
+      }
+    },
+    "AdminDroneCreateRequest": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "drone_name",
+        "serial_number",
+        "model",
+        "flight_controller_type",
+        "device_source",
+        "is_enabled"
+      ],
+      "properties": {
+        "drone_name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100
+        },
+        "serial_number": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100
+        },
+        "model": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100
+        },
+        "flight_controller_type": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100
+        },
+        "device_source": {
+          "type": "string",
+          "enum": [
+            "HARDWARE",
+            "SIMULATION"
+          ]
+        },
+        "station_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 64
+        },
+        "agent_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 64
+        },
+        "max_payload_kg": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "exclusiveMinimum": 0
+        },
+        "endurance_minutes": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        },
+        "max_range_km": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "exclusiveMinimum": 0
+        },
+        "business_purpose": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 300
+        },
+        "remark": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 500
+        },
+        "is_enabled": {
+          "type": "boolean"
+        }
+      }
+    },
+    "AdminAgentSummary": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "agent_id",
+        "agent_name",
+        "agent_type",
+        "agent_version",
+        "config_version",
+        "status",
+        "is_enabled",
+        "is_online",
+        "is_healthy",
+        "version",
+        "created_at",
+        "updated_at"
+      ],
+      "properties": {
+        "agent_id": {
+          "type": "string"
+        },
+        "agent_name": {
+          "type": "string"
+        },
+        "agent_identifier": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "agent_type": {
+          "type": "string",
+          "enum": [
+            "REAL",
+            "SIMULATION"
+          ]
+        },
+        "drone_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "agent_version": {
+          "type": "string"
+        },
+        "config_version": {
+          "type": "string"
+        },
+        "protocol": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "status": {
+          "$ref": "domain.json#/$defs/AgentStatus"
+        },
+        "active_mission_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "last_heartbeat_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        },
+        "is_enabled": {
+          "type": "boolean"
+        },
+        "is_online": {
+          "type": "boolean"
+        },
+        "is_healthy": {
+          "type": "boolean"
+        },
+        "is_reconciliation_required": {
+          "type": "boolean"
+        },
+        "remark": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "version": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "created_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updated_at": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    },
+    "AdminAgentPage": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "items",
+        "page_no",
+        "page_size",
+        "total",
+        "total_pages"
+      ],
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/AdminAgentSummary"
+          }
+        },
+        "page_no": {
+          "type": "integer"
+        },
+        "page_size": {
+          "type": "integer"
+        },
+        "total": {
+          "type": "integer"
+        },
+        "total_pages": {
+          "type": "integer"
+        }
+      }
+    },
+    "AdminAgentCreateRequest": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "agent_name",
+        "agent_identifier",
+        "agent_type",
+        "agent_version",
+        "config_version",
+        "protocol",
+        "is_enabled"
+      ],
+      "properties": {
+        "agent_name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100
+        },
+        "agent_identifier": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100
+        },
+        "agent_type": {
+          "type": "string",
+          "enum": [
+            "REAL",
+            "SIMULATION"
+          ]
+        },
+        "drone_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 64
+        },
+        "agent_version": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64
+        },
+        "config_version": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64
+        },
+        "protocol": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 40
+        },
+        "remark": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 500
+        },
+        "is_enabled": {
+          "type": "boolean"
+        }
+      }
+    },
+    "AdminStationSummary": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "station_id",
+        "station_name",
+        "latitude_deg",
+        "longitude_deg",
+        "status",
+        "version",
+        "created_at",
+        "updated_at"
+      ],
+      "properties": {
+        "station_id": {
+          "type": "string"
+        },
+        "station_name": {
+          "type": "string"
+        },
+        "latitude_deg": {
+          "type": "number"
+        },
+        "longitude_deg": {
+          "type": "number"
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "ENABLED",
+            "DISABLED"
+          ]
+        },
+        "version": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updated_at": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    },
+    "AdminStationPage": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "items",
+        "page_no",
+        "page_size",
+        "total",
+        "total_pages"
+      ],
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/AdminStationSummary"
+          }
+        },
+        "page_no": {
+          "type": "integer"
+        },
+        "page_size": {
+          "type": "integer"
+        },
+        "total": {
+          "type": "integer"
+        },
+        "total_pages": {
+          "type": "integer"
+        }
+      }
+    },
+    "AdminNodeSummary": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "node_id",
+        "station_id",
+        "node_name",
+        "latitude_deg",
+        "longitude_deg",
+        "april_tag_id",
+        "status",
+        "version",
+        "created_at",
+        "updated_at"
+      ],
+      "properties": {
+        "node_id": {
+          "type": "string"
+        },
+        "station_id": {
+          "type": ["string", "null"]
+        },
+        "node_name": {
+          "type": "string"
+        },
+        "location_description": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "node_type": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "latitude_deg": {
+          "type": "number"
+        },
+        "longitude_deg": {
+          "type": "number"
+        },
+        "april_tag_id": {
+          "type": "integer"
+        },
+        "area_length_mm": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "area_width_mm": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "max_payload_kg": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "safety_radius_m": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "ENABLED",
+            "DISABLED"
+          ]
+        },
+        "remark": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "version": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updated_at": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    },
+    "AdminNodePage": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "items",
+        "page_no",
+        "page_size",
+        "total",
+        "total_pages"
+      ],
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/AdminNodeSummary"
+          }
+        },
+        "page_no": {
+          "type": "integer"
+        },
+        "page_size": {
+          "type": "integer"
+        },
+        "total": {
+          "type": "integer"
+        },
+        "total_pages": {
+          "type": "integer"
+        }
+      }
+    },
+    "AdminAuditLogSummary": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "audit_id",
+        "actor_id",
+        "action",
+        "target_id",
+        "module",
+        "level",
+        "result",
+        "occurred_at"
+      ],
+      "properties": {
+        "audit_id": {
+          "type": "string"
+        },
+        "actor_id": {
+          "type": "string"
+        },
+        "action": {
+          "type": "string"
+        },
+        "target_id": {
+          "type": "string"
+        },
+        "module": {
+          "type": "string"
+        },
+        "level": {
+          "type": "string"
+        },
+        "result": {
+          "type": "string"
+        },
+        "source_ip": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "details": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "occurred_at": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    },
+    "AdminAuditLogPage": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "items",
+        "page_no",
+        "page_size",
+        "total",
+        "total_pages"
+      ],
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/AdminAuditLogSummary"
+          }
+        },
+        "page_no": {
+          "type": "integer"
+        },
+        "page_size": {
+          "type": "integer"
+        },
+        "total": {
+          "type": "integer"
+        },
+        "total_pages": {
+          "type": "integer"
+        }
+      }
+    },
+    "AdminSetting": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "section",
+        "values",
+        "version",
+        "updated_at"
+      ],
+      "properties": {
+        "section": {
+          "type": "string",
+          "enum": [
+            "basic",
+            "delivery",
+            "notifications",
+            "security",
+            "data"
+          ]
+        },
+        "values": {
+          "type": "object"
+        },
+        "version": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "updated_at": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    },
+    "AdminSettingUpdateRequest": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "values",
+        "reason",
+        "expected_version"
+      ],
+      "properties": {
+        "values": {
+          "type": "object"
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500
+        },
+        "expected_version": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "AdminSystemStatusItem": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "component",
+        "description",
+        "status",
+        "checked_at"
+      ],
+      "properties": {
+        "component": {
+          "type": "string"
+        },
+        "description": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "UP",
+            "DOWN",
+            "DEFERRED"
+          ]
+        },
+        "checked_at": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    },
+    "AdminSystemStatus": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "items"
+      ],
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/AdminSystemStatusItem"
+          }
+        }
+      }
+    }
+  }
+}

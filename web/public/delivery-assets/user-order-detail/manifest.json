@@ -1,0 +1,409 @@
+{
+  "page": "用户订单详情实时追踪抽屉",
+  "reference": "云翼乡递_订单详情实时追踪_导航统一.png",
+  "images": [
+    {
+      "file": "map-base.png",
+      "width": 2114,
+      "height": 621,
+      "source": "内置 image_gen 根据参考效果图进行栅格背景重建；非原始高清母版",
+      "usage": "本页使用的等比例地图裁切"
+    },
+    {
+      "file": "map-base-rebuilt.png",
+      "width": 2114,
+      "height": 744,
+      "source": "内置 image_gen 根据参考效果图进行栅格背景重建；非原始高清母版",
+      "usage": "完整重建地图，保留原始生成尺寸"
+    },
+    {
+      "file": "page-backdrop-rebuilt.png",
+      "width": 1536,
+      "height": 1024,
+      "source": "内置 image_gen 根据参考效果图进行栅格背景重建；非原始高清母版",
+      "usage": "页面山水底图"
+    }
+  ],
+  "vectorPairs": [
+    {
+      "svg": "brand-logo.svg",
+      "png": "brand-logo.png",
+      "width": 1056,
+      "height": 318,
+      "trueVector": true,
+      "hasAlpha": true,
+      "transparentPixels": 278592,
+      "antialiasedPixels": 11091,
+      "opaquePixels": 46125,
+      "cornerAlpha": [0, 0, 0, 0],
+      "sha256": "4f5ec5a4b6f2ef7010e786ec13ec573e6b907c418b55a68302a1180f557b1b84",
+      "source": "已确认的公共 Logo，原样复用"
+    },
+    {
+      "svg": "brand-mark.svg",
+      "png": "brand-mark.png",
+      "width": 414,
+      "height": 318,
+      "trueVector": true,
+      "hasAlpha": true,
+      "transparentPixels": 112160,
+      "antialiasedPixels": 3340,
+      "opaquePixels": 16152,
+      "cornerAlpha": [0, 0, 0, 0],
+      "sha256": "1fdc9c3f71a2db2b573010d37d0a62b524ca949b382cd5f66ceb4cc8ae3d7336",
+      "source": "已确认的公共 Logo，原样复用"
+    },
+    {
+      "svg": "cancel.svg",
+      "png": "cancel.png",
+      "width": 112,
+      "height": 112,
+      "trueVector": true,
+      "hasAlpha": true,
+      "transparentPixels": 9825,
+      "antialiasedPixels": 789,
+      "opaquePixels": 1930,
+      "cornerAlpha": [0, 0, 0, 0],
+      "sha256": "5d34e56e94ffc1a2c1c65882e503058091e2ace95ec296910f9024a664ae2ae5",
+      "source": "按本页参考图轮廓手工重绘 SVG"
+    },
+    {
+      "svg": "chevron-down.svg",
+      "png": "chevron-down.png",
+      "width": 112,
+      "height": 112,
+      "trueVector": true,
+      "hasAlpha": true,
+      "transparentPixels": 11658,
+      "antialiasedPixels": 280,
+      "opaquePixels": 606,
+      "cornerAlpha": [0, 0, 0, 0],
+      "sha256": "1f9427e6ea268fe14eddab9279de8d9f6af4d4e16619ed81bd2d53181cae3f2d",
+      "source": "复用登录用户配送追踪页公共素材"
+    },
+    {
+      "svg": "delivery-badge.svg",
+      "png": "delivery-badge.png",
+      "width": 112,
+      "height": 112,
+      "trueVector": true,
+      "hasAlpha": true,
+      "transparentPixels": 3872,
+      "antialiasedPixels": 384,
+      "opaquePixels": 8288,
+      "cornerAlpha": [0, 0, 0, 0],
+      "sha256": "50150153635fc2030e353d236ee86b9999e6431894ff9cf5e03ef31ad1d20596",
+      "source": "按本页参考图轮廓手工重绘 SVG"
+    },
+    {
+      "svg": "event-pending.svg",
+      "png": "event-pending.png",
+      "width": 112,
+      "height": 112,
+      "trueVector": true,
+      "hasAlpha": true,
+      "transparentPixels": 5144,
+      "antialiasedPixels": 378,
+      "opaquePixels": 7022,
+      "cornerAlpha": [0, 0, 0, 0],
+      "sha256": "8319c3bbaf73b20351e84548c01f450462436ab120e10382e1f073e8e68cf05d",
+      "source": "按本页参考图轮廓手工重绘 SVG"
+    },
+    {
+      "svg": "event-success.svg",
+      "png": "event-success.png",
+      "width": 112,
+      "height": 112,
+      "trueVector": true,
+      "hasAlpha": true,
+      "transparentPixels": 5144,
+      "antialiasedPixels": 378,
+      "opaquePixels": 7022,
+      "cornerAlpha": [0, 0, 0, 0],
+      "sha256": "3d9f5de41dc5387175c8c9e026b410a70da0e127c259bbd4b92c3af947353a7f",
+      "source": "按本页参考图轮廓手工重绘 SVG"
+    },
+    {
+      "svg": "flight-routes.svg",
+      "png": "flight-routes.png",
+      "width": 3880,
+      "height": 1140,
+      "trueVector": true,
+      "hasAlpha": true,
+      "transparentPixels": 4373989,
+      "antialiasedPixels": 5226,
+      "opaquePixels": 43985,
+      "cornerAlpha": [0, 0, 0, 0],
+      "sha256": "866429b3c62285b53f32a68028f02e81d2e55b8514e86404a40b229625929333",
+      "source": "按本页参考图轮廓手工重绘 SVG"
+    },
+    {
+      "svg": "heading-arrow.svg",
+      "png": "heading-arrow.png",
+      "width": 160,
+      "height": 208,
+      "trueVector": true,
+      "hasAlpha": true,
+      "transparentPixels": 21290,
+      "antialiasedPixels": 692,
+      "opaquePixels": 11298,
+      "cornerAlpha": [0, 0, 0, 0],
+      "sha256": "f3a0ddb75e3e0796741e07790c166b7587e4cd37b4524b4b556b25f276ed11ba",
+      "source": "按本页参考图轮廓手工重绘 SVG"
+    },
+    {
+      "svg": "headset.svg",
+      "png": "headset.png",
+      "width": 112,
+      "height": 112,
+      "trueVector": true,
+      "hasAlpha": true,
+      "transparentPixels": 9554,
+      "antialiasedPixels": 825,
+      "opaquePixels": 2165,
+      "cornerAlpha": [0, 0, 0, 0],
+      "sha256": "8f505da3c5e6bcdc2241054f479eadcfcf94f5d315ff29818b31b69163ef3606",
+      "source": "按本页参考图轮廓手工重绘 SVG"
+    },
+    {
+      "svg": "home.svg",
+      "png": "home.png",
+      "width": 112,
+      "height": 112,
+      "trueVector": true,
+      "hasAlpha": true,
+      "transparentPixels": 9324,
+      "antialiasedPixels": 860,
+      "opaquePixels": 2360,
+      "cornerAlpha": [0, 0, 0, 0],
+      "sha256": "c0819d474208b78d3be08186f3166f4e3d824fa198946f7bbf117446b01c6fb1",
+      "source": "按本页参考图轮廓手工重绘 SVG"
+    },
+    {
+      "svg": "legend-drone.svg",
+      "png": "legend-drone.png",
+      "width": 112,
+      "height": 112,
+      "trueVector": true,
+      "hasAlpha": true,
+      "transparentPixels": 8637,
+      "antialiasedPixels": 1073,
+      "opaquePixels": 2834,
+      "cornerAlpha": [0, 0, 0, 0],
+      "sha256": "245eea68f8db8d229bc6e92cb948a79e32cee39c92e280ea872fb34ec5ba3b0d",
+      "source": "按本页参考图轮廓手工重绘 SVG"
+    },
+    {
+      "svg": "legend-station.svg",
+      "png": "legend-station.png",
+      "width": 112,
+      "height": 112,
+      "trueVector": true,
+      "hasAlpha": true,
+      "transparentPixels": 6960,
+      "antialiasedPixels": 160,
+      "opaquePixels": 5424,
+      "cornerAlpha": [0, 0, 0, 0],
+      "sha256": "f07683f5f2793a2b4f9c52082a04748dcf0c5688767a570c4918242e657a3554",
+      "source": "按本页参考图轮廓手工重绘 SVG"
+    },
+    {
+      "svg": "lock.svg",
+      "png": "lock.png",
+      "width": 112,
+      "height": 112,
+      "trueVector": true,
+      "hasAlpha": true,
+      "transparentPixels": 9816,
+      "antialiasedPixels": 732,
+      "opaquePixels": 1996,
+      "cornerAlpha": [0, 0, 0, 0],
+      "sha256": "ea161ab012ff2fab5c8ac1b0dceb7ba6305300f06e0bfc9d0aea15024bb2fb1c",
+      "source": "按本页参考图轮廓手工重绘 SVG"
+    },
+    {
+      "svg": "logout.svg",
+      "png": "logout.png",
+      "width": 112,
+      "height": 112,
+      "trueVector": true,
+      "hasAlpha": true,
+      "transparentPixels": 9990,
+      "antialiasedPixels": 684,
+      "opaquePixels": 1870,
+      "cornerAlpha": [0, 0, 0, 0],
+      "sha256": "1d82278688f6c79ff56f3113659d6cb97a2b40652a985f1fb05326bfdcda7aeb",
+      "source": "复用登录用户配送追踪页公共素材"
+    },
+    {
+      "svg": "map-destination.svg",
+      "png": "map-destination.png",
+      "width": 184,
+      "height": 240,
+      "trueVector": true,
+      "hasAlpha": true,
+      "transparentPixels": 18405,
+      "antialiasedPixels": 816,
+      "opaquePixels": 24939,
+      "cornerAlpha": [0, 0, 0, 0],
+      "sha256": "b1f62a394f5933af04aea509fa7282a6595d6ab2d975525b741cc36ff9fafbdb",
+      "source": "按本页参考图轮廓手工重绘 SVG"
+    },
+    {
+      "svg": "map-drone.svg",
+      "png": "map-drone.png",
+      "width": 456,
+      "height": 412,
+      "trueVector": true,
+      "hasAlpha": true,
+      "transparentPixels": 119223,
+      "antialiasedPixels": 8937,
+      "opaquePixels": 59712,
+      "cornerAlpha": [0, 0, 0, 0],
+      "sha256": "06bf55cdb6271f243132196ff50660629c5da040725929598bd738bc64397e0b",
+      "source": "按本页参考图轮廓手工重绘 SVG"
+    },
+    {
+      "svg": "map-origin.svg",
+      "png": "map-origin.png",
+      "width": 200,
+      "height": 200,
+      "trueVector": true,
+      "hasAlpha": true,
+      "transparentPixels": 13095,
+      "antialiasedPixels": 676,
+      "opaquePixels": 26229,
+      "cornerAlpha": [0, 0, 0, 0],
+      "sha256": "825f70a3c2ada53276d31df613717e3231d461473397ffdc86ac85abf3de8d35",
+      "source": "按本页参考图轮廓手工重绘 SVG"
+    },
+    {
+      "svg": "progress-current.svg",
+      "png": "progress-current.png",
+      "width": 112,
+      "height": 112,
+      "trueVector": true,
+      "hasAlpha": true,
+      "transparentPixels": 3872,
+      "antialiasedPixels": 384,
+      "opaquePixels": 8288,
+      "cornerAlpha": [0, 0, 0, 0],
+      "sha256": "844943ed8917da82744788657053fce7c7c84dd15c3337179578a9fcdeb9845c",
+      "source": "按本页参考图轮廓手工重绘 SVG"
+    },
+    {
+      "svg": "progress-done.svg",
+      "png": "progress-done.png",
+      "width": 112,
+      "height": 112,
+      "trueVector": true,
+      "hasAlpha": true,
+      "transparentPixels": 3872,
+      "antialiasedPixels": 384,
+      "opaquePixels": 8288,
+      "cornerAlpha": [0, 0, 0, 0],
+      "sha256": "c9c85c08c69e2f8297ed06658ec7570c9f46293fc3e401d1e457486784749304",
+      "source": "按本页参考图轮廓手工重绘 SVG"
+    },
+    {
+      "svg": "progress-pending.svg",
+      "png": "progress-pending.png",
+      "width": 112,
+      "height": 112,
+      "trueVector": true,
+      "hasAlpha": true,
+      "transparentPixels": 7324,
+      "antialiasedPixels": 306,
+      "opaquePixels": 4914,
+      "cornerAlpha": [0, 0, 0, 0],
+      "sha256": "20b660ec617e52bd1c345adc21c23c915805c9379676fb061f9c551b61675118",
+      "source": "按本页参考图轮廓手工重绘 SVG"
+    },
+    {
+      "svg": "shield.svg",
+      "png": "shield.png",
+      "width": 112,
+      "height": 112,
+      "trueVector": true,
+      "hasAlpha": true,
+      "transparentPixels": 8618,
+      "antialiasedPixels": 1165,
+      "opaquePixels": 2761,
+      "cornerAlpha": [0, 0, 0, 0],
+      "sha256": "77289e2530006404faa63f116e42cec2612090335623fc285bd5ef0e60a53fe3",
+      "source": "按本页参考图轮廓手工重绘 SVG"
+    },
+    {
+      "svg": "stage-pin.svg",
+      "png": "stage-pin.png",
+      "width": 112,
+      "height": 112,
+      "trueVector": true,
+      "hasAlpha": true,
+      "transparentPixels": 7479,
+      "antialiasedPixels": 444,
+      "opaquePixels": 4621,
+      "cornerAlpha": [0, 0, 0, 0],
+      "sha256": "9e16923be25622d5cccf0411b46273e5e8ad949df19179ef1a0257cdc2032ed1",
+      "source": "按本页参考图轮廓手工重绘 SVG"
+    },
+    {
+      "svg": "user-avatar.svg",
+      "png": "user-avatar.png",
+      "width": 384,
+      "height": 384,
+      "trueVector": true,
+      "hasAlpha": true,
+      "transparentPixels": 37585,
+      "antialiasedPixels": 1436,
+      "opaquePixels": 108435,
+      "cornerAlpha": [0, 0, 0, 0],
+      "sha256": "cfd60f8f400c8ae7b5e7a732069a776e171202cf51365bc270902b748b4d3e93",
+      "source": "复用登录用户配送追踪页公共素材"
+    }
+  ],
+  "commonHashes": [
+    {
+      "name": "brand-logo.svg",
+      "unchanged": true
+    },
+    {
+      "name": "brand-logo.png",
+      "unchanged": true
+    },
+    {
+      "name": "brand-mark.svg",
+      "unchanged": true
+    },
+    {
+      "name": "brand-mark.png",
+      "unchanged": true
+    },
+    {
+      "name": "user-avatar.svg",
+      "unchanged": true
+    },
+    {
+      "name": "user-avatar.png",
+      "unchanged": true
+    },
+    {
+      "name": "logout.svg",
+      "unchanged": true
+    },
+    {
+      "name": "logout.png",
+      "unchanged": true
+    },
+    {
+      "name": "chevron-down.svg",
+      "unchanged": true
+    },
+    {
+      "name": "chevron-down.png",
+      "unchanged": true
+    }
+  ],
+  "localFont": "fonts/NotoSansSC-VF.ttf；许可证 fonts/OFL.txt",
+  "limitations": "无独立地图与页面背景源图。底图重建保留主要河道、道路和山水风格，但细小建筑、道路和遮挡区域存在差异。小尺寸无人机细节按可辨认轮廓重绘。公共 Logo、头像和退出图标直接复用。"
+}

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "https://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.cloudwing.server.order.mapper.OrderMapper">
+  <select id="lock" resultType="com.cloudwing.server.order.entity.OrderEntity">
+    SELECT order_id, order_no, user_id, station_id, node_id, recipient_name, recipient_phone,
+      package_name, package_type, package_quantity, package_weight_kg, remark, status,
+      active_mission_id, version, created_at, updated_at FROM delivery_order WHERE order_id=#{id} FOR UPDATE
+  </select>
+  <update id="updateVersion">
+    UPDATE delivery_order SET status=#{row.status}, active_mission_id=#{row.activeMissionId},
+      version=#{row.version}, updated_at=#{row.updatedAt} WHERE order_id=#{row.orderId} AND version=#{expected}
+  </update>
+</mapper>

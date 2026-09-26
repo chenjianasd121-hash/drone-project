@@ -1,0 +1,189 @@
+:root {
+  --el-color-primary: #ff5014;
+  --el-color-primary-light-3: #ff845c;
+  --el-color-primary-light-5: #ffa88b;
+  --el-color-primary-light-7: #ffd0be;
+  --el-color-primary-light-8: #ffded1;
+  --el-color-primary-light-9: #fff1ea;
+  --el-color-primary-dark-2: #dd3f08;
+  --el-font-family: 'Microsoft YaHei', sans-serif;
+}
+.prototype-page {
+  --el-color-primary: var(--orange, #ff5014);
+  --el-font-size-base: 13px;
+  --el-font-family: inherit;
+  --el-text-color-regular: inherit;
+  --el-border-color: #d9e1ee;
+  --el-border-radius-base: 3px;
+}
+.prototype-page .prototype-control {
+  font: inherit;
+  color: inherit;
+  line-height: inherit;
+  --el-input-height: 28px;
+  --el-component-size: 28px;
+}
+.prototype-page .prototype-control .el-input__wrapper,
+.prototype-page .prototype-control .el-select__wrapper {
+  min-height: 0;
+  height: 100%;
+  width: 100%;
+  padding: 0;
+  box-shadow: none;
+  background: transparent;
+  border: 0;
+  border-radius: inherit;
+  font: inherit;
+}
+.prototype-page .prototype-control .el-input__inner,
+.prototype-page .prototype-control .el-textarea__inner {
+  width: 100% !important;
+  min-width: 0;
+  height: 100% !important;
+  margin: 0;
+  padding: 0 !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  background: transparent !important;
+  border-radius: 0;
+  font: inherit;
+  color: inherit;
+  line-height: inherit;
+}
+.prototype-page .prototype-select .el-select__suffix {
+  display: none;
+}
+.prototype-page .prototype-select .el-select__selection {
+  min-height: 16px;
+}
+.prototype-page .prototype-select {
+  cursor: pointer;
+}
+.prototype-page .prototype-control .el-select__placeholder {
+  color: inherit;
+  font: inherit;
+}
+.prototype-page .prototype-check .el-checkbox__input .el-checkbox__inner {
+  width: 13px;
+  height: 13px;
+}
+.prototype-page .prototype-check .el-checkbox__label,
+.prototype-page .prototype-radio .el-radio__label {
+  display: none;
+}
+.prototype-page .prototype-switch .el-switch__core {
+  min-width: 28px;
+  height: 16px;
+  border-radius: 12px;
+}
+.prototype-page .prototype-switch .el-switch__action {
+  width: 12px;
+  height: 12px;
+}
+.prototype-page .prototype-switch.is-checked .el-switch__action {
+  left: calc(100% - 13px);
+}
+.prototype-page .el-table {
+  --el-table-border-color: #e9edf0;
+  --el-table-header-bg-color: #fafbfd;
+  --el-table-tr-bg-color: transparent;
+  --el-table-row-hover-bg-color: #fff8f4;
+  font: inherit;
+  color: inherit;
+  background: transparent;
+}
+.prototype-page .el-table .cell {
+  padding: 0 8px;
+  line-height: 1.5;
+  word-break: normal;
+  overflow: visible;
+}
+.prototype-page .el-table td.el-table__cell,
+.prototype-page .el-table th.el-table__cell {
+  padding: 11px 0;
+  font-size: inherit;
+  background: transparent;
+}
+.prototype-page .el-table .el-table__header-wrapper {
+  background: #fafbfd;
+}
+.prototype-page .el-table .el-table__inner-wrapper::before {
+  display: none;
+}
+.prototype-page .el-table .el-table__cell {
+  border-bottom: 1px solid #e9edf0;
+}
+.prototype-page .el-table .el-checkbox {
+  margin: 0;
+  height: auto;
+}
+.prototype-page .el-table .el-checkbox__input {
+  line-height: 1;
+}
+.prototype-page .el-pagination {
+  --el-pagination-button-bg-color: #fff;
+  font-size: 12px;
+}
+.prototype-page .el-pagination button,
+.prototype-page .el-pager li {
+  margin: 0;
+  min-width: 28px;
+  height: 28px;
+  padding: 0 6px;
+  border: 1px solid #dfe5ee;
+  border-radius: 3px;
+  background: white;
+}
+.prototype-page .el-pager li.is-active {
+  background: var(--orange);
+  border-color: var(--orange);
+  color: white;
+}
+.prototype-page .el-pagination .el-select {
+  width: 105px;
+}
+.el-message,
+.el-message-box {
+  font-family: 'Microsoft YaHei', sans-serif;
+}
+
+/* Native prototype controls use different semantic colors across modules. */
+.prototype-page.theme-1cf18e077b .el-checkbox,
+.prototype-page.theme-6609a2a9c4 .el-checkbox {
+  --el-checkbox-checked-bg-color: #0879e9;
+  --el-checkbox-checked-input-border-color: #0879e9;
+}
+.prototype-page.theme-6609a2a9c4 .el-radio {
+  --el-radio-input-border-color-hover: #202735;
+  --el-color-primary: #202735;
+}
+.prototype-page.theme-15a7671f56 .el-checkbox {
+  --el-checkbox-checked-bg-color: #ff561c;
+  --el-checkbox-checked-input-border-color: #ff561c;
+}
+.prototype-page.theme-15a4c80c2f .el-checkbox {
+  --el-checkbox-checked-bg-color: #1d963b;
+  --el-checkbox-checked-input-border-color: #1d963b;
+}
+.prototype-page.theme-371d0fafb1 .el-checkbox {
+  --el-checkbox-checked-bg-color: #e8f6ed;
+  --el-checkbox-checked-input-border-color: #459276;
+  --el-checkbox-checked-icon-color: #15894b;
+}
+.prototype-page.theme-4b36146972 .el-checkbox {
+  --el-checkbox-checked-bg-color: #216dff;
+  --el-checkbox-checked-input-border-color: #216dff;
+}
+.prototype-page.theme-4b36146972 .el-switch {
+  --el-switch-on-color: #0b812b;
+}
+.prototype-page.theme-4b36146972.basic-page .el-switch {
+  --el-switch-on-color: #ff4813;
+}
+.prototype-page.theme-17949b2f8c .el-switch {
+  --el-switch-on-color: #22a13b;
+}
+.prototype-page.theme-17949b2f8c .el-checkbox {
+  --el-checkbox-checked-bg-color: #ff510d;
+  --el-checkbox-checked-input-border-color: #ff510d;
+}

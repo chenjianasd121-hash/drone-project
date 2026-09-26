@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "https://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.cloudwing.server.audit.mapper.IdempotencyMapper">
+  <insert id="claim">
+    INSERT INTO http_idempotency(scope_hash, request_hash, http_status) VALUES (#{scope}, #{hash}, #{status})
+    ON DUPLICATE KEY UPDATE scope_hash=scope_hash
+  </insert>
+  <select id="lock" resultType="com.cloudwing.server.audit.entity.IdempotencyEntity">
+    SELECT scope_hash, request_hash, response_json, http_status FROM http_idempotency WHERE scope_hash=#{scope} FOR UPDATE
+  </select>
+  <select id="lockDispatch" resultType="int">SELECT lock_id FROM coordination_lock WHERE lock_id=1 FOR UPDATE</select>
+</mapper>

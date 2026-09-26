@@ -1,0 +1,130 @@
+[
+  {
+    "id": "brand-logo",
+    "label": "已确认 Logo（原样复用）",
+    "svg": "brand-logo.svg",
+    "png": "brand-logo.png",
+    "source": "dashboard-recreation/assets/brand-logo.svg"
+  },
+  {
+    "id": "brand-mark",
+    "label": "已确认品牌图形（配套复用）",
+    "svg": "brand-mark.svg",
+    "png": "brand-mark.png",
+    "source": "dashboard-recreation/assets/brand-mark.svg"
+  },
+  {
+    "id": "hero-background",
+    "label": "首页独立背景（原图）",
+    "png": "hero-background.png",
+    "size": [1575, 998],
+    "source": "export/云翼乡递_首页纯背景图.png"
+  },
+  {
+    "id": "service-parcel",
+    "label": "我要寄件",
+    "svg": "service-parcel.svg",
+    "png": "service-parcel.png",
+    "svgViewBox": [128, 94],
+    "pngSize": [768, 564],
+    "transparent": true,
+    "source": "依据首页参考图独立矢量重绘，无嵌入位图"
+  },
+  {
+    "id": "service-tracking",
+    "label": "配送追踪",
+    "svg": "service-tracking.svg",
+    "png": "service-tracking.png",
+    "svgViewBox": [128, 94],
+    "pngSize": [768, 564],
+    "transparent": true,
+    "source": "依据首页参考图独立矢量重绘，无嵌入位图"
+  },
+  {
+    "id": "service-station",
+    "label": "服务站点",
+    "svg": "service-station.svg",
+    "png": "service-station.png",
+    "svgViewBox": [128, 94],
+    "pngSize": [768, 564],
+    "transparent": true,
+    "source": "依据首页参考图独立矢量重绘，无嵌入位图"
+  },
+  {
+    "id": "service-safety",
+    "label": "安全须知",
+    "svg": "service-safety.svg",
+    "png": "service-safety.png",
+    "svgViewBox": [128, 104],
+    "pngSize": [768, 624],
+    "transparent": true,
+    "source": "依据首页参考图独立矢量重绘，无嵌入位图"
+  },
+  {
+    "id": "utility-headset",
+    "label": "服务中心",
+    "svg": "utility-headset.svg",
+    "png": "utility-headset.png",
+    "svgViewBox": [24, 24],
+    "pngSize": [144, 144],
+    "transparent": true,
+    "source": "依据首页参考图独立矢量重绘，无嵌入位图"
+  },
+  {
+    "id": "utility-help",
+    "label": "帮助与反馈",
+    "svg": "utility-help.svg",
+    "png": "utility-help.png",
+    "svgViewBox": [24, 24],
+    "pngSize": [144, 144],
+    "transparent": true,
+    "source": "依据首页参考图独立矢量重绘，无嵌入位图"
+  },
+  {
+    "id": "utility-globe",
+    "label": "简体中文",
+    "svg": "utility-globe.svg",
+    "png": "utility-globe.png",
+    "svgViewBox": [24, 24],
+    "pngSize": [144, 144],
+    "transparent": true,
+    "source": "依据首页参考图独立矢量重绘，无嵌入位图"
+  },
+  {
+    "id": "utility-user",
+    "label": "登录 / 注册",
+    "svg": "utility-user.svg",
+    "png": "utility-user.png",
+    "svgViewBox": [24, 24],
+    "pngSize": [144, 144],
+    "transparent": true,
+    "source": "依据首页参考图独立矢量重绘，无嵌入位图"
+  },
+  {
+    "id": "utility-chevron",
+    "label": "展开箭头",
+    "svg": "utility-chevron.svg",
+    "png": "utility-chevron.png",
+    "svgViewBox": [20, 20],
+    "pngSize": [120, 120],
+    "transparent": true,
+    "source": "依据首页参考图独立矢量重绘，无嵌入位图"
+  },
+  {
+    "id": "search",
+    "label": "查询订单",
+    "svg": "search.svg",
+    "png": "search.png",
+    "svgViewBox": [28, 28],
+    "pngSize": [168, 168],
+    "transparent": true,
+    "source": "依据首页参考图独立矢量重绘，无嵌入位图"
+  },
+  {
+    "id": "noto-sans-sc",
+    "label": "离线中文可变字体",
+    "file": "fonts/NotoSansSC-VF.ttf",
+    "license": "fonts/OFL.txt",
+    "source": "本机已安装的 Noto Sans SC（SIL Open Font License 1.1）"
+  }
+]

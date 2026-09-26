@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "https://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.cloudwing.server.device.mapper.DroneMapper">
+  <select id="lock" resultType="com.cloudwing.server.device.entity.DroneEntity">
+    SELECT drone_id, drone_name, serial_number, model, flight_controller_type, device_source,
+      station_id, max_payload_kg, endurance_minutes, max_range_km, business_purpose, remark,
+      is_enabled, created_at, updated_at, version
+    FROM drone
+    WHERE drone_id=#{id}
+    FOR UPDATE
+  </select>
+  <update id="updateEnabled">
+    UPDATE drone
+    SET is_enabled=#{enabled}, version=version+1, updated_at=#{updatedAt}
+    WHERE drone_id=#{id} AND version=#{expected}
+  </update>
+</mapper>

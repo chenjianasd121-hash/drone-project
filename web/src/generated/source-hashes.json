@@ -1,0 +1,6 @@
+{
+  "contracts/openapi/cloudwing-api.json": "8da62fbdcc240d04c76a6f89eed29a1c744a12facc64a5a3ef9c1aa4bd772f71",
+  "contracts/schemas/domain.json": "00fd72738a948659ac1f06e04eb3f6dee27624e39f31eca3b6ca7d619e6cd43f",
+  "contracts/schemas/http.json": "e4446b4725e30e807b130d116d5ffa26ed22b5daa922a5a787dd8b149270abd3",
+  "contracts/state-machines.json": "7e824897ceae70999d39ab17662f24d92a0d3c3d6402f53f9a2bc7a7e1e4d7f0"
+}

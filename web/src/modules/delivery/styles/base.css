@@ -1,0 +1,104 @@
+:where(html[data-app-surface='delivery']) * {
+  box-sizing: border-box;
+}
+html:where([data-app-surface='delivery']),
+:where(html[data-app-surface='delivery']) body,
+:where(html[data-app-surface='delivery']) #app {
+  min-width: 1180px;
+  min-height: 100%;
+  margin: 0;
+}
+:where(html[data-app-surface='delivery']) body {
+  font-family: 'Noto Sans SC', 'Microsoft YaHei', sans-serif;
+  color: var(--ink);
+  background: var(--surface-soft);
+  -webkit-font-smoothing: antialiased;
+}
+:where(html[data-app-surface='delivery']) button,
+:where(html[data-app-surface='delivery']) input,
+:where(html[data-app-surface='delivery']) select,
+:where(html[data-app-surface='delivery']) textarea {
+  font: inherit;
+}
+:where(html[data-app-surface='delivery']) button,
+:where(html[data-app-surface='delivery']) a {
+  -webkit-tap-highlight-color: transparent;
+}
+:where(html[data-app-surface='delivery']) button {
+  cursor: pointer;
+}
+:where(html[data-app-surface='delivery']) a {
+  color: inherit;
+  text-decoration: none;
+}
+:where(html[data-app-surface='delivery']) img {
+  display: block;
+  max-width: 100%;
+}
+:where(html[data-app-surface='delivery']) h1,
+:where(html[data-app-surface='delivery']) h2,
+:where(html[data-app-surface='delivery']) h3,
+:where(html[data-app-surface='delivery']) p {
+  margin-top: 0;
+}
+:where(html[data-app-surface='delivery']) :focus-visible {
+  outline: 3px solid rgb(245 130 32 / 28%);
+  outline-offset: 2px;
+}
+:where(html[data-app-surface='delivery']) .sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+:where(html[data-app-surface='delivery']) .page-wrap {
+  width: min(calc(100% - 48px), var(--content-max));
+  margin: 0 auto;
+}
+:where(html[data-app-surface='delivery']) .panel {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  box-shadow: 0 2px 8px rgb(31 41 55 / 3%);
+}
+:where(html[data-app-surface='delivery']) .panel-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 58px;
+  padding: 0 22px;
+  border-bottom: 1px solid var(--line);
+}
+:where(html[data-app-surface='delivery']) .panel-title h2 {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 700;
+}
+:where(html[data-app-surface='delivery']) .page-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 22px;
+}
+:where(html[data-app-surface='delivery']) .page-heading h1 {
+  margin: 0;
+  font-size: 28px;
+  line-height: 1.35;
+}
+:where(html[data-app-surface='delivery']) .muted {
+  color: var(--muted);
+}
+:where(html[data-app-surface='delivery']) .static-note {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 9px;
+  color: #547086;
+  background: #edf5fa;
+  border-radius: 999px;
+  font-size: 12px;
+}

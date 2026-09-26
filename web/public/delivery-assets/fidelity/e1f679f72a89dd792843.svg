@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="150" viewBox="0 0 150 150" role="img" aria-labelledby="title">
+  <title id="title">橙色无人机悬挂包裹</title>
+  <defs>
+    <radialGradient id="halo" cx="49%" cy="48%" r="72%"><stop stop-color="#ffede5"/><stop offset="1" stop-color="#fcebe5"/></radialGradient>
+    <linearGradient id="airframe" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ff590f"/><stop offset="1" stop-color="#fa4606"/></linearGradient>
+    <linearGradient id="center" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#f34a0a"/><stop offset=".55" stop-color="#da3906"/><stop offset="1" stop-color="#f34b0b"/></linearGradient>
+    <linearGradient id="parcel" x1="0" y1="0" x2=".7" y2="1"><stop stop-color="#ffae73"/><stop offset="1" stop-color="#ffa168"/></linearGradient>
+    <linearGradient id="sling" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#c83606"/><stop offset=".5" stop-color="#b72e08"/><stop offset="1" stop-color="#f96925"/></linearGradient>
+  </defs>
+  <circle cx="75" cy="75" r="75" fill="url(#halo)"/>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M41.3 47v11.5M108.7 47v11.5" fill="none" stroke="#ff5313" stroke-width="4.2"/>
+    <path d="M22.7 49.2h34.1M91 49.2h36" fill="none" stroke="#ff5216" stroke-width="2.8"/>
+    <path d="M42 58.7h66v4c-14 .2-21 5.9-20.5 11.8h-25C63 68.7 55.8 63 42 63Z" fill="url(#airframe)"/>
+    <circle cx="41.3" cy="59.4" r="6.6" fill="#ff4b08"/>
+    <circle cx="108.7" cy="59.4" r="6.6" fill="#ff4b08"/>
+    <path d="M63.2 74c.2-6.9 6.2-13.4 11.5-13.4C80.7 60.6 87 68 87.2 74Z" fill="url(#center)"/>
+    <path d="M64 73.8H57.2c-5.7 0-9.6 3-9.6 7.8v25.2c0 3.5 1.1 5.1 4.8 5.1h3M86.4 73.8h6.4c5.7 0 9.6 3 9.6 7.8v25.2c0 3.5-1.1 5.1-4.8 5.1h-3" fill="none" stroke="#ff4e0d" stroke-width="4.2"/>
+    <path d="M62 75.2h27" fill="none" stroke="#ff712b" stroke-width="1"/>
+    <path d="M73 75.5h3.8V92H73Z" fill="url(#sling)"/>
+    <rect x="55.5" y="89.8" width="39" height="27.5" rx="3.2" fill="url(#parcel)"/>
+    <path d="M55.8 93.6v-1a2.5 2.5 0 0 1 2.5-2.5h32.7" fill="none" stroke="#ffc096" stroke-width=".7" opacity=".6"/>
+    <path d="M72.2 90h5.5v13.8h-5.5Z" fill="#ec6225"/>
+    <path d="M74.8 90v12.5" fill="none" stroke="#d94a10" stroke-width="1.1"/>
+  </g>
+</svg>

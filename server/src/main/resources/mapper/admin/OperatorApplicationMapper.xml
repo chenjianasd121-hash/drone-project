@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "https://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.cloudwing.server.admin.mapper.OperatorApplicationMapper">
+  <select id="lock" resultType="com.cloudwing.server.admin.entity.OperatorApplicationEntity">
+    SELECT application_id, user_id, applicant_name, phone, station_id, statement, status,
+      invitation_code_verified, reviewed_by, review_reason, reviewed_at, version, created_at, updated_at
+    FROM operator_application
+    WHERE application_id=#{id}
+    FOR UPDATE
+  </select>
+  <update id="review">
+    UPDATE operator_application
+    SET status=#{status}, reviewed_by=#{actor}, review_reason=#{reason},
+      user_id=COALESCE(user_id, #{userId}), reviewed_at=#{reviewedAt},
+      updated_at=#{reviewedAt}, version=version+1
+    WHERE application_id=#{id} AND status='PENDING' AND version=#{expected}
+  </update>
+  <select id="ping" resultType="int">SELECT 1</select>
+</mapper>

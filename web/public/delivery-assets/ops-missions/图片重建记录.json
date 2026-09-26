@@ -1,0 +1,26 @@
+[
+  {
+    "file": "camera-frame-rebuilt.png",
+    "method": "内置 image_gen，按本页参考图重建",
+    "promptFile": "camera-frame-rebuilt-prompt.txt",
+    "width": 1954,
+    "height": 805,
+    "prompt": "Use case: precise-object-edit. Asset type: static onboard-camera frame for a local high-fidelity HTML reconstruction. Edit target: the MOST RECENT cropped image visible in this conversation, 553 by 215 pixels showing an oblique drone aerial view of a Chinese rural village, NOT the full UI screenshot. Reconstruct this exact photo at high resolution, about 1659 by 645 pixels (same 2.572:1 wide ratio). Preserve the camera view, framing, positions, lighting and muted realistic olive-green palette: red-roof white two-story house at left around 20% width, clustered village houses and bamboo/trees across the upper half, patchwork rectangular fields, concrete landing apron in lower middle with the black square white border and white drone landing marker at about 49% width and 72% height, dark gray tiled shed at 76% width 72% height, dense bamboo at right, roads across lower area. Keep the landing marker's exact visual shape as closely as visible. Remove ONLY UI overlays: upper-right black red-dot real-time badge and lower-left black camera metadata panel with Chinese text. Continue the underlying landscape naturally in these covered areas. Do not move, add or remove other subjects. Photographic aerial imagery, no illustration or stylization, no invented signs or extra text, no UI, no watermark, no border. Preserve slightly dark natural exposure and original perspective. Output full opaque photo rectangle; this is a still image, not a video."
+  },
+  {
+    "file": "map-background-rebuilt.png",
+    "method": "内置 image_gen，按本页参考图重建",
+    "promptFile": "map-background-rebuilt-prompt.txt",
+    "width": 1556,
+    "height": 1011,
+    "prompt": "Use case: precise-object-edit. Asset type: clean map background for local Mission monitoring webpage. Edit target: the MOST RECENT cropped 788 by 512 map image visible in this conversation, not earlier maps or the aerial photo. Reconstruct ONLY this same very pale desaturated green-gray topographic map at about 1576 by 1024, exact aspect 788:512. Preserve exact cartographic composition and terrain: dense thin white winding roads, tiny village blocks, faint contours and patchwork fields, pale blue tributaries, and especially the broad meandering pale blue river in the right half following its original north-to-south S curves; smaller waterways along far left. Maintain the very soft bright low-contrast palette of the provided map. Remove overlaid UI: the big telemetry panel across upper-right; station logo and white label at upper-left; all orange and blue flight paths/arrows; circular drone location and its label at center-left; blue destination pin and white NODE-001 label at right-center; all right-edge map control buttons; lower-left white legend card. Continue only the immediately surrounding cartographic details in covered areas. Do not add new routes, new rivers or move existing geography. The tiny gray place names in this low-resolution reference are illegible; remove text labels while preserving all other cartography, do not fabricate or replace place names. No text, no labels, no markers, no UI, no shadow, no border. This is a pale detailed cartographic bitmap, not a satellite photo and not a simplified vector diagram. Full opaque rectangular map."
+  },
+  {
+    "file": "operator-avatar-rebuilt.png",
+    "method": "内置 image_gen，按本页参考图重建",
+    "promptFile": "operator-avatar-rebuilt-prompt.txt",
+    "width": 1254,
+    "height": 1254,
+    "prompt": "Use case: identity-preserve. Asset type: Mission operator portrait, transparent local navigation avatar. Edit target: the MOST RECENT tiny circular avatar shown in the conversation (48 by 47 pixels), not any earlier user's avatar. Reconstruct this same head-and-shoulders portrait at 512 by 512 while preserving visible identity cues: young East Asian man facing straight forward, short neat black hair parted and swept back, slim oval face, straight brows, neutral slight smile, dark navy crew-neck shirt, same crop with shoulders at bottom. Photorealistic, same softly lit face, no cartoon treatment, no face beautification, no extra accessories. Preserve the pale blue-gray circular background disk behind him and the exact circular avatar composition. Outside the circle must have real alpha transparency, no white rectangle and no checkerboard. No text, no additional objects. Very small original facial details are ambiguous: keep the visible shape and do not exaggerate features. Output only the circular avatar."
+  }
+]

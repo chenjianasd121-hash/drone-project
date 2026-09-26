@@ -1,0 +1,220 @@
+[
+  {
+    "id": "brand-logo",
+    "svg": "brand-logo.svg",
+    "png": "brand-logo.png",
+    "pngSize": [1056, 318],
+    "transparent": true,
+    "source": "复用已确认的公共素材，文件原样复制"
+  },
+  {
+    "id": "brand-mark",
+    "svg": "brand-mark.svg",
+    "png": "brand-mark.png",
+    "pngSize": [414, 318],
+    "transparent": true,
+    "source": "复用已确认的公共素材，文件原样复制"
+  },
+  {
+    "id": "chevron-down",
+    "svg": "chevron-down.svg",
+    "png": "chevron-down.png",
+    "pngSize": [384, 384],
+    "transparent": true,
+    "source": "根据本次参考图精细绘制真实路径与渐变，无嵌入位图"
+  },
+  {
+    "id": "feature-drone-parcel",
+    "svg": "feature-drone-parcel.svg",
+    "png": "feature-drone-parcel.png",
+    "pngSize": [840, 966],
+    "transparent": true,
+    "source": "根据本次参考图精细绘制真实路径与渐变，无嵌入位图"
+  },
+  {
+    "id": "feature-monitor",
+    "svg": "feature-monitor.svg",
+    "png": "feature-monitor.png",
+    "pngSize": [840, 648],
+    "transparent": true,
+    "source": "根据本次参考图精细绘制真实路径与渐变，无嵌入位图"
+  },
+  {
+    "id": "feature-operator",
+    "svg": "feature-operator.svg",
+    "png": "feature-operator.png",
+    "pngSize": [840, 1084],
+    "transparent": true,
+    "source": "根据本次参考图精细绘制真实路径与渐变，无嵌入位图"
+  },
+  {
+    "id": "feature-pad-parcel",
+    "svg": "feature-pad-parcel.svg",
+    "png": "feature-pad-parcel.png",
+    "pngSize": [840, 692],
+    "transparent": true,
+    "source": "根据本次参考图精细绘制真实路径与渐变，无嵌入位图"
+  },
+  {
+    "id": "feature-route",
+    "svg": "feature-route.svg",
+    "png": "feature-route.png",
+    "pngSize": [840, 757],
+    "transparent": true,
+    "source": "根据本次参考图精细绘制真实路径与渐变，无嵌入位图"
+  },
+  {
+    "id": "feature-shield",
+    "svg": "feature-shield.svg",
+    "png": "feature-shield.png",
+    "pngSize": [840, 960],
+    "transparent": true,
+    "source": "根据本次参考图精细绘制真实路径与渐变，无嵌入位图"
+  },
+  {
+    "id": "filter-building",
+    "svg": "filter-building.svg",
+    "png": "filter-building.png",
+    "pngSize": [384, 384],
+    "transparent": true,
+    "source": "根据本次参考图精细绘制真实路径与渐变，无嵌入位图"
+  },
+  {
+    "id": "filter-summary",
+    "svg": "filter-summary.svg",
+    "png": "filter-summary.png",
+    "pngSize": [384, 384],
+    "transparent": true,
+    "source": "根据本次参考图精细绘制真实路径与渐变，无嵌入位图"
+  },
+  {
+    "id": "info",
+    "svg": "info.svg",
+    "png": "info.png",
+    "pngSize": [384, 384],
+    "transparent": true,
+    "source": "根据本次参考图精细绘制真实路径与渐变，无嵌入位图"
+  },
+  {
+    "id": "location-dark",
+    "svg": "location-dark.svg",
+    "png": "location-dark.png",
+    "pngSize": [384, 416],
+    "transparent": true,
+    "source": "根据本次参考图精细绘制真实路径与渐变，无嵌入位图"
+  },
+  {
+    "id": "map-routes",
+    "svg": "map-routes.svg",
+    "png": "map-routes.png",
+    "pngSize": [2776, 1608],
+    "transparent": true,
+    "source": "根据本次参考图精细绘制真实路径与渐变，无嵌入位图"
+  },
+  {
+    "id": "node-pin-small",
+    "svg": "node-pin-small.svg",
+    "png": "node-pin-small.png",
+    "pngSize": [384, 416],
+    "transparent": true,
+    "source": "根据本次参考图精细绘制真实路径与渐变，无嵌入位图"
+  },
+  {
+    "id": "node-pin",
+    "svg": "node-pin.svg",
+    "png": "node-pin.png",
+    "pngSize": [384, 491],
+    "transparent": true,
+    "source": "根据本次参考图精细绘制真实路径与渐变，无嵌入位图"
+  },
+  {
+    "id": "safe-region",
+    "svg": "safe-region.svg",
+    "png": "safe-region.png",
+    "pngSize": [384, 416],
+    "transparent": true,
+    "source": "根据本次参考图精细绘制真实路径与渐变，无嵌入位图"
+  },
+  {
+    "id": "search",
+    "svg": "search.svg",
+    "png": "search.png",
+    "pngSize": [168, 168],
+    "transparent": true,
+    "source": "复用已确认的公共素材，文件原样复制"
+  },
+  {
+    "id": "service-map",
+    "svg": "service-map.svg",
+    "png": "service-map.png",
+    "pngSize": [2776, 1608],
+    "transparent": true,
+    "source": "依据参考图可见道路与地块轮廓矢量重建；隐藏区域仅延续底色"
+  },
+  {
+    "id": "station-drone",
+    "svg": "station-drone.svg",
+    "png": "station-drone.png",
+    "pngSize": [384, 384],
+    "transparent": true,
+    "source": "根据本次参考图精细绘制真实路径与渐变，无嵌入位图"
+  },
+  {
+    "id": "utility-chevron",
+    "svg": "utility-chevron.svg",
+    "png": "utility-chevron.png",
+    "pngSize": [120, 120],
+    "transparent": true,
+    "source": "复用已确认的公共素材，文件原样复制"
+  },
+  {
+    "id": "utility-globe",
+    "svg": "utility-globe.svg",
+    "png": "utility-globe.png",
+    "pngSize": [144, 144],
+    "transparent": true,
+    "source": "复用已确认的公共素材，文件原样复制"
+  },
+  {
+    "id": "utility-headset",
+    "svg": "utility-headset.svg",
+    "png": "utility-headset.png",
+    "pngSize": [144, 144],
+    "transparent": true,
+    "source": "复用已确认的公共素材，文件原样复制"
+  },
+  {
+    "id": "utility-help",
+    "svg": "utility-help.svg",
+    "png": "utility-help.png",
+    "pngSize": [144, 144],
+    "transparent": true,
+    "source": "复用已确认的公共素材，文件原样复制"
+  },
+  {
+    "id": "utility-user",
+    "svg": "utility-user.svg",
+    "png": "utility-user.png",
+    "pngSize": [144, 144],
+    "transparent": true,
+    "source": "复用已确认的公共素材，文件原样复制"
+  },
+  {
+    "id": "banner",
+    "file": "banner-right.png",
+    "size": [2079, 756],
+    "source": "内置 image_gen 根据本次页面横幅重建；非原始摄影母版"
+  },
+  {
+    "id": "node-photo",
+    "file": "node-pad-photo.png",
+    "size": [1404, 1120],
+    "source": "内置 image_gen 根据本次节点照片重建；细小图案不保证为可识别 AprilTag"
+  },
+  {
+    "id": "font",
+    "file": "fonts/NotoSansSC-VF.ttf",
+    "license": "fonts/OFL.txt",
+    "source": "复用已交付首页的本地字体"
+  }
+]

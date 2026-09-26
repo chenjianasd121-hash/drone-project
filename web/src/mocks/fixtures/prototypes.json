@@ -1,0 +1,7315 @@
+{
+  "overview": {
+    "id": "overview",
+    "theme": "d0bfefe324",
+    "bodyClass": "",
+    "fields": [],
+    "tables": [
+      [
+        {
+          "id": "UAV-01",
+          "variant": 0,
+          "values": ["UAV-01", "无人机", "学校配送服务站", "学校配送服务站", "在线", "78%", "3 秒前", "查看"],
+          "search": "UAV-01无人机学校配送服务站学校配送服务站在线78%3 秒前查看",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "AGENT-01",
+          "variant": 1,
+          "values": [
+            "AGENT-01",
+            "地面 Agent",
+            "学校配送服务站",
+            "学校配送服务站",
+            "在线",
+            "85%",
+            "5 秒前",
+            "查看"
+          ],
+          "search": "AGENT-01地面 Agent学校配送服务站学校配送服务站在线85%5 秒前查看",
+          "disabled": false,
+          "busy": false
+        }
+      ],
+      [
+        {
+          "id": "overview-t1-r0",
+          "variant": 0,
+          "values": [
+            "2026-09-03 10:25:36",
+            "info",
+            "Mission 管理",
+            "Mission MIS-20260903-008 状态更新为【执行中】",
+            "系统管理员",
+            "192.168.1.10"
+          ],
+          "search": "2026-09-03 10:25:36infoMission 管理Mission MIS-20260903-008 状态更新为【执行中】系统管理员192.168.1.10",
+          "disabled": false,
+          "busy": true
+        },
+        {
+          "id": "overview-t1-r1",
+          "variant": 1,
+          "values": [
+            "2026-09-03 10:18:12",
+            "warning",
+            "设备监控",
+            "设备 UAV-03 与服务器连接超时，已离线",
+            "系统管理员",
+            "192.168.1.10"
+          ],
+          "search": "2026-09-03 10:18:12warning设备监控设备 UAV-03 与服务器连接超时，已离线系统管理员192.168.1.10",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "overview-t1-r2",
+          "variant": 2,
+          "values": [
+            "2026-09-03 10:05:47",
+            "error",
+            "Mission 管理",
+            "Mission MIS-20260903-006 执行异常：航线偏离",
+            "系统管理员",
+            "192.168.1.15"
+          ],
+          "search": "2026-09-03 10:05:47errorMission 管理Mission MIS-20260903-006 执行异常：航线偏离系统管理员192.168.1.15",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "overview-t1-r3",
+          "variant": 3,
+          "values": [
+            "2026-09-03 09:58:21",
+            "info",
+            "Mission 管理",
+            "Mission MIS-20260903-007 已完成",
+            "系统管理员",
+            "192.168.1.12"
+          ],
+          "search": "2026-09-03 09:58:21infoMission 管理Mission MIS-20260903-007 已完成系统管理员192.168.1.12",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "overview-t1-r4",
+          "variant": 4,
+          "values": [
+            "2026-09-03 09:45:03",
+            "info",
+            "用户管理",
+            "用户【运营商B】提交运营注册申请",
+            "系统管理员",
+            "192.168.1.18"
+          ],
+          "search": "2026-09-03 09:45:03info用户管理用户【运营商B】提交运营注册申请系统管理员192.168.1.18",
+          "disabled": false,
+          "busy": false
+        }
+      ]
+    ],
+    "initial": {},
+    "stats": [
+      {
+        "label": "平台账号",
+        "initial": 38
+      },
+      {
+        "label": "站点与节点",
+        "initial": 8
+      },
+      {
+        "label": "无人机与 Agent",
+        "initial": 1
+      },
+      {
+        "label": "今日 Mission",
+        "initial": 12
+      },
+      {
+        "label": "登录审计",
+        "initial": 126
+      },
+      {
+        "label": "异常告警",
+        "initial": 5
+      },
+      {
+        "label": "权限变更",
+        "initial": 12
+      }
+    ]
+  },
+  "users": {
+    "id": "users",
+    "theme": "a73a3f90e6",
+    "bodyClass": "base",
+    "fields": [
+      {
+        "key": "f0",
+        "label": "搜索姓名、手机号或用户编号",
+        "type": "text",
+        "options": [],
+        "filter": true,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f1",
+        "label": "账号状态",
+        "type": "select",
+        "options": ["全部状态", "正常", "密码已锁定", "已停用"],
+        "filter": true,
+        "required": false,
+        "locked": true,
+        "maxLength": 200
+      },
+      {
+        "key": "f2",
+        "label": "日期范围",
+        "type": "text",
+        "options": [],
+        "filter": true,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f3",
+        "label": "收货节点",
+        "type": "select",
+        "options": ["全部收货节点", "NODE-001", "NODE-002", "NODE-003"],
+        "filter": true,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      }
+    ],
+    "tables": [
+      [
+        {
+          "id": "USR-0001",
+          "variant": 0,
+          "values": [
+            "张同学",
+            "USR-0001",
+            "138****4821",
+            "NODE-001",
+            "12",
+            "1",
+            "正常",
+            "2026-09-03 10:22",
+            "2026-08-21 09:15",
+            "查看",
+            "编辑"
+          ],
+          "search": "张同学USR-0001138****4821NODE-001121正常2026-09-03 10:222026-08-21 09:15查看编辑",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "USR-0002",
+          "variant": 1,
+          "values": [
+            "陈同学",
+            "USR-0002",
+            "137****2056",
+            "NODE-002",
+            "8",
+            "0",
+            "正常",
+            "2026-09-02 18:36",
+            "2026-08-23 14:20",
+            "查看",
+            "编辑"
+          ],
+          "search": "陈同学USR-0002137****2056NODE-00280正常2026-09-02 18:362026-08-23 14:20查看编辑",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "USR-0003",
+          "variant": 2,
+          "values": [
+            "王同学",
+            "USR-0003",
+            "139****3168",
+            "NODE-001",
+            "5",
+            "1",
+            "密码已锁定",
+            "2026-09-03 08:52",
+            "2026-08-25 10:42",
+            "查看",
+            "编辑"
+          ],
+          "search": "王同学USR-0003139****3168NODE-00151密码已锁定2026-09-03 08:522026-08-25 10:42查看编辑",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "USR-0004",
+          "variant": 3,
+          "values": [
+            "李用户",
+            "USR-0004",
+            "136****6725",
+            "NODE-003",
+            "3",
+            "0",
+            "已停用",
+            "2026-08-30 16:18",
+            "2026-08-26 11:05",
+            "查看",
+            "编辑"
+          ],
+          "search": "李用户USR-0004136****6725NODE-00330已停用2026-08-30 16:182026-08-26 11:05查看编辑",
+          "disabled": true,
+          "busy": false
+        },
+        {
+          "id": "USR-0005",
+          "variant": 4,
+          "values": [
+            "赵同学",
+            "USR-0005",
+            "135****8237",
+            "NODE-002",
+            "9",
+            "0",
+            "正常",
+            "2026-09-03 09:45",
+            "2026-08-27 15:30",
+            "查看",
+            "编辑"
+          ],
+          "search": "赵同学USR-0005135****8237NODE-00290正常2026-09-03 09:452026-08-27 15:30查看编辑",
+          "disabled": false,
+          "busy": false
+        }
+      ]
+    ],
+    "initial": {
+      "f0": "",
+      "f1": "全部状态",
+      "f2": "",
+      "f3": "全部收货节点"
+    },
+    "stats": [
+      {
+        "label": "全部用户",
+        "initial": 30
+      },
+      {
+        "label": "正常账号",
+        "initial": 27
+      },
+      {
+        "label": "今日新增",
+        "initial": 2
+      },
+      {
+        "label": "已停用",
+        "initial": 3
+      }
+    ]
+  },
+  "operators": {
+    "id": "operators",
+    "theme": "1cf18e077b",
+    "bodyClass": "management-page",
+    "fields": [
+      {
+        "key": "f0",
+        "label": "搜索姓名、运营账号或手机号",
+        "type": "search",
+        "options": [],
+        "filter": true,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f1",
+        "label": "全部配送站全部状态全部权限查询重置共 6 个运营账号",
+        "type": "select",
+        "options": ["全部配送站", "学校配送服务站", "乡村综合服务站"],
+        "filter": true,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f2",
+        "label": "全部配送站全部状态全部权限查询重置共 6 个运营账号",
+        "type": "select",
+        "options": ["全部状态", "在线", "离线", "正常", "已停用", "待审核", "已通过", "已拒绝"],
+        "filter": true,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f3",
+        "label": "全部配送站全部状态全部权限查询重置共 6 个运营账号",
+        "type": "select",
+        "options": ["全部权限", "在线", "离线", "正常", "已停用", "待审核", "已通过", "已拒绝"],
+        "filter": true,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      }
+    ],
+    "tables": [
+      [
+        {
+          "id": "OP-0001",
+          "variant": 0,
+          "values": [
+            "李运营",
+            "OPS-0001",
+            "OP-0001",
+            "139****6725",
+            "学校配送服务站",
+            "订单调度",
+            "任务监控",
+            "异常处置",
+            "正常",
+            "2026-09-03 10:18",
+            "2026-08-20 09:30",
+            "查看",
+            "编辑",
+            "权限设置",
+            "更多"
+          ],
+          "search": "李运营OPS-0001OP-0001139****6725学校配送服务站订单调度任务监控异常处置正常2026-09-03 10:182026-08-20 09:30查看编辑权限设置更多",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "OP-0002",
+          "variant": 1,
+          "values": [
+            "王运营",
+            "OPS-0002",
+            "OP-0002",
+            "137****3168",
+            "乡村综合服务站",
+            "订单调度",
+            "任务监控",
+            "正常",
+            "2026-09-03 09:46",
+            "2026-08-22 14:20",
+            "查看",
+            "编辑",
+            "权限设置",
+            "更多"
+          ],
+          "search": "王运营OPS-0002OP-0002137****3168乡村综合服务站订单调度任务监控正常2026-09-03 09:462026-08-22 14:20查看编辑权限设置更多",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "OP-0003",
+          "variant": 2,
+          "values": [
+            "赵运营",
+            "OPS-0003",
+            "OP-0003",
+            "136****2056",
+            "学校配送服务站",
+            "任务监控",
+            "异常处置",
+            "密码已锁定",
+            "2026-09-02 16:35",
+            "2026-08-24 11:05",
+            "查看",
+            "解除锁定",
+            "更多"
+          ],
+          "search": "赵运营OPS-0003OP-0003136****2056学校配送服务站任务监控异常处置密码已锁定2026-09-02 16:352026-08-24 11:05查看解除锁定更多",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "OP-0004",
+          "variant": 3,
+          "values": [
+            "陈运营",
+            "OPS-0004",
+            "OP-0004",
+            "135****8237",
+            "乡村综合服务站",
+            "订单调度",
+            "已停用",
+            "2026-09-03 18:12",
+            "2026-08-25 15:40",
+            "查看",
+            "启用",
+            "更多"
+          ],
+          "search": "陈运营OPS-0004OP-0004135****8237乡村综合服务站订单调度已停用2026-09-03 18:122026-08-25 15:40查看启用更多",
+          "disabled": true,
+          "busy": false
+        },
+        {
+          "id": "OP-0005",
+          "variant": 4,
+          "values": [
+            "刘运营",
+            "OPS-0005",
+            "OP-0005",
+            "138****9306",
+            "学校配送服务站",
+            "订单调度",
+            "任务监控",
+            "正常",
+            "2026-09-03 08:58",
+            "2026-08-27 10:16",
+            "查看",
+            "编辑",
+            "权限设置",
+            "更多"
+          ],
+          "search": "刘运营OPS-0005OP-0005138****9306学校配送服务站订单调度任务监控正常2026-09-03 08:582026-08-27 10:16查看编辑权限设置更多",
+          "disabled": false,
+          "busy": false
+        }
+      ]
+    ],
+    "initial": {
+      "f0": "",
+      "f1": "全部配送站",
+      "f2": "全部状态",
+      "f3": "全部权限"
+    },
+    "stats": [
+      {
+        "label": "全部运营账号",
+        "initial": 6
+      },
+      {
+        "label": "正常账号",
+        "initial": 4
+      },
+      {
+        "label": "待审核申请",
+        "initial": 2
+      },
+      {
+        "label": "已停用",
+        "initial": 1
+      }
+    ]
+  },
+  "applications": {
+    "id": "applications",
+    "theme": "1cf18e077b",
+    "bodyClass": "applications-page",
+    "fields": [
+      {
+        "key": "f0",
+        "label": "搜索申请人姓名、手机号或邀请码",
+        "type": "search",
+        "options": [],
+        "filter": true,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f1",
+        "label": "全部状态全部配送站全部邀请码状态开始日期 — 结束日期查询重置共 8 条申请",
+        "type": "select",
+        "options": ["全部状态", "在线", "离线", "正常", "已停用", "待审核", "已通过", "已拒绝"],
+        "filter": true,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f2",
+        "label": "全部状态全部配送站全部邀请码状态开始日期 — 结束日期查询重置共 8 条申请",
+        "type": "select",
+        "options": ["全部配送站", "学校配送服务站", "乡村综合服务站"],
+        "filter": true,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f3",
+        "label": "全部状态全部配送站全部邀请码状态开始日期 — 结束日期查询重置共 8 条申请",
+        "type": "select",
+        "options": ["全部邀请码状态", "在线", "离线", "正常", "已停用", "待审核", "已通过", "已拒绝"],
+        "filter": true,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      }
+    ],
+    "tables": [
+      [
+        {
+          "id": "APP-20260903-001",
+          "variant": 0,
+          "values": [
+            "王运营",
+            "APP-20260903-001",
+            "139****7654",
+            "乡村综合服务站",
+            "YXSD-OP-20260903",
+            "已验证",
+            "负责该站点无人机调度与日常运营管理。",
+            "2026-09-03 09:20",
+            "待审核",
+            "—",
+            "审核",
+            "查看"
+          ],
+          "search": "王运营APP-20260903-001139****7654乡村综合服务站YXSD-OP-20260903已验证负责该站点无人机调度与日常运营管理。2026-09-03 09:20待审核—审核查看",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "APP-20260903-002",
+          "variant": 1,
+          "values": [
+            "周运营",
+            "APP-20260903-002",
+            "137****3168",
+            "学校配送服务站",
+            "YXSD-OP-20260902",
+            "已验证",
+            "负责学校配送服务站订单调度和任务监控。",
+            "2026-09-03 08:42",
+            "待审核",
+            "—",
+            "审核",
+            "查看"
+          ],
+          "search": "周运营APP-20260903-002137****3168学校配送服务站YXSD-OP-20260902已验证负责学校配送服务站订单调度和任务监控。2026-09-03 08:42待审核—审核查看",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "APP-20260902-006",
+          "variant": 2,
+          "values": [
+            "孙运营",
+            "APP-20260902-006",
+            "136****2056",
+            "学校配送服务站",
+            "YXSD-OP-20260828",
+            "已验证",
+            "申请参与站点配送任务管理。",
+            "2026-09-02 15:18",
+            "审核通过",
+            "系统管理员",
+            "查看",
+            "查看账号"
+          ],
+          "search": "孙运营APP-20260902-006136****2056学校配送服务站YXSD-OP-20260828已验证申请参与站点配送任务管理。2026-09-02 15:18审核通过系统管理员查看查看账号",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "APP-20260902-005",
+          "variant": 3,
+          "values": [
+            "刘运营",
+            "APP-20260902-005",
+            "135****8237",
+            "乡村综合服务站",
+            "未填写",
+            "无邀请码",
+            "申请乡村服务站运营权限。",
+            "2026-09-02 11:36",
+            "已拒绝",
+            "系统管理员",
+            "查看",
+            "审核记录"
+          ],
+          "search": "刘运营APP-20260902-005135****8237乡村综合服务站未填写无邀请码申请乡村服务站运营权限。2026-09-02 11:36已拒绝系统管理员查看审核记录",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "APP-20260901-004",
+          "variant": 4,
+          "values": [
+            "陈运营",
+            "APP-20260901-004",
+            "138****9306",
+            "学校配送服务站",
+            "YXSD-OP-ERROR",
+            "邀请码无效",
+            "负责设备巡检和配送任务监控。",
+            "2026-09-01 16:25",
+            "已拒绝",
+            "系统管理员",
+            "查看",
+            "审核记录"
+          ],
+          "search": "陈运营APP-20260901-004138****9306学校配送服务站YXSD-OP-ERROR邀请码无效负责设备巡检和配送任务监控。2026-09-01 16:25已拒绝系统管理员查看审核记录",
+          "disabled": false,
+          "busy": false
+        }
+      ]
+    ],
+    "initial": {
+      "f0": "",
+      "f1": "全部状态",
+      "f2": "全部配送站",
+      "f3": "全部邀请码状态"
+    },
+    "stats": [
+      {
+        "label": "全部运营账号",
+        "initial": 6
+      },
+      {
+        "label": "正常账号",
+        "initial": 4
+      },
+      {
+        "label": "待审核申请",
+        "initial": 2
+      },
+      {
+        "label": "已停用",
+        "initial": 1
+      }
+    ]
+  },
+  "roles": {
+    "id": "roles",
+    "theme": "18ec11f4a8",
+    "bodyClass": "",
+    "fields": [
+      {
+        "key": "f0",
+        "label": "搜索角色名称",
+        "type": "search",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": true,
+        "maxLength": 200
+      },
+      {
+        "key": "f1",
+        "label": "仅本人数据所属配送站数据全平台数据",
+        "type": "radio",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": true,
+        "maxLength": 200
+      },
+      {
+        "key": "f2",
+        "label": "仅本人数据所属配送站数据全平台数据",
+        "type": "radio",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": true,
+        "maxLength": 200
+      },
+      {
+        "key": "f3",
+        "label": "仅本人数据所属配送站数据全平台数据",
+        "type": "radio",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": true,
+        "maxLength": 200
+      }
+    ],
+    "tables": [
+      [
+        {
+          "id": "roles-t0-r0",
+          "variant": 0,
+          "values": ["订单调度", "—"],
+          "search": "订单调度—",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "roles-t0-r1",
+          "variant": 1,
+          "values": ["Mission 管理", "—"],
+          "search": "Mission 管理—",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "roles-t0-r2",
+          "variant": 2,
+          "values": ["任务监控", "—", "—", "—", "—"],
+          "search": "任务监控————",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "roles-t0-r3",
+          "variant": 3,
+          "values": ["机载实时画面", "—", "—", "—", "—", "—"],
+          "search": "机载实时画面—————",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "roles-t0-r4",
+          "variant": 4,
+          "values": ["异常处置", "（记录处置结果）", "—", "（申请人工中止）", "—", "—"],
+          "search": "异常处置（记录处置结果）—（申请人工中止）——",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "roles-t0-r5",
+          "variant": 5,
+          "values": ["普通用户管理"],
+          "search": "普通用户管理",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "roles-t0-r6",
+          "variant": 6,
+          "values": ["调度运营管理"],
+          "search": "调度运营管理",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "roles-t0-r7",
+          "variant": 7,
+          "values": ["角色权限管理"],
+          "search": "角色权限管理",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "roles-t0-r8",
+          "variant": 8,
+          "values": ["无人机与 Agent"],
+          "search": "无人机与 Agent",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "roles-t0-r9",
+          "variant": 9,
+          "values": ["配送站与节点"],
+          "search": "配送站与节点",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "roles-t0-r10",
+          "variant": 10,
+          "values": ["系统日志", "（仅本人及所属", "站点相关日志）", "—", "—", "—", "—", "—"],
+          "search": "系统日志（仅本人及所属站点相关日志）—————",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "roles-t0-r11",
+          "variant": 11,
+          "values": ["系统设置"],
+          "search": "系统设置",
+          "disabled": false,
+          "busy": false
+        }
+      ],
+      [
+        {
+          "id": "roles-t1-r0",
+          "variant": 0,
+          "values": [
+            "2026-09-02 16:28",
+            "调度运营",
+            "新增“查看机载实时画面”",
+            "系统管理员",
+            "满足运营任务监控需求",
+            "已生效"
+          ],
+          "search": "2026-09-02 16:28调度运营新增“查看机载实时画面”系统管理员满足运营任务监控需求已生效",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "roles-t1-r1",
+          "variant": 1,
+          "values": [
+            "2026-09-01 14:06",
+            "安全审计员",
+            "新增“查看权限变更记录”",
+            "系统管理员",
+            "完善安全审计范围",
+            "已生效"
+          ],
+          "search": "2026-09-01 14:06安全审计员新增“查看权限变更记录”系统管理员完善安全审计范围已生效",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "roles-t1-r2",
+          "variant": 2,
+          "values": [
+            "2026-08-30 10:18",
+            "站点观察员",
+            "数据范围调整为指定配送站",
+            "系统管理员",
+            "限制跨站点数据访问",
+            "已生效"
+          ],
+          "search": "2026-08-30 10:18站点观察员数据范围调整为指定配送站系统管理员限制跨站点数据访问已生效",
+          "disabled": false,
+          "busy": false
+        }
+      ]
+    ],
+    "initial": {
+      "f0": "",
+      "f1": "",
+      "f2": "仅本人数据所属配送站数据全平台数据",
+      "f3": ""
+    },
+    "stats": []
+  },
+  "drones": {
+    "id": "drones",
+    "theme": "371d0fafb1",
+    "bodyClass": "",
+    "fields": [
+      {
+        "key": "f0",
+        "label": "搜索设备",
+        "type": "text",
+        "options": [],
+        "filter": true,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f1",
+        "label": "设备来源全部设备实机模拟设备",
+        "type": "select",
+        "options": ["全部设备", "实机", "模拟设备"],
+        "filter": true,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f2",
+        "label": "在线状态全部状态在线离线已停用",
+        "type": "select",
+        "options": ["全部状态", "在线", "离线", "已停用"],
+        "filter": true,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f3",
+        "label": "任务状态全部任务状态执行中空闲维护中",
+        "type": "select",
+        "options": ["全部任务状态", "执行中", "空闲", "维护中"],
+        "filter": true,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f4",
+        "label": "所属配送站全部配送站学校配送服务站乡村综合服务站",
+        "type": "select",
+        "options": ["全部配送站", "学校配送服务站", "乡村综合服务站"],
+        "filter": true,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f5",
+        "label": "共 4 条设备记录10 条/页‹1›",
+        "type": "select",
+        "options": ["10 条/页"],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      }
+    ],
+    "tables": [
+      [
+        {
+          "id": "UAV-01",
+          "variant": 0,
+          "values": [
+            "UAV-01",
+            "实机",
+            "YXX-30 Pro / SN-YX-2026-0001",
+            "学校配送服务站",
+            "学校配送服务站",
+            "AGENT-01",
+            "在线",
+            "执行中",
+            " 78%",
+            "正常",
+            "3 秒前",
+            "查看",
+            "编辑",
+            "维护记录",
+            "⋮"
+          ],
+          "search": "UAV-01实机YXX-30 Pro / SN-YX-2026-0001学校配送服务站学校配送服务站AGENT-01在线执行中 78%正常3 秒前查看编辑维护记录⋮",
+          "disabled": false,
+          "busy": true
+        },
+        {
+          "id": "UAV-SIM-02",
+          "variant": 1,
+          "values": [
+            "UAV-SIM-02",
+            "模拟",
+            "YXX-20 / SIM-2026-0002",
+            "乡村综合服务站",
+            "乡村综合服务站",
+            "AGENT-SIM-02",
+            "离线",
+            "空闲",
+            " 56%",
+            "通信异常",
+            "18 分钟前",
+            "查看",
+            "检查连接",
+            "⋮"
+          ],
+          "search": "UAV-SIM-02模拟YXX-20 / SIM-2026-0002乡村综合服务站乡村综合服务站AGENT-SIM-02离线空闲 56%通信异常18 分钟前查看检查连接⋮",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "UAV-SIM-03",
+          "variant": 2,
+          "values": [
+            "UAV-SIM-03",
+            "模拟",
+            "YXX-20 Pro / SIM-2026-0003",
+            "乡村综合服务站",
+            "乡村综合服务站",
+            "未绑定",
+            "已停用",
+            "维护中",
+            "—",
+            "待维护",
+            "2026-09-02 16:30",
+            "查看",
+            "启用",
+            "⋮"
+          ],
+          "search": "UAV-SIM-03模拟YXX-20 Pro / SIM-2026-0003乡村综合服务站乡村综合服务站未绑定已停用维护中—待维护2026-09-02 16:30查看启用⋮",
+          "disabled": true,
+          "busy": false
+        },
+        {
+          "id": "UAV-SIM-04",
+          "variant": 3,
+          "values": [
+            "UAV-SIM-04",
+            "模拟",
+            "YXX-00 Lite / SIM-2026-0004",
+            "未分配",
+            "未绑定",
+            "离线",
+            "空闲",
+            "—",
+            "未配置",
+            "从未连接",
+            "查看",
+            "检查连接",
+            "⋮"
+          ],
+          "search": "UAV-SIM-04模拟YXX-00 Lite / SIM-2026-0004未分配未绑定离线空闲—未配置从未连接查看检查连接⋮",
+          "disabled": false,
+          "busy": false
+        }
+      ],
+      [
+        {
+          "id": "drones-t1-r0",
+          "variant": 0,
+          "values": ["10:24", "UAV-01（实机）电量低于任务预警值", "中", "处理中"],
+          "search": "10:24UAV-01（实机）电量低于任务预警值中处理中",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "drones-t1-r1",
+          "variant": 1,
+          "values": ["10:10", "UAV-SIM-02（模拟）Agent 心跳超时", "中", "待处理"],
+          "search": "10:10UAV-SIM-02（模拟）Agent 心跳超时中待处理",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "drones-t1-r2",
+          "variant": 2,
+          "values": ["昨日 16:30", "UAV-SIM-03（模拟）进入维护状态", "低", "已记录"],
+          "search": "昨日 16:30UAV-SIM-03（模拟）进入维护状态低已记录",
+          "disabled": false,
+          "busy": false
+        }
+      ]
+    ],
+    "initial": {
+      "f0": "",
+      "f1": "全部设备",
+      "f2": "全部状态",
+      "f3": "全部任务状态",
+      "f4": "全部配送站",
+      "f5": "10 条/页"
+    },
+    "stats": [
+      {
+        "label": "全部无人机",
+        "initial": 4
+      },
+      {
+        "label": "在线设备",
+        "initial": 1
+      },
+      {
+        "label": "执行任务",
+        "initial": 1
+      },
+      {
+        "label": "异常设备",
+        "initial": 1
+      }
+    ]
+  },
+  "agents": {
+    "id": "agents",
+    "theme": "15a7671f56",
+    "bodyClass": "list-page",
+    "fields": [
+      {
+        "key": "f0",
+        "label": "搜索 Agent",
+        "type": "text",
+        "options": [],
+        "filter": true,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f1",
+        "label": "Agent 类型全部类型",
+        "type": "select",
+        "options": ["全部类型", "实机", "模拟"],
+        "filter": true,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f2",
+        "label": "在线状态全部状态",
+        "type": "select",
+        "options": ["全部状态", "在线", "离线", "正常", "已停用", "待审核", "已通过", "已拒绝"],
+        "filter": true,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f3",
+        "label": "服务状态全部服务状态",
+        "type": "select",
+        "options": ["全部服务状态", "正常", "部分异常", "未配置"],
+        "filter": true,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f4",
+        "label": "版本状态全部版本",
+        "type": "select",
+        "options": ["全部版本", "v0.1.6", "v0.1.5"],
+        "filter": true,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f5",
+        "label": "所属配送站全部配送站",
+        "type": "select",
+        "options": ["全部配送站", "学校配送服务站", "乡村综合服务站"],
+        "filter": true,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f6",
+        "label": "选择全部 Agent",
+        "type": "checkbox",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      }
+    ],
+    "tables": [
+      [
+        {
+          "id": "AGENT-01",
+          "variant": 0,
+          "values": [
+            "AGENT-01",
+            "UAV-01 机载 Agent",
+            "EDGE-YX-0001",
+            "真实 Agent",
+            "实机",
+            "UAV-01",
+            "学校配送服务站",
+            "v0.1.6 ",
+            "最新版本",
+            "在线",
+            "正常",
+            "3 秒前",
+            "查看",
+            "编辑",
+            "服务状态",
+            "⋮"
+          ],
+          "search": "AGENT-01UAV-01 机载 AgentEDGE-YX-0001真实 Agent实机UAV-01学校配送服务站v0.1.6 最新版本在线正常3 秒前查看编辑服务状态⋮",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "AGENT-SIM-02",
+          "variant": 1,
+          "values": [
+            "AGENT-SIM-02",
+            "模拟 Agent 02",
+            "SIM-EDGE-0002",
+            "模拟 Agent",
+            "模拟",
+            "UAV-SIM-02",
+            "乡村综合服务站",
+            "v0.1.5 ",
+            "可更新",
+            "离线",
+            "部分异常",
+            "18 分钟前",
+            "查看",
+            "版本管理",
+            "⋮"
+          ],
+          "search": "AGENT-SIM-02模拟 Agent 02SIM-EDGE-0002模拟 Agent模拟UAV-SIM-02乡村综合服务站v0.1.5 可更新离线部分异常18 分钟前查看版本管理⋮",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "AGENT-SIM-03",
+          "variant": 2,
+          "values": [
+            "AGENT-SIM-03",
+            "模拟 Agent 03",
+            "SIM-EDGE-0003",
+            "模拟 Agent",
+            "模拟",
+            "未绑定",
+            "乡村综合服务站",
+            "v0.1.6 ",
+            "最新版本",
+            "已停用",
+            "未配置",
+            "2026-09-02 16:30",
+            "查看",
+            "启用",
+            "⋮"
+          ],
+          "search": "AGENT-SIM-03模拟 Agent 03SIM-EDGE-0003模拟 Agent模拟未绑定乡村综合服务站v0.1.6 最新版本已停用未配置2026-09-02 16:30查看启用⋮",
+          "disabled": true,
+          "busy": false
+        },
+        {
+          "id": "AGENT-SIM-04",
+          "variant": 3,
+          "values": [
+            "AGENT-SIM-04",
+            "模拟 Agent 04",
+            "SIM-EDGE-0004",
+            "模拟 Agent",
+            "模拟",
+            "未绑定",
+            "未分配",
+            "— ",
+            "版本异常",
+            "未激活",
+            "未配置",
+            "从未连接",
+            "查看",
+            "绑定设备",
+            "⋮"
+          ],
+          "search": "AGENT-SIM-04模拟 Agent 04SIM-EDGE-0004模拟 Agent模拟未绑定未分配— 版本异常未激活未配置从未连接查看绑定设备⋮",
+          "disabled": false,
+          "busy": false
+        }
+      ]
+    ],
+    "initial": {
+      "f0": "",
+      "f1": "全部类型",
+      "f2": "全部状态",
+      "f3": "全部服务状态",
+      "f4": "全部版本",
+      "f5": "全部配送站",
+      "f6": false
+    },
+    "stats": [
+      {
+        "label": "全部 Agent",
+        "initial": 4
+      },
+      {
+        "label": "当前在线",
+        "initial": 1
+      },
+      {
+        "label": "版本待更新",
+        "initial": 1
+      },
+      {
+        "label": "异常 Agent",
+        "initial": 1
+      }
+    ]
+  },
+  "agent-health": {
+    "id": "agent-health",
+    "theme": "15a7671f56",
+    "bodyClass": "health-page",
+    "fields": [],
+    "tables": [
+      [
+        {
+          "id": "agent-health-t0-r0",
+          "variant": 0,
+          "values": ["Mission接收服务", "v0.1.0", "未检查", "—", "检查"],
+          "search": "Mission接收服务v0.1.0未检查—检查",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "agent-health-t0-r1",
+          "variant": 1,
+          "values": ["心跳上报服务", "v0.1.0", "未检查", "—", "检查"],
+          "search": "心跳上报服务v0.1.0未检查—检查",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "agent-health-t0-r2",
+          "variant": 2,
+          "values": ["状态同步服务", "v0.1.0", "未检查", "—", "检查"],
+          "search": "状态同步服务v0.1.0未检查—检查",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "agent-health-t0-r3",
+          "variant": 3,
+          "values": ["遥测转发服务", "v0.1.0", "未检查", "—", "检查"],
+          "search": "遥测转发服务v0.1.0未检查—检查",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "agent-health-t0-r4",
+          "variant": 4,
+          "values": ["机载画面服务", "v0.1.0", "未检查", "—", "检查"],
+          "search": "机载画面服务v0.1.0未检查—检查",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "agent-health-t0-r5",
+          "variant": 5,
+          "values": ["AprilTag视觉服务", "vision-v0.1.0", "未检查", "—", "检查"],
+          "search": "AprilTag视觉服务vision-v0.1.0未检查—检查",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "agent-health-t0-r6",
+          "variant": 6,
+          "values": ["受控投放服务", "未启用", "锁定", "—", "检查"],
+          "search": "受控投放服务未启用锁定—检查",
+          "disabled": false,
+          "busy": false
+        }
+      ]
+    ],
+    "initial": {},
+    "stats": []
+  },
+  "stations": {
+    "id": "stations",
+    "theme": "893bd834db",
+    "bodyClass": "main-page",
+    "fields": [
+      {
+        "key": "f0",
+        "label": "搜索配送站名称、站点编号或负责人",
+        "type": "search",
+        "options": [],
+        "filter": true,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f1",
+        "label": "站点类型全部类型",
+        "type": "select",
+        "options": ["全部类型", "实机", "模拟"],
+        "filter": true,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f2",
+        "label": "运营状态全部状态",
+        "type": "select",
+        "options": ["全部状态", "在线", "离线", "正常", "已停用", "待审核", "已通过", "已拒绝"],
+        "filter": true,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f3",
+        "label": "所属区域全部区域",
+        "type": "select",
+        "options": ["全部区域", "在线", "离线", "正常", "已停用", "待审核", "已通过", "已拒绝"],
+        "filter": true,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f4",
+        "label": "资源状态全部资源状态",
+        "type": "select",
+        "options": ["全部资源状态", "在线", "离线", "正常", "已停用", "待审核", "已通过", "已拒绝"],
+        "filter": true,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f5",
+        "label": "选择所有配送站",
+        "type": "checkbox",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      }
+    ],
+    "tables": [
+      [
+        {
+          "id": "STATION-001",
+          "variant": 0,
+          "values": [
+            "学校配送服务站",
+            "STATION-001",
+            "学校东侧物流服务区",
+            "实地站点",
+            "实地",
+            "学校示范区",
+            "李运营",
+            "139****6725",
+            "3 个节点",
+            "UAV-01",
+            "AGENT-01",
+            "正常运营",
+            "2026-09-03 10:26",
+            "查看",
+            "编辑",
+            "资源配置",
+            "⋮"
+          ],
+          "search": "学校配送服务站STATION-001学校东侧物流服务区实地站点实地学校示范区李运营139****67253 个节点UAV-01AGENT-01正常运营2026-09-03 10:26查看编辑资源配置⋮",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "STATION-SIM-002",
+          "variant": 1,
+          "values": [
+            "乡村综合服务站",
+            "STATION-SIM-002",
+            "乡村综合服务中心",
+            "演示站点",
+            "演示",
+            "乡村示范区",
+            "王运营",
+            "137****3168",
+            "3 个节点",
+            "模拟设备 1 组",
+            "模拟设备",
+            "正常运营",
+            "2026-09-03 09:42",
+            "查看",
+            "编辑",
+            "资源配置",
+            "⋮"
+          ],
+          "search": "乡村综合服务站STATION-SIM-002乡村综合服务中心演示站点演示乡村示范区王运营137****31683 个节点模拟设备 1 组模拟设备正常运营2026-09-03 09:42查看编辑资源配置⋮",
+          "disabled": false,
+          "busy": false
+        }
+      ]
+    ],
+    "initial": {
+      "f0": "",
+      "f1": "全部类型",
+      "f2": "全部状态",
+      "f3": "全部区域",
+      "f4": "全部资源状态",
+      "f5": false
+    },
+    "stats": [
+      {
+        "label": "全部配送站",
+        "initial": 2
+      },
+      {
+        "label": "已启用",
+        "initial": 2
+      },
+      {
+        "label": "关联收货节点",
+        "initial": 6
+      },
+      {
+        "label": "关联设备",
+        "initial": 1
+      }
+    ]
+  },
+  "nodes": {
+    "id": "nodes",
+    "theme": "15a4c80c2f",
+    "bodyClass": "",
+    "fields": [
+      {
+        "key": "f0",
+        "label": "搜索收货节点",
+        "type": "text",
+        "options": [],
+        "filter": true,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f1",
+        "label": "所属配送站全部配送站学校配送服务站乡村综合服务站",
+        "type": "select",
+        "options": ["全部配送站", "学校配送服务站", "乡村综合服务站"],
+        "filter": true,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f2",
+        "label": "节点类型全部类型实地演示",
+        "type": "select",
+        "options": ["全部类型", "实地", "演示"],
+        "filter": true,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f3",
+        "label": "节点状态全部状态已启用维护中待检查",
+        "type": "select",
+        "options": ["全部状态", "已启用", "维护中", "待检查"],
+        "filter": true,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f4",
+        "label": "配置状态全部配置状态配置完整坐标待核验",
+        "type": "select",
+        "options": ["全部配置状态", "配置完整", "坐标待核验"],
+        "filter": true,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f5",
+        "label": "共 6 条记录10 条/页‹1›",
+        "type": "select",
+        "options": ["10 条/页"],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      }
+    ],
+    "tables": [
+      [
+        {
+          "id": "NODE-001",
+          "variant": 0,
+          "values": [
+            "宿舍区智能收货点",
+            "NODE-001",
+            "学生宿舍东侧空旷区",
+            "实地",
+            "学校配送服务站",
+            "30.274182，120.155316",
+            "TAG-001",
+            "3m × 3m",
+            "受控投放区",
+            "已启用",
+            "配置完整",
+            "查看",
+            "编辑",
+            "配置核验",
+            "⋮"
+          ],
+          "search": "宿舍区智能收货点NODE-001学生宿舍东侧空旷区实地学校配送服务站30.274182，120.155316TAG-0013m × 3m受控投放区已启用配置完整查看编辑配置核验⋮",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "NODE-002",
+          "variant": 1,
+          "values": [
+            "教学区智能收货点",
+            "NODE-002",
+            "教学楼北侧指定区域",
+            "实地",
+            "学校配送服务站",
+            "30.275028，120.158642",
+            "TAG-002",
+            "3m × 3m",
+            "受控投放区",
+            "已启用",
+            "配置完整",
+            "查看",
+            "编辑",
+            "配置核验",
+            "⋮"
+          ],
+          "search": "教学区智能收货点NODE-002教学楼北侧指定区域实地学校配送服务站30.275028，120.158642TAG-0023m × 3m受控投放区已启用配置完整查看编辑配置核验⋮",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "NODE-003",
+          "variant": 2,
+          "values": [
+            "生活区智能收货点",
+            "NODE-003",
+            "生活服务中心西侧",
+            "实地",
+            "学校配送服务站",
+            "30.272915，120.153284",
+            "TAG-003",
+            "4m × 4m",
+            "受控投放区",
+            "维护中",
+            "坐标待核验",
+            "查看",
+            "完成维护",
+            "⋮"
+          ],
+          "search": "生活区智能收货点NODE-003生活服务中心西侧实地学校配送服务站30.272915，120.153284TAG-0034m × 4m受控投放区维护中坐标待核验查看完成维护⋮",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "NODE-SIM-004",
+          "variant": 3,
+          "values": [
+            "村委智能收货点",
+            "NODE-SIM-004",
+            "村委会服务大厅南侧",
+            "演示",
+            "乡村综合服务站",
+            "模拟坐标",
+            "TAG-SIM-004",
+            "3m × 3m",
+            "受控投放区",
+            "已启用",
+            "配置完整",
+            "查看",
+            "编辑",
+            "配置核验",
+            "⋮"
+          ],
+          "search": "村委智能收货点NODE-SIM-004村委会服务大厅南侧演示乡村综合服务站模拟坐标TAG-SIM-0043m × 3m受控投放区已启用配置完整查看编辑配置核验⋮",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "NODE-SIM-005",
+          "variant": 4,
+          "values": [
+            "卫生站收货点",
+            "NODE-SIM-005",
+            "乡村卫生站旁",
+            "演示",
+            "乡村综合服务站",
+            "模拟坐标",
+            "TAG-SIM-005",
+            "3m × 3m",
+            "受控投放区",
+            "已启用",
+            "配置完整",
+            "查看",
+            "编辑",
+            "配置核验",
+            "⋮"
+          ],
+          "search": "卫生站收货点NODE-SIM-005乡村卫生站旁演示乡村综合服务站模拟坐标TAG-SIM-0053m × 3m受控投放区已启用配置完整查看编辑配置核验⋮",
+          "disabled": false,
+          "busy": false
+        }
+      ]
+    ],
+    "initial": {
+      "f0": "",
+      "f1": "全部配送站",
+      "f2": "全部类型",
+      "f3": "全部状态",
+      "f4": "全部配置状态",
+      "f5": "10 条/页"
+    },
+    "stats": [
+      {
+        "label": "全部节点",
+        "initial": 6
+      },
+      {
+        "label": "已启用",
+        "initial": 5
+      },
+      {
+        "label": "维护中",
+        "initial": 1
+      },
+      {
+        "label": "AprilTag 已配置",
+        "initial": 6
+      }
+    ]
+  },
+  "node-inspection": {
+    "id": "node-inspection",
+    "theme": "15a4c80c2f",
+    "bodyClass": "",
+    "fields": [
+      {
+        "key": "f0",
+        "label": "协同人员李运营 | OP-0001",
+        "type": "select",
+        "options": ["李运营 | OP-0001"],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f1",
+        "label": "检查日期",
+        "type": "date",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "radio-check-method",
+        "label": "现场检查",
+        "type": "radio",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "radio-check-method",
+        "label": "演示验证",
+        "type": "radio",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "radio-conclusion",
+        "label": "检查通过并启用节点",
+        "type": "radio",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "radio-conclusion",
+        "label": "检查通过但暂不启用",
+        "type": "radio",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "radio-conclusion",
+        "label": "检查不通过，需要整改",
+        "type": "radio",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f7",
+        "label": "节点周边无高压线等明显危险",
+        "type": "checkbox",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f8",
+        "label": "投放区域内无人员、车辆和动物停留",
+        "type": "checkbox",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f9",
+        "label": "现场具备安全隔离和警示条件",
+        "type": "checkbox",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f10",
+        "label": "异常情况下可以停止投件流程",
+        "type": "checkbox",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f11",
+        "label": "投件失败后禁止自动重复释放",
+        "type": "checkbox",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f12",
+        "label": "未识别正确AprilTag时禁止进入投件阶段",
+        "type": "checkbox",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f13",
+        "label": "请填写现场环境、风险情况和检查结论……",
+        "type": "textarea",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 500
+      },
+      {
+        "key": "f14",
+        "label": "我已核对节点位置、AprilTag、投放区域与现场安全条件，并确认检查记录。",
+        "type": "checkbox",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      }
+    ],
+    "tables": [],
+    "initial": {
+      "f0": "李运营 | OP-0001",
+      "f1": "2026-09-06",
+      "radio-check-method": "演示验证",
+      "radio-conclusion": "",
+      "f7": false,
+      "f8": false,
+      "f9": false,
+      "f10": true,
+      "f11": true,
+      "f12": true,
+      "f13": "",
+      "f14": false
+    },
+    "stats": []
+  },
+  "missions": {
+    "id": "missions",
+    "theme": "781317a3a3",
+    "bodyClass": "",
+    "fields": [
+      {
+        "key": "f0",
+        "label": "搜索 Mission ID、订单号或操作人",
+        "type": "search",
+        "options": [],
+        "filter": true,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f1",
+        "label": "Mission 状态全部状态",
+        "type": "select",
+        "options": ["全部状态"],
+        "filter": true,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f2",
+        "label": "关联无人机全部无人机",
+        "type": "select",
+        "options": ["全部无人机"],
+        "filter": true,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f3",
+        "label": "所属配送站全部配送站",
+        "type": "select",
+        "options": ["全部配送站"],
+        "filter": true,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f4",
+        "label": "关联 Agent全部 Agent",
+        "type": "select",
+        "options": ["全部 Agent"],
+        "filter": true,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f5",
+        "label": "创建人全部创建人",
+        "type": "select",
+        "options": ["全部创建人"],
+        "filter": true,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f6",
+        "label": "开始日期",
+        "type": "text",
+        "options": [],
+        "filter": true,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f7",
+        "label": "结束日期",
+        "type": "text",
+        "options": [],
+        "filter": true,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f8",
+        "label": "任务结果全部结果",
+        "type": "select",
+        "options": ["全部结果"],
+        "filter": true,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      }
+    ],
+    "tables": [
+      [
+        {
+          "id": "MIS-20260903-008",
+          "variant": 0,
+          "values": [
+            "MIS-20260903-008",
+            "48%",
+            "CYXD202609030008",
+            "文件资料",
+            "学校配送服务站",
+            "→",
+            "NODE-001 宿舍区智能收货点",
+            "UAV-01",
+            "AGENT-01",
+            "正在前往收货节点",
+            "48%",
+            "执行中",
+            "李运营",
+            "2026-09-03 10:18:33",
+            "2026-09-03 10:28:33",
+            "查看",
+            "事件记录",
+            "查看监控"
+          ],
+          "search": "MIS-20260903-00848%CYXD202609030008文件资料学校配送服务站→NODE-001 宿舍区智能收货点UAV-01AGENT-01正在前往收货节点48%执行中李运营2026-09-03 10:18:332026-09-03 10:28:33查看事件记录查看监控",
+          "disabled": false,
+          "busy": true
+        },
+        {
+          "id": "MIS-20260903-007",
+          "variant": 1,
+          "values": [
+            "MIS-20260903-007",
+            "100%",
+            "CYXD202609030007",
+            "生活物资",
+            "学校配送服务站",
+            "→",
+            "NODE-002 教学区智能收货点",
+            "UAV-01",
+            "AGENT-01",
+            "返航完成",
+            "100%",
+            "已完成",
+            "李运营",
+            "2026-09-03 09:36:12",
+            "2026-09-03 09:58:21",
+            "查看",
+            "事件记录",
+            "配送凭证"
+          ],
+          "search": "MIS-20260903-007100%CYXD202609030007生活物资学校配送服务站→NODE-002 教学区智能收货点UAV-01AGENT-01返航完成100%已完成李运营2026-09-03 09:36:122026-09-03 09:58:21查看事件记录配送凭证",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "MIS-20260903-006",
+          "variant": 2,
+          "values": [
+            "MIS-20260903-006",
+            "62%",
+            "CYXD202609030006",
+            "文件资料",
+            "学校配送服务站",
+            "→",
+            "NODE-003 生活区智能收货点",
+            "UAV-01",
+            "AGENT-01",
+            "任务结束",
+            "62%",
+            "异常",
+            "视觉识别超时",
+            "李运营",
+            "2026-09-03 09:10:25",
+            "2026-09-03 09:32:46",
+            "查看",
+            "事件记录",
+            "查看异常"
+          ],
+          "search": "MIS-20260903-00662%CYXD202609030006文件资料学校配送服务站→NODE-003 生活区智能收货点UAV-01AGENT-01任务结束62%异常视觉识别超时李运营2026-09-03 09:10:252026-09-03 09:32:46查看事件记录查看异常",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "MIS-20260903-005",
+          "variant": 3,
+          "values": [
+            "MIS-20260903-005",
+            "35%",
+            "CYXD202609030005",
+            "生活物资",
+            "学校配送服务站",
+            "→",
+            "NODE-001 宿舍区智能收货点",
+            "UAV-01",
+            "AGENT-01",
+            "任务已中止",
+            "35%",
+            "已中止",
+            "现场环境异常",
+            "李运营",
+            "2026-09-03 08:42:10",
+            "2026-09-03 09:05:17",
+            "查看",
+            "事件记录"
+          ],
+          "search": "MIS-20260903-00535%CYXD202609030005生活物资学校配送服务站→NODE-001 宿舍区智能收货点UAV-01AGENT-01任务已中止35%已中止现场环境异常李运营2026-09-03 08:42:102026-09-03 09:05:17查看事件记录",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "MIS-SIM-20260902-004",
+          "variant": 4,
+          "values": [
+            "MIS-SIM-20260902-004",
+            "模拟",
+            "100%",
+            "SIM-ORDER-004",
+            "生活物资",
+            "乡村综合服务站",
+            "→",
+            "NODE-SIM-004 村委智能收货点",
+            "UAV-SIM-02",
+            "AGENT-SIM-02",
+            "返航完成",
+            "100%",
+            "已完成",
+            "王运营",
+            "2026-09-02 16:20:12",
+            "2026-09-02 16:52:38",
+            "查看",
+            "事件记录",
+            "配送凭证"
+          ],
+          "search": "MIS-SIM-20260902-004模拟100%SIM-ORDER-004生活物资乡村综合服务站→NODE-SIM-004 村委智能收货点UAV-SIM-02AGENT-SIM-02返航完成100%已完成王运营2026-09-02 16:20:122026-09-02 16:52:38查看事件记录配送凭证",
+          "disabled": false,
+          "busy": false
+        }
+      ],
+      [
+        {
+          "id": "MIS-20260903-006",
+          "variant": 0,
+          "values": ["MIS-20260903-006", "视觉识别超时", "NODE-003", "09:32", "已结束"],
+          "search": "MIS-20260903-006视觉识别超时NODE-00309:32已结束",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "MIS-20260902-003",
+          "variant": 1,
+          "values": ["MIS-20260902-003", "Agent 心跳超时", "AGENT-01", "昨日 15:26", "已恢复"],
+          "search": "MIS-20260902-003Agent 心跳超时AGENT-01昨日 15:26已恢复",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "MIS-20260901-012",
+          "variant": 2,
+          "values": ["MIS-20260901-012", "投件确认超时", "NODE-002", "09-01 17:10", "已关闭"],
+          "search": "MIS-20260901-012投件确认超时NODE-00209-01 17:10已关闭",
+          "disabled": false,
+          "busy": false
+        }
+      ]
+    ],
+    "initial": {
+      "f0": "",
+      "f1": "全部状态",
+      "f2": "全部无人机",
+      "f3": "全部配送站",
+      "f4": "全部 Agent",
+      "f5": "全部创建人",
+      "f6": "",
+      "f7": "",
+      "f8": "全部结果"
+    },
+    "stats": []
+  },
+  "logs": {
+    "id": "logs",
+    "theme": "bb273944de",
+    "bodyClass": "",
+    "fields": [
+      {
+        "key": "f0",
+        "label": "搜索操作内容、对象编号或操作人",
+        "type": "text",
+        "options": [],
+        "filter": true,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f1",
+        "label": "日志类型：全部类型",
+        "type": "select",
+        "options": ["全部类型", "实机", "模拟"],
+        "filter": true,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f2",
+        "label": "日志级别：全部级别",
+        "type": "select",
+        "options": ["全部级别", "在线", "离线", "正常", "已停用", "待审核", "已通过", "已拒绝"],
+        "filter": true,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f3",
+        "label": "业务模块：全部模块",
+        "type": "select",
+        "options": ["全部模块", "在线", "离线", "正常", "已停用", "待审核", "已通过", "已拒绝"],
+        "filter": true,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f4",
+        "label": "操作人：全部操作人",
+        "type": "select",
+        "options": ["全部操作人", "在线", "离线", "正常", "已停用", "待审核", "已通过", "已拒绝"],
+        "filter": true,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f5",
+        "label": "结果：全部结果",
+        "type": "select",
+        "options": ["全部结果", "在线", "离线", "正常", "已停用", "待审核", "已通过", "已拒绝"],
+        "filter": true,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f6",
+        "label": "输入来源 IP",
+        "type": "text",
+        "options": [],
+        "filter": true,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f7",
+        "label": "开始时间",
+        "type": "text",
+        "options": [],
+        "filter": true,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f8",
+        "label": "结束时间",
+        "type": "text",
+        "options": [],
+        "filter": true,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      }
+    ],
+    "tables": [
+      [
+        {
+          "id": "MIS-20260903-008",
+          "variant": 0,
+          "values": [
+            "2026-09-03 10:25:36",
+            "信息",
+            "Mission 事件",
+            "Mission 管理",
+            "MIS-20260903-008 状态更新为正在前往收货节点",
+            "MIS-20260903-008",
+            "系统服务",
+            "10.10.1.15",
+            "成功",
+            "详情"
+          ],
+          "search": "2026-09-03 10:25:36信息Mission 事件Mission 管理MIS-20260903-008 状态更新为正在前往收货节点MIS-20260903-008系统服务10.10.1.15成功详情",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "UAV-01",
+          "variant": 1,
+          "values": [
+            "2026-09-03 10:24:18",
+            "警告",
+            "设备事件",
+            "无人机设备",
+            "UAV-01 电量低于任务安全预警值，当前电量 28%",
+            "UAV-01",
+            "AGENT-01",
+            "10.10.1.21",
+            "系统自动",
+            "详情",
+            "关联记录"
+          ],
+          "search": "2026-09-03 10:24:18警告设备事件无人机设备UAV-01 电量低于任务安全预警值，当前电量 28%UAV-01AGENT-0110.10.1.21系统自动详情关联记录",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "MIS-20260903-008",
+          "variant": 2,
+          "values": [
+            "2026-09-03 10:18:33",
+            "信息",
+            "操作日志",
+            "Mission 管理",
+            "调度运营创建 Mission MIS-20260903-008",
+            "MIS-20260903-008",
+            "李运营",
+            "10.10.2.23",
+            "成功",
+            "详情"
+          ],
+          "search": "2026-09-03 10:18:33信息操作日志Mission 管理调度运营创建 Mission MIS-20260903-008MIS-20260903-008李运营10.10.2.23成功详情",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "APP-20260903-001",
+          "variant": 3,
+          "values": [
+            "2026-09-03 10:12:05",
+            "高风险",
+            "权限变更",
+            "用户与角色",
+            "审核通过调度运营注册申请，并分配所属站点权限",
+            "APP-20260903-001",
+            "系统管理员",
+            "10.10.1.8",
+            "成功",
+            "详情",
+            "关联记录"
+          ],
+          "search": "2026-09-03 10:12:05高风险权限变更用户与角色审核通过调度运营注册申请，并分配所属站点权限APP-20260903-001系统管理员10.10.1.8成功详情关联记录",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "OP-0003",
+          "variant": 4,
+          "values": [
+            "2026-09-03 10:05:47",
+            "错误",
+            "登录审计",
+            "身份认证",
+            "账号 OP-0003 连续登录失败，账号临时锁定",
+            "OP-0003",
+            "系统服务",
+            "10.10.2.56",
+            "失败",
+            "详情",
+            "关联记录"
+          ],
+          "search": "2026-09-03 10:05:47错误登录审计身份认证账号 OP-0003 连续登录失败，账号临时锁定OP-0003系统服务10.10.2.56失败详情关联记录",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "MIS-20260903-007",
+          "variant": 5,
+          "values": [
+            "2026-09-03 09:58:21",
+            "信息",
+            "Mission 事件",
+            "Mission 管理",
+            "MIS-20260903-007 完成返航，任务结束",
+            "MIS-20260903-007",
+            "AGENT-01",
+            "10.10.1.21",
+            "成功",
+            "详情"
+          ],
+          "search": "2026-09-03 09:58:21信息Mission 事件Mission 管理MIS-20260903-007 完成返航，任务结束MIS-20260903-007AGENT-0110.10.1.21成功详情",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "OP-0001",
+          "variant": 6,
+          "values": [
+            "2026-09-03 09:45:03",
+            "信息",
+            "账号事件",
+            "调度运营管理",
+            "调度运营账号 OP-0001 登录运营端",
+            "OP-0001",
+            "李运营",
+            "10.10.2.23",
+            "成功",
+            "详情"
+          ],
+          "search": "2026-09-03 09:45:03信息账号事件调度运营管理调度运营账号 OP-0001 登录运营端OP-0001李运营10.10.2.23成功详情",
+          "disabled": false,
+          "busy": false
+        }
+      ]
+    ],
+    "initial": {
+      "f0": "",
+      "f1": "全部类型",
+      "f2": "全部级别",
+      "f3": "全部模块",
+      "f4": "全部操作人",
+      "f5": "全部结果",
+      "f6": "",
+      "f7": "",
+      "f8": ""
+    },
+    "stats": [
+      {
+        "label": "今日日志",
+        "initial": 126
+      },
+      {
+        "label": "登录审计",
+        "initial": 32
+      },
+      {
+        "label": "权限变更",
+        "initial": 12
+      },
+      {
+        "label": "异常告警",
+        "initial": 5
+      },
+      {
+        "label": "设备事件",
+        "initial": 28
+      }
+    ]
+  },
+  "settings-basic": {
+    "id": "settings-basic",
+    "theme": "4b36146972",
+    "bodyClass": "main-page basic-page",
+    "fields": [
+      {
+        "key": "f0",
+        "label": "云翼乡递",
+        "type": "text",
+        "options": [],
+        "filter": false,
+        "required": true,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f1",
+        "label": "云翼乡递",
+        "type": "text",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f2",
+        "label": "面向乡村末端物流的无人机智能配送平台",
+        "type": "text",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f3",
+        "label": "400-XXX-XXXX",
+        "type": "text",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f4",
+        "label": "08:00—18:00",
+        "type": "text",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f5",
+        "label": "v0.1.0",
+        "type": "text",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": true,
+        "maxLength": 200
+      },
+      {
+        "key": "f6",
+        "label": "yxsd-logo.svg",
+        "type": "text",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f7",
+        "label": "用户配送服务",
+        "type": "text",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f8",
+        "label": "调度运营中心",
+        "type": "text",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f9",
+        "label": "系统管理后台",
+        "type": "text",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f10",
+        "label": "管理专用通道",
+        "type": "text",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f11",
+        "label": "公告状态",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f12",
+        "label": "无人机配送服务正常运行",
+        "type": "text",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f13",
+        "label": "公告内容当前学校配送服务站可正常接收配送订单，请选择已启用的固定收货节点。",
+        "type": "textarea",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f14",
+        "label": "2026-09-03 08:00",
+        "type": "text",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f15",
+        "label": "2026-09-03 18:00",
+        "type": "text",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f16",
+        "label": "用户端首页",
+        "type": "checkbox",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f17",
+        "label": "用户个人中心",
+        "type": "checkbox",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f18",
+        "label": "调度运营首页",
+        "type": "checkbox",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f19",
+        "label": "管理员端",
+        "type": "checkbox",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      }
+    ],
+    "tables": [],
+    "initial": {
+      "f0": "云翼乡递",
+      "f1": "云翼乡递",
+      "f2": "面向乡村末端物流的无人机智能配送平台",
+      "f3": "400-XXX-XXXX",
+      "f4": "08:00—18:00",
+      "f5": "v0.1.0",
+      "f6": "yxsd-logo.svg",
+      "f7": "用户配送服务",
+      "f8": "调度运营中心",
+      "f9": "系统管理后台",
+      "f10": "管理专用通道",
+      "f11": true,
+      "f12": "无人机配送服务正常运行",
+      "f13": "当前学校配送服务站可正常接收配送订单，请选择已启用的固定收货节点。",
+      "f14": "2026-09-03 08:00",
+      "f15": "2026-09-03 18:00",
+      "f16": true,
+      "f17": true,
+      "f18": true,
+      "f19": false
+    },
+    "stats": []
+  },
+  "settings-delivery": {
+    "id": "settings-delivery",
+    "theme": "17949b2f8c",
+    "bodyClass": "delivery base",
+    "fields": [
+      {
+        "key": "f0",
+        "label": "平台默认最大包裹重量",
+        "type": "text",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f1",
+        "label": "默认最大包裹数量",
+        "type": "text",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f2",
+        "label": "生活用品",
+        "type": "checkbox",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f3",
+        "label": "文件资料",
+        "type": "checkbox",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f4",
+        "label": "小型农产品",
+        "type": "checkbox",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f5",
+        "label": "医疗应急小件",
+        "type": "checkbox",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f6",
+        "label": "其他审核通过的轻小件",
+        "type": "checkbox",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      }
+    ],
+    "tables": [],
+    "initial": {
+      "f0": "3",
+      "f1": "1",
+      "f2": true,
+      "f3": true,
+      "f4": true,
+      "f5": true,
+      "f6": true
+    },
+    "stats": []
+  },
+  "settings-notifications": {
+    "id": "settings-notifications",
+    "theme": "4b36146972",
+    "bodyClass": "main-page notify-page",
+    "fields": [
+      {
+        "key": "f0",
+        "label": "站内通知",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f1",
+        "label": "短信通知",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f2",
+        "label": "浏览器通知",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f3",
+        "label": "订单提交成功站内通知",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f4",
+        "label": "订单已确认站内通知",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f5",
+        "label": "无人机开始配送站内通知",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f6",
+        "label": "接近收货节点站内通知",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f7",
+        "label": "投件完成站内通知",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f8",
+        "label": "配送任务完成站内通知",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f9",
+        "label": "订单异常或延迟站内通知",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f10",
+        "label": "取消申请结果站内通知",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f11",
+        "label": "服务公告站内通知",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f12",
+        "label": "账号安全提醒站内通知",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f13",
+        "label": "订单提交成功短信通知",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f14",
+        "label": "订单已确认短信通知",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f15",
+        "label": "无人机开始配送短信通知",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f16",
+        "label": "接近收货节点短信通知",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f17",
+        "label": "投件完成短信通知",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f18",
+        "label": "配送任务完成短信通知",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f19",
+        "label": "订单异常或延迟短信通知",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f20",
+        "label": "取消申请结果短信通知",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f21",
+        "label": "服务公告短信通知",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f22",
+        "label": "账号安全提醒短信通知",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f23",
+        "label": "用户可关闭订单提交成功",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f24",
+        "label": "用户可关闭订单已确认",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f25",
+        "label": "用户可关闭无人机开始配送",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f26",
+        "label": "用户可关闭接近收货节点",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f27",
+        "label": "用户可关闭投件完成",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f28",
+        "label": "用户可关闭配送任务完成",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f29",
+        "label": "用户可关闭订单异常或延迟",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f30",
+        "label": "用户可关闭取消申请结果",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f31",
+        "label": "用户可关闭服务公告",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f32",
+        "label": "新的待调度订单站内通知",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f33",
+        "label": "订单长时间未处理站内通知",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f34",
+        "label": "Mission创建成功站内通知",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f35",
+        "label": "Mission状态变化站内通知",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f36",
+        "label": "任务进入目标区域站内通知",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f37",
+        "label": "AprilTag识别异常站内通知",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f38",
+        "label": "无人机低电量站内通知",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f39",
+        "label": "Agent心跳超时站内通知",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f40",
+        "label": "机载画面异常站内通知",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f41",
+        "label": "Mission异常中止站内通知",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f42",
+        "label": "新的待调度订单声音提醒",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f43",
+        "label": "订单长时间未处理声音提醒",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f44",
+        "label": "Mission创建成功声音提醒",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f45",
+        "label": "Mission状态变化声音提醒",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f46",
+        "label": "任务进入目标区域声音提醒",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f47",
+        "label": "AprilTag识别异常声音提醒",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f48",
+        "label": "无人机低电量声音提醒",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f49",
+        "label": "Agent心跳超时声音提醒",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f50",
+        "label": "机载画面异常声音提醒",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f51",
+        "label": "Mission异常中止声音提醒",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f52",
+        "label": "新的待调度订单短信通知",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f53",
+        "label": "订单长时间未处理短信通知",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f54",
+        "label": "Mission创建成功短信通知",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f55",
+        "label": "Mission状态变化短信通知",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f56",
+        "label": "任务进入目标区域短信通知",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f57",
+        "label": "AprilTag识别异常短信通知",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f58",
+        "label": "无人机低电量短信通知",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f59",
+        "label": "Agent心跳超时短信通知",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f60",
+        "label": "机载画面异常短信通知",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f61",
+        "label": "Mission异常中止短信通知",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f62",
+        "label": "新的调度运营注册申请站内通知",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f63",
+        "label": "管理员登录失败站内通知",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f64",
+        "label": "账号连续登录失败站内通知",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f65",
+        "label": "角色权限发生变更站内通知",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f66",
+        "label": "无人机设备离线站内通知",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f67",
+        "label": "Agent心跳超时站内通知",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f68",
+        "label": "系统配置发生变更站内通知",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f69",
+        "label": "日志导出完成站内通知",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f70",
+        "label": "日志存储空间预警站内通知",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f71",
+        "label": "系统服务异常站内通知",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f72",
+        "label": "新的调度运营注册申请短信通知",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f73",
+        "label": "管理员登录失败短信通知",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f74",
+        "label": "账号连续登录失败短信通知",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f75",
+        "label": "角色权限发生变更短信通知",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f76",
+        "label": "无人机设备离线短信通知",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f77",
+        "label": "Agent心跳超时短信通知",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f78",
+        "label": "系统配置发生变更短信通知",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f79",
+        "label": "日志导出完成短信通知",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f80",
+        "label": "日志存储空间预警短信通知",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f81",
+        "label": "系统服务异常短信通知",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f82",
+        "label": "免打扰",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f83",
+        "label": "配置数值 90天",
+        "type": "text",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f84",
+        "label": "配置数值 180天",
+        "type": "text",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f85",
+        "label": "配置数值 365天",
+        "type": "text",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f86",
+        "label": "清除已读通知",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f87",
+        "label": "清除未处理异常通知",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f88",
+        "label": "写入系统日志",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f89",
+        "label": "测试内容",
+        "type": "textarea",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      }
+    ],
+    "tables": [
+      [
+        {
+          "id": "settings-notifications-t0-r0",
+          "variant": 0,
+          "values": ["订单提交成功", "普通"],
+          "search": "订单提交成功普通",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "settings-notifications-t0-r1",
+          "variant": 1,
+          "values": ["订单已确认", "重要"],
+          "search": "订单已确认重要",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "settings-notifications-t0-r2",
+          "variant": 2,
+          "values": ["无人机开始配送", "重要"],
+          "search": "无人机开始配送重要",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "settings-notifications-t0-r3",
+          "variant": 3,
+          "values": ["接近收货节点", "普通"],
+          "search": "接近收货节点普通",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "settings-notifications-t0-r4",
+          "variant": 4,
+          "values": ["投件完成", "普通"],
+          "search": "投件完成普通",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "settings-notifications-t0-r5",
+          "variant": 5,
+          "values": ["配送任务完成", "普通"],
+          "search": "配送任务完成普通",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "settings-notifications-t0-r6",
+          "variant": 6,
+          "values": ["订单异常或延迟", "重要"],
+          "search": "订单异常或延迟重要",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "settings-notifications-t0-r7",
+          "variant": 7,
+          "values": ["取消申请结果", "普通"],
+          "search": "取消申请结果普通",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "settings-notifications-t0-r8",
+          "variant": 8,
+          "values": ["服务公告", "普通"],
+          "search": "服务公告普通",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "settings-notifications-t0-r9",
+          "variant": 9,
+          "values": ["账号安全提醒", "重要", "用户不可关闭"],
+          "search": "账号安全提醒重要用户不可关闭",
+          "disabled": false,
+          "busy": false
+        }
+      ],
+      [
+        {
+          "id": "settings-notifications-t1-r0",
+          "variant": 0,
+          "values": ["新的待调度订单", "普通"],
+          "search": "新的待调度订单普通",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "settings-notifications-t1-r1",
+          "variant": 1,
+          "values": ["订单长时间未处理", "重要"],
+          "search": "订单长时间未处理重要",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "settings-notifications-t1-r2",
+          "variant": 2,
+          "values": ["Mission创建成功", "普通"],
+          "search": "Mission创建成功普通",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "settings-notifications-t1-r3",
+          "variant": 3,
+          "values": ["Mission状态变化", "普通"],
+          "search": "Mission状态变化普通",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "settings-notifications-t1-r4",
+          "variant": 4,
+          "values": ["任务进入目标区域", "普通"],
+          "search": "任务进入目标区域普通",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "settings-notifications-t1-r5",
+          "variant": 5,
+          "values": ["AprilTag识别异常", "重要"],
+          "search": "AprilTag识别异常重要",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "settings-notifications-t1-r6",
+          "variant": 6,
+          "values": ["无人机低电量", "高优先级"],
+          "search": "无人机低电量高优先级",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "settings-notifications-t1-r7",
+          "variant": 7,
+          "values": ["Agent心跳超时", "高优先级"],
+          "search": "Agent心跳超时高优先级",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "settings-notifications-t1-r8",
+          "variant": 8,
+          "values": ["机载画面异常", "重要"],
+          "search": "机载画面异常重要",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "settings-notifications-t1-r9",
+          "variant": 9,
+          "values": ["Mission异常中止", "高优先级"],
+          "search": "Mission异常中止高优先级",
+          "disabled": false,
+          "busy": false
+        }
+      ],
+      [
+        {
+          "id": "settings-notifications-t2-r0",
+          "variant": 0,
+          "values": ["新的调度运营注册申请", "普通"],
+          "search": "新的调度运营注册申请普通",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "settings-notifications-t2-r1",
+          "variant": 1,
+          "values": ["管理员登录失败", "高优先级"],
+          "search": "管理员登录失败高优先级",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "settings-notifications-t2-r2",
+          "variant": 2,
+          "values": ["账号连续登录失败", "高优先级"],
+          "search": "账号连续登录失败高优先级",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "settings-notifications-t2-r3",
+          "variant": 3,
+          "values": ["角色权限发生变更", "重要"],
+          "search": "角色权限发生变更重要",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "settings-notifications-t2-r4",
+          "variant": 4,
+          "values": ["无人机设备离线", "重要"],
+          "search": "无人机设备离线重要",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "settings-notifications-t2-r5",
+          "variant": 5,
+          "values": ["Agent心跳超时", "高优先级"],
+          "search": "Agent心跳超时高优先级",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "settings-notifications-t2-r6",
+          "variant": 6,
+          "values": ["系统配置发生变更", "重要"],
+          "search": "系统配置发生变更重要",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "settings-notifications-t2-r7",
+          "variant": 7,
+          "values": ["日志导出完成", "普通"],
+          "search": "日志导出完成普通",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "settings-notifications-t2-r8",
+          "variant": 8,
+          "values": ["日志存储空间预警", "重要"],
+          "search": "日志存储空间预警重要",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "settings-notifications-t2-r9",
+          "variant": 9,
+          "values": ["系统服务异常", "高优先级"],
+          "search": "系统服务异常高优先级",
+          "disabled": false,
+          "busy": false
+        }
+      ],
+      [
+        {
+          "id": "settings-notifications-t3-r0",
+          "variant": 0,
+          "values": ["普通通知", "站内通知", "订单创建、配置保存、任务完成"],
+          "search": "普通通知站内通知订单创建、配置保存、任务完成",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "settings-notifications-t3-r1",
+          "variant": 1,
+          "values": ["重要通知", "站内通知 + 可选短信", "订单超时、设备待检查、Agent断联异常"],
+          "search": "重要通知站内通知 + 可选短信订单超时、设备待检查、Agent断联异常",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "settings-notifications-t3-r2",
+          "variant": 2,
+          "values": ["高优先级通知", "站内通知 + 声音 + 短信", "低电量、通信中断、安全登录异常"],
+          "search": "高优先级通知站内通知 + 声音 + 短信低电量、通信中断、安全登录异常",
+          "disabled": false,
+          "busy": false
+        }
+      ],
+      [
+        {
+          "id": "settings-notifications-t4-r0",
+          "variant": 0,
+          "values": ["待调度订单超过10分钟", "10分钟", "再次提醒运营人员", "站内通知"],
+          "search": "待调度订单超过10分钟10分钟再次提醒运营人员站内通知",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "settings-notifications-t4-r1",
+          "variant": 1,
+          "values": ["高优先级异常5分钟未查看", "5分钟", "再次提醒运营人员", "站内+声音"],
+          "search": "高优先级异常5分钟未查看5分钟再次提醒运营人员站内+声音",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "settings-notifications-t4-r2",
+          "variant": 2,
+          "values": ["高优先级异常10分钟未处理", "10分钟", "升级通知管理员", "站内+短信+声音"],
+          "search": "高优先级异常10分钟未处理10分钟升级通知管理员站内+短信+声音",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "settings-notifications-t4-r3",
+          "variant": 3,
+          "values": ["Agent离线持续30秒", "30秒", "发送重要通知", "站内+短信"],
+          "search": "Agent离线持续30秒30秒发送重要通知站内+短信",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "settings-notifications-t4-r4",
+          "variant": 4,
+          "values": ["Agent离线持续2分钟", "2分钟", "升级为高优先级", "站内+短信+声音"],
+          "search": "Agent离线持续2分钟2分钟升级为高优先级站内+短信+声音",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "settings-notifications-t4-r5",
+          "variant": 5,
+          "values": ["管理员登录失败5次", "立即", "立即发送安全告警", "站内+短信+声音"],
+          "search": "管理员登录失败5次立即立即发送安全告警站内+短信+声音",
+          "disabled": false,
+          "busy": false
+        }
+      ],
+      [
+        {
+          "id": "settings-notifications-t5-r0",
+          "variant": 0,
+          "values": ["普通用户订单确认通知", "站内 + 短信", "2026-09-05 18:32", "已启用", "编辑模板"],
+          "search": "普通用户订单确认通知站内 + 短信2026-09-05 18:32已启用编辑模板",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "settings-notifications-t5-r1",
+          "variant": 1,
+          "values": ["普通用户配送完成通知", "站内 + 短信", "2026-09-05 18:15", "已启用", "编辑模板"],
+          "search": "普通用户配送完成通知站内 + 短信2026-09-05 18:15已启用编辑模板",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "settings-notifications-t5-r2",
+          "variant": 2,
+          "values": ["运营端低电量告警", "站内 + 声音 + 短信", "2026-09-05 17:48", "已启用", "编辑模板"],
+          "search": "运营端低电量告警站内 + 声音 + 短信2026-09-05 17:48已启用编辑模板",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "settings-notifications-t5-r3",
+          "variant": 3,
+          "values": ["运营端Agent离线告警", "站内 + 声音 + 短信", "2026-09-05 17:40", "已启用", "编辑模板"],
+          "search": "运营端Agent离线告警站内 + 声音 + 短信2026-09-05 17:40已启用编辑模板",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "settings-notifications-t5-r4",
+          "variant": 4,
+          "values": ["管理员登录安全告警", "站内 + 短信", "2026-09-05 17:25", "已启用", "编辑模板"],
+          "search": "管理员登录安全告警站内 + 短信2026-09-05 17:25已启用编辑模板",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "settings-notifications-t5-r5",
+          "variant": 5,
+          "values": ["运营注册审核结果", "站内 + 短信", "2026-09-05 17:10", "已启用", "编辑模板"],
+          "search": "运营注册审核结果站内 + 短信2026-09-05 17:10已启用编辑模板",
+          "disabled": false,
+          "busy": false
+        }
+      ]
+    ],
+    "initial": {
+      "f0": true,
+      "f1": true,
+      "f2": false,
+      "f3": true,
+      "f4": true,
+      "f5": true,
+      "f6": true,
+      "f7": true,
+      "f8": true,
+      "f9": true,
+      "f10": true,
+      "f11": true,
+      "f12": true,
+      "f13": false,
+      "f14": true,
+      "f15": true,
+      "f16": false,
+      "f17": true,
+      "f18": true,
+      "f19": true,
+      "f20": true,
+      "f21": false,
+      "f22": true,
+      "f23": true,
+      "f24": true,
+      "f25": true,
+      "f26": true,
+      "f27": true,
+      "f28": true,
+      "f29": true,
+      "f30": true,
+      "f31": true,
+      "f32": true,
+      "f33": true,
+      "f34": true,
+      "f35": true,
+      "f36": true,
+      "f37": true,
+      "f38": true,
+      "f39": true,
+      "f40": true,
+      "f41": true,
+      "f42": true,
+      "f43": false,
+      "f44": false,
+      "f45": false,
+      "f46": false,
+      "f47": true,
+      "f48": true,
+      "f49": true,
+      "f50": false,
+      "f51": true,
+      "f52": false,
+      "f53": true,
+      "f54": false,
+      "f55": false,
+      "f56": false,
+      "f57": false,
+      "f58": true,
+      "f59": true,
+      "f60": false,
+      "f61": true,
+      "f62": true,
+      "f63": true,
+      "f64": true,
+      "f65": true,
+      "f66": true,
+      "f67": true,
+      "f68": true,
+      "f69": true,
+      "f70": true,
+      "f71": true,
+      "f72": true,
+      "f73": true,
+      "f74": true,
+      "f75": true,
+      "f76": true,
+      "f77": true,
+      "f78": true,
+      "f79": true,
+      "f80": true,
+      "f81": true,
+      "f82": true,
+      "f83": "90",
+      "f84": "180",
+      "f85": "365",
+      "f86": true,
+      "f87": false,
+      "f88": true,
+      "f89": "这是一条云翼乡递通知服务测试消息。"
+    },
+    "stats": []
+  },
+  "settings-security": {
+    "id": "settings-security",
+    "theme": "4b36146972",
+    "bodyClass": "main-page security-page",
+    "fields": [
+      {
+        "key": "registrationAllowed",
+        "label": "允许普通用户注册",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 0
+      },
+      {
+        "key": "f1",
+        "label": "配置数值 8",
+        "type": "text",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f2",
+        "label": "配置数值 20",
+        "type": "text",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f3",
+        "label": "配置状态",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f4",
+        "label": "配置状态",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f5",
+        "label": "配置状态",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f6",
+        "label": "禁止常见弱密码",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f7",
+        "label": "禁止近期密码重复",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f8",
+        "label": "配置数值 180天",
+        "type": "text",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f9",
+        "label": "配置数值 7天",
+        "type": "text",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f10",
+        "label": "弱",
+        "type": "radio",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f11",
+        "label": "一般",
+        "type": "radio",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f12",
+        "label": "较强",
+        "type": "radio",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f13",
+        "label": "强",
+        "type": "radio",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f14",
+        "label": "记录来源IP",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f15",
+        "label": "安全通知",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f16",
+        "label": "配置状态",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f17",
+        "label": "配置状态",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f18",
+        "label": "普通用户验证码",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f19",
+        "label": "调度运营验证码",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": true,
+        "maxLength": 200
+      },
+      {
+        "key": "f20",
+        "label": "管理员验证码",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": true,
+        "maxLength": 200
+      },
+      {
+        "key": "f21",
+        "label": "失败后提高验证强度",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f22",
+        "label": "配置数值 5分钟",
+        "type": "text",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f23",
+        "label": "配置数值 5次",
+        "type": "text",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f24",
+        "label": "配置数值 7天",
+        "type": "text",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f25",
+        "label": "配置数值 8小时",
+        "type": "text",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f26",
+        "label": "配置数值 4小时",
+        "type": "text",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f27",
+        "label": "配置数值 30分钟",
+        "type": "text",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f28",
+        "label": "敏感操作重新验证",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f29",
+        "label": "配置数值 3",
+        "type": "text",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f30",
+        "label": "配置数值 1",
+        "type": "text",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f31",
+        "label": "普通用户自助找回",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f32",
+        "label": "配置状态",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f33",
+        "label": "配置状态",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f34",
+        "label": "配置状态",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f35",
+        "label": "重置密码通知",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      }
+    ],
+    "tables": [
+      [
+        {
+          "id": "settings-security-t0-r0",
+          "variant": 0,
+          "values": ["用户端配送服务", "允许", "不作为日常入口", "不作为日常入口"],
+          "search": "用户端配送服务允许不作为日常入口不作为日常入口",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "settings-security-t0-r1",
+          "variant": 1,
+          "values": ["调度运营端", "禁止", "允许", "禁止直接控制实机任务"],
+          "search": "调度运营端禁止允许禁止直接控制实机任务",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "settings-security-t0-r2",
+          "variant": 2,
+          "values": ["系统管理后台", "禁止", "禁止", "允许"],
+          "search": "系统管理后台禁止禁止允许",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "settings-security-t0-r3",
+          "variant": 3,
+          "values": ["查看本人订单", "允许", "经站授权可查看", "◉ 审计查看"],
+          "search": "查看本人订单允许经站授权可查看◉ 审计查看",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "settings-security-t0-r4",
+          "variant": 4,
+          "values": ["创建Mission", "禁止", "⊖ 授权后允许", "禁止"],
+          "search": "创建Mission禁止⊖ 授权后允许禁止",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "settings-security-t0-r5",
+          "variant": 5,
+          "values": ["飞控/电机直接控制", "禁止", "禁止", "禁止"],
+          "search": "飞控/电机直接控制禁止禁止禁止",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "settings-security-t0-r6",
+          "variant": 6,
+          "values": ["系统配置", "禁止", "禁止", "允许"],
+          "search": "系统配置禁止禁止允许",
+          "disabled": false,
+          "busy": false
+        }
+      ],
+      [
+        {
+          "id": "settings-security-t1-r0",
+          "variant": 0,
+          "values": ["2026-09-06 14:36", "ADMIN-02", "连续登录失败5次", "10.10.2.48", "已锁定", "高"],
+          "search": "2026-09-06 14:36ADMIN-02连续登录失败5次10.10.2.48已锁定高",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "settings-security-t1-r1",
+          "variant": 1,
+          "values": ["2026-09-06 13:58", "ADMIN-01", "管理员登录成功", "10.10.2.35", "成功", "低"],
+          "search": "2026-09-06 13:58ADMIN-01管理员登录成功10.10.2.35成功低",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "OP-0002",
+          "variant": 2,
+          "values": ["2026-09-06 12:26", "OP-0002", "密码重置完成", "10.10.2.22", "成功", "中"],
+          "search": "2026-09-06 12:26OP-0002密码重置完成10.10.2.22成功中",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "USR-0008",
+          "variant": 3,
+          "values": ["2026-09-06 10:18", "USR-0008", "短信验证码连续错误", "10.10.2.68", "已限制", "中"],
+          "search": "2026-09-06 10:18USR-0008短信验证码连续错误10.10.2.68已限制中",
+          "disabled": false,
+          "busy": false
+        }
+      ]
+    ],
+    "initial": {
+      "registrationAllowed": false,
+      "f1": "8",
+      "f2": "20",
+      "f3": true,
+      "f4": true,
+      "f5": false,
+      "f6": true,
+      "f7": true,
+      "f8": "180",
+      "f9": "7",
+      "f10": "",
+      "f11": "",
+      "f12": "较强",
+      "f13": "",
+      "f14": true,
+      "f15": true,
+      "f16": true,
+      "f17": false,
+      "f18": true,
+      "f19": true,
+      "f20": true,
+      "f21": true,
+      "f22": "5",
+      "f23": "5",
+      "f24": "7",
+      "f25": "8",
+      "f26": "4",
+      "f27": "30",
+      "f28": true,
+      "f29": "3",
+      "f30": "1",
+      "f31": true,
+      "f32": false,
+      "f33": false,
+      "f34": true,
+      "f35": true
+    },
+    "stats": []
+  },
+  "settings-data": {
+    "id": "settings-data",
+    "theme": "17949b2f8c",
+    "bodyClass": "data base",
+    "fields": [
+      {
+        "key": "f0",
+        "label": "订单基础信息",
+        "type": "text",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f1",
+        "label": "已完成订单",
+        "type": "text",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f2",
+        "label": "已取消订单",
+        "type": "text",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f3",
+        "label": "收件人敏感信息",
+        "type": "text",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f4",
+        "label": "配送轨迹数据",
+        "type": "text",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f5",
+        "label": "Mission 完整事件",
+        "type": "text",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f6",
+        "label": "用户评价",
+        "type": "text",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f7",
+        "label": "服务公告历史",
+        "type": "text",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f8",
+        "label": "导出文件有效期",
+        "type": "text",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f9",
+        "label": "下载次数限制",
+        "type": "text",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      }
+    ],
+    "tables": [
+      [
+        {
+          "id": "settings-data-t0-r0",
+          "variant": 0,
+          "values": ["登录审计日志", "365 天", "允许", "禁止"],
+          "search": "登录审计日志365 天允许禁止",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "settings-data-t0-r1",
+          "variant": 1,
+          "values": ["账号与权限变更日志", "永久保留", "允许", "禁止"],
+          "search": "账号与权限变更日志永久保留允许禁止",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "settings-data-t0-r2",
+          "variant": 2,
+          "values": ["系统配置变更日志", "永久保留", "允许", "禁止"],
+          "search": "系统配置变更日志永久保留允许禁止",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "settings-data-t0-r3",
+          "variant": 3,
+          "values": ["Mission 事件日志", "365 天", "允许", "禁止"],
+          "search": "Mission 事件日志365 天允许禁止",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "settings-data-t0-r4",
+          "variant": 4,
+          "values": ["Agent 事件日志", "180 天", "允许", "禁止"],
+          "search": "Agent 事件日志180 天允许禁止",
+          "disabled": false,
+          "busy": false
+        }
+      ],
+      [
+        {
+          "id": "settings-data-t1-r0",
+          "variant": 0,
+          "values": ["无人机设备事件", "180 天", "允许", "禁止"],
+          "search": "无人机设备事件180 天允许禁止",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "settings-data-t1-r1",
+          "variant": 1,
+          "values": ["异常处置记录", "365 天", "允许", "禁止"],
+          "search": "异常处置记录365 天允许禁止",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "settings-data-t1-r2",
+          "variant": 2,
+          "values": ["普通操作日志", "90 天", "允许", "仅归档后允许"],
+          "search": "普通操作日志90 天允许仅归档后允许",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "settings-data-t1-r3",
+          "variant": 3,
+          "values": ["调试日志", "30 天", "允许", "禁止"],
+          "search": "调试日志30 天允许禁止",
+          "disabled": false,
+          "busy": false
+        }
+      ],
+      [
+        {
+          "id": "settings-data-t2-r0",
+          "variant": 0,
+          "values": ["2026-09-07 03:00", "自动备份", "数据库与系统配置", "成功", "自动", "系统任务"],
+          "search": "2026-09-07 03:00自动备份数据库与系统配置成功自动系统任务",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "settings-data-t2-r1",
+          "variant": 1,
+          "values": ["2026-09-07 02:00", "自动归档", "已完成订单与历史通知", "成功", "自动", "系统任务"],
+          "search": "2026-09-07 02:00自动归档已完成订单与历史通知成功自动系统任务",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "settings-data-t2-r2",
+          "variant": 2,
+          "values": ["2026-09-06 16:28", "日志导出", "账号安全日志", "成功", "手动", "系统管理员"],
+          "search": "2026-09-06 16:28日志导出账号安全日志成功手动系统管理员",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "settings-data-t2-r3",
+          "variant": 3,
+          "values": ["2026-09-06 02:00", "临时文件清理", "过期导出文件", "成功", "自动", "系统任务"],
+          "search": "2026-09-06 02:00临时文件清理过期导出文件成功自动系统任务",
+          "disabled": false,
+          "busy": false
+        }
+      ]
+    ],
+    "initial": {
+      "f0": "365 天",
+      "f1": "365 天后归档",
+      "f2": "180 天后归档",
+      "f3": "订单完成 90 天后脱敏",
+      "f4": "180 天",
+      "f5": "365 天",
+      "f6": "180 天",
+      "f7": "90 天",
+      "f8": "24 小时",
+      "f9": "3 次"
+    },
+    "stats": []
+  },
+  "settings-status": {
+    "id": "settings-status",
+    "theme": "4b36146972",
+    "bodyClass": "main-page status-page",
+    "fields": [
+      {
+        "key": "f0",
+        "label": "自动刷新",
+        "type": "switch",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      }
+    ],
+    "tables": [
+      [
+        {
+          "id": "settings-status-t0-r0",
+          "variant": 0,
+          "values": ["Web应用服务", "三端应用与业务接口", "正常", "86ms", "10:28:34"],
+          "search": "Web应用服务三端应用与业务接口正常86ms10:28:34",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "settings-status-t0-r1",
+          "variant": 1,
+          "values": ["身份认证服务", "登录、会话与权限验证", "正常", "42ms", "10:28:34"],
+          "search": "身份认证服务登录、会话与权限验证正常42ms10:28:34",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "settings-status-t0-r2",
+          "variant": 2,
+          "values": ["订单服务", "订单创建与状态管理", "正常", "68ms", "10:28:33"],
+          "search": "订单服务订单创建与状态管理正常68ms10:28:33",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "settings-status-t0-r3",
+          "variant": 3,
+          "values": ["Mission服务", "任务记录与事件状态管理", "正常", "75ms", "10:28:33"],
+          "search": "Mission服务任务记录与事件状态管理正常75ms10:28:33",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "settings-status-t0-r4",
+          "variant": 4,
+          "values": ["通知服务", "站内消息与推送服务", "正常", "92ms", "10:28:32"],
+          "search": "通知服务站内消息与推送服务正常92ms10:28:32",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "settings-status-t0-r5",
+          "variant": 5,
+          "values": ["文件服务", "图片、导出与配置文件", "正常", "58ms", "10:28:32"],
+          "search": "文件服务图片、导出与配置文件正常58ms10:28:32",
+          "disabled": false,
+          "busy": false
+        }
+      ],
+      [
+        {
+          "id": "AGENT-01",
+          "variant": 0,
+          "values": ["AGENT-01", "真实接入", "在线", "心跳正常"],
+          "search": "AGENT-01真实接入在线心跳正常",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "AGENT-05",
+          "variant": 1,
+          "values": ["AGENT-05", "模拟Agent", "模拟在线", "－"],
+          "search": "AGENT-05模拟Agent模拟在线－",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "settings-status-t1-r2",
+          "variant": 2,
+          "values": ["其他模拟Agent", "2 个", "离线或未启用", "－"],
+          "search": "其他模拟Agent2 个离线或未启用－",
+          "disabled": false,
+          "busy": false
+        }
+      ],
+      [
+        {
+          "id": "settings-status-t2-r0",
+          "variant": 0,
+          "values": ["AGENT-02 心跳超时", "◉ 中等", "待检查", "2026-09-07 10:20"],
+          "search": "AGENT-02 心跳超时◉ 中等待检查2026-09-07 10:20",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "settings-status-t2-r1",
+          "variant": 1,
+          "values": ["调试日志空间增长较快", "◉ 低", "观察中", "2026-09-07 09:46"],
+          "search": "调试日志空间增长较快◉ 低观察中2026-09-07 09:46",
+          "disabled": false,
+          "busy": false
+        }
+      ],
+      [
+        {
+          "id": "settings-status-t3-r0",
+          "variant": 0,
+          "values": ["2026-09-07 10:28", "系统健康检查", "全部核心服务检查完成", "信息", "正常"],
+          "search": "2026-09-07 10:28系统健康检查全部核心服务检查完成信息正常",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "AGENT-02",
+          "variant": 1,
+          "values": ["2026-09-07 10:20", "AGENT-02", "心跳超时", "中等", "待检查"],
+          "search": "2026-09-07 10:20AGENT-02心跳超时中等待检查",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "settings-status-t3-r2",
+          "variant": 2,
+          "values": ["2026-09-07 10:08", "系统配置", "日志与数据设置保存", "信息", "成功"],
+          "search": "2026-09-07 10:08系统配置日志与数据设置保存信息成功",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "settings-status-t3-r3",
+          "variant": 3,
+          "values": ["2026-09-07 09:18", "账号安全", "安全配置保存", "信息", "成功"],
+          "search": "2026-09-07 09:18账号安全安全配置保存信息成功",
+          "disabled": false,
+          "busy": false
+        }
+      ]
+    ],
+    "initial": {
+      "f0": true
+    },
+    "stats": []
+  },
+  "login": {
+    "id": "login",
+    "theme": "f8f787a6f9",
+    "bodyClass": "",
+    "fields": [
+      {
+        "key": "f0",
+        "label": "请输入管理员账号",
+        "type": "text",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f1",
+        "label": "请输入登录密码",
+        "type": "password",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f2",
+        "label": "请输入图形验证码",
+        "type": "text",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      }
+    ],
+    "tables": [],
+    "initial": {
+      "f0": "",
+      "f1": "",
+      "f2": ""
+    },
+    "stats": []
+  },
+  "user-create": {
+    "id": "user-create",
+    "parent": "users",
+    "next": "user-created",
+    "theme": "a73a3f90e6",
+    "bodyClass": "dialog-page create",
+    "fields": [
+      {
+        "key": "f0",
+        "label": "* 用户姓名",
+        "type": "text",
+        "options": [],
+        "filter": false,
+        "required": true,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f1",
+        "label": "手机号格式正确",
+        "type": "text",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f2",
+        "label": "系统自动生成",
+        "type": "text",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": true,
+        "maxLength": 200
+      },
+      {
+        "key": "f3",
+        "label": "账号角色",
+        "type": "text",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": true,
+        "maxLength": 200
+      },
+      {
+        "key": "radio-initial-status",
+        "label": "正常",
+        "type": "radio",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "radio-initial-status",
+        "label": "暂不启用",
+        "type": "radio",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f6",
+        "label": "暂不设置",
+        "type": "select",
+        "options": ["暂不设置"],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f7",
+        "label": "请先选择配送站",
+        "type": "select",
+        "options": ["请先选择配送站"],
+        "filter": false,
+        "required": false,
+        "locked": true,
+        "maxLength": 200
+      },
+      {
+        "key": "radio-activation",
+        "label": "发送短信激活通知",
+        "type": "radio",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "radio-activation",
+        "label": "暂不发送，稍后由管理员通知",
+        "type": "radio",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f10",
+        "label": "接收订单状态通知",
+        "type": "checkbox",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f11",
+        "label": "接收配送进度通知",
+        "type": "checkbox",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f12",
+        "label": "接收服务公告",
+        "type": "checkbox",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f13",
+        "label": "请输入账号创建原因或其他说明，非必填……",
+        "type": "textarea",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f14",
+        "label": "我已确认用户信息和账号用途，并同意本次操作写入系统日志。",
+        "type": "checkbox",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      }
+    ],
+    "tables": [],
+    "initial": {
+      "f0": "赵同学",
+      "f1": "136****5218",
+      "f2": "USR-0031",
+      "f3": "普通用户",
+      "radio-initial-status": "正常",
+      "f6": "暂不设置",
+      "f7": "请先选择配送站",
+      "radio-activation": "发送短信激活通知",
+      "f10": true,
+      "f11": true,
+      "f12": true,
+      "f13": "",
+      "f14": false
+    },
+    "stats": []
+  },
+  "user-created": {
+    "id": "user-created",
+    "parent": "users",
+    "theme": "a73a3f90e6",
+    "bodyClass": "dialog-page create-success",
+    "fields": [],
+    "tables": [],
+    "initial": {},
+    "stats": []
+  },
+  "user-disable": {
+    "id": "user-disable",
+    "parent": "users",
+    "next": "user-disabled",
+    "theme": "a73a3f90e6",
+    "bodyClass": "dialog-page disable-confirm",
+    "fields": [
+      {
+        "key": "f0",
+        "label": "停用原因",
+        "type": "select",
+        "options": ["请选择停用原因", "用户主动申请停用", "其他原因"],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f1",
+        "label": "请填写具体情况和处理依据……",
+        "type": "textarea",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "radio-duration",
+        "label": "停用至管理员手动恢复",
+        "type": "radio",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "radio-duration",
+        "label": "指定恢复日期",
+        "type": "radio",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "radio-duration",
+        "label": "本次停用但保留数据",
+        "type": "radio",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f5",
+        "label": "恢复日期",
+        "type": "text",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": true,
+        "maxLength": 200
+      },
+      {
+        "key": "f6",
+        "label": "向用户发送账号停用通知",
+        "type": "checkbox",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f7",
+        "label": "我已核对账号状态和停用影响，并确认本次操作不会影响正在执行的配送任务。",
+        "type": "checkbox",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      }
+    ],
+    "tables": [],
+    "initial": {
+      "f0": "请选择停用原因",
+      "f1": "",
+      "radio-duration": "manual",
+      "f5": "",
+      "f6": true,
+      "f7": false
+    },
+    "stats": []
+  },
+  "user-disabled": {
+    "id": "user-disabled",
+    "parent": "users",
+    "theme": "a73a3f90e6",
+    "bodyClass": "dialog-page disable-success",
+    "fields": [],
+    "tables": [],
+    "initial": {},
+    "stats": []
+  },
+  "user-enable": {
+    "id": "user-enable",
+    "parent": "users",
+    "next": "user-enabled",
+    "theme": "a73a3f90e6",
+    "bodyClass": "dialog-page enable-confirm",
+    "fields": [
+      {
+        "key": "radio-restored-state",
+        "label": "正常",
+        "type": "radio",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f1",
+        "label": "已核实用户身份及账号状态，同意恢复使用。",
+        "type": "textarea",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f2",
+        "label": "向用户发送账号启用通知",
+        "type": "checkbox",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f3",
+        "label": "我已完成账号状态和安全检查，并确认重新启用不会造成权限或配送业务风险。",
+        "type": "checkbox",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      }
+    ],
+    "tables": [],
+    "initial": {
+      "radio-restored-state": "正常",
+      "f1": "",
+      "f2": true,
+      "f3": false
+    },
+    "stats": []
+  },
+  "user-enabled": {
+    "id": "user-enabled",
+    "parent": "users",
+    "theme": "a73a3f90e6",
+    "bodyClass": "dialog-page enable-success",
+    "fields": [],
+    "tables": [],
+    "initial": {},
+    "stats": []
+  },
+  "drone-create": {
+    "id": "drone-create",
+    "parent": "drones",
+    "next": "drone-created",
+    "theme": "371d0fafb1",
+    "bodyClass": "",
+    "fields": [
+      {
+        "key": "f0",
+        "label": "系统自动生成",
+        "type": "text",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": true,
+        "maxLength": 200
+      },
+      {
+        "key": "f1",
+        "label": "设备名称",
+        "type": "text",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f2",
+        "label": "校验序列号序列号可用",
+        "type": "text",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f3",
+        "label": "设备型号",
+        "type": "text",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "radio-device-type",
+        "label": "实机设备实际接入飞控、Agent和通信链路的无人机。",
+        "type": "radio",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "radio-device-type",
+        "label": "模拟设备 模拟仅用于演示多设备管理和软件扩展能力。✓",
+        "type": "radio",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f6",
+        "label": "所属配送站学校配送服务站乡村综合服务站",
+        "type": "select",
+        "options": ["学校配送服务站", "乡村综合服务站"],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f7",
+        "label": "绑定 Agent暂不绑定",
+        "type": "select",
+        "options": ["暂不绑定"],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f8",
+        "label": "kg",
+        "type": "text",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f9",
+        "label": "分钟",
+        "type": "text",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f10",
+        "label": "km",
+        "type": "text",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f11",
+        "label": "业务用途固定节点轻小件配送",
+        "type": "select",
+        "options": ["固定节点轻小件配送"],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "radio-initial",
+        "label": "暂不启用",
+        "type": "radio",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "radio-initial",
+        "label": "登记后等待检查",
+        "type": "radio",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f14",
+        "label": "支持任务通知",
+        "type": "checkbox",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f15",
+        "label": "支持机载画面",
+        "type": "checkbox",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f16",
+        "label": "支持AprilTag视觉识别",
+        "type": "checkbox",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f17",
+        "label": "支持受控投放机构",
+        "type": "checkbox",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f18",
+        "label": "设备备注或启用说明",
+        "type": "textarea",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f19",
+        "label": "我已核对设备身份、设备类型和所属配送站，并了解新增设备不会自动进入可执行状态。",
+        "type": "checkbox",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      }
+    ],
+    "tables": [],
+    "initial": {
+      "f0": "UAV-05",
+      "f1": "学校配送无人机02",
+      "f2": "SN-YXSD-UAV-20260906-005",
+      "f3": "YX-UAV-M3",
+      "radio-device-type": "模拟设备 模拟仅用于演示多设备管理和软件扩展能力。✓",
+      "f6": "学校配送服务站",
+      "f7": "暂不绑定",
+      "f8": "3",
+      "f9": "25",
+      "f10": "5",
+      "f11": "固定节点轻小件配送",
+      "radio-initial": "登记后等待检查",
+      "f14": false,
+      "f15": false,
+      "f16": false,
+      "f17": false,
+      "f18": "",
+      "f19": false
+    },
+    "stats": []
+  },
+  "drone-created": {
+    "id": "drone-created",
+    "parent": "drones",
+    "theme": "371d0fafb1",
+    "bodyClass": "",
+    "fields": [],
+    "tables": [],
+    "initial": {},
+    "stats": []
+  },
+  "drone-disable": {
+    "id": "drone-disable",
+    "parent": "drones",
+    "next": "drone-disabled",
+    "theme": "371d0fafb1",
+    "bodyClass": "",
+    "fields": [
+      {
+        "key": "radio-binding",
+        "label": "停用无人机，保留 Agent 绑定关系",
+        "type": "radio",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "radio-binding",
+        "label": "停用无人机，并解除 Agent 绑定关系",
+        "type": "radio",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f2",
+        "label": "* 停用原因演示设备暂停使用",
+        "type": "select",
+        "options": ["演示设备暂停使用"],
+        "filter": false,
+        "required": true,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f3",
+        "label": "补充说明",
+        "type": "textarea",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 300
+      },
+      {
+        "key": "radio-duration",
+        "label": "停用至管理员手动恢复",
+        "type": "radio",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "radio-duration",
+        "label": "指定恢复日期",
+        "type": "radio",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "radio-duration",
+        "label": "长期停用并保留设备数据",
+        "type": "radio",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f7",
+        "label": "通知所属配送站的调度运营人员",
+        "type": "checkbox",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f8",
+        "label": "我已核对设备任务状态、Agent 绑定关系和停用影响，并确认当前没有正在执行的 Mission。",
+        "type": "checkbox",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      }
+    ],
+    "tables": [],
+    "initial": {
+      "radio-binding": "停用无人机，保留 Agent 绑定关系",
+      "f2": "演示设备暂停使用",
+      "f3": "暂停 UAV-05 演示设备，保留基础配置和 Agent 绑定关系。",
+      "radio-duration": "停用至管理员手动恢复",
+      "f7": true,
+      "f8": false
+    },
+    "stats": []
+  },
+  "drone-disabled": {
+    "id": "drone-disabled",
+    "parent": "drones",
+    "theme": "371d0fafb1",
+    "bodyClass": "",
+    "fields": [],
+    "tables": [],
+    "initial": {},
+    "stats": []
+  },
+  "drone-enable": {
+    "id": "drone-enable",
+    "parent": "drones",
+    "next": "drone-enabled",
+    "theme": "371d0fafb1",
+    "bodyClass": "",
+    "fields": [
+      {
+        "key": "radio-enable-mode",
+        "label": "启用为待检查状态",
+        "type": "radio",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "radio-enable-mode",
+        "label": "完成全部检查后启用为可用状态",
+        "type": "radio",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": true,
+        "maxLength": 200
+      },
+      {
+        "key": "f2",
+        "label": "设备备注或启用说明",
+        "type": "textarea",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f3",
+        "label": "通知所属配送站的调度运营人员",
+        "type": "checkbox",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f4",
+        "label": "我已核对设备信息和Agent绑定状态，并了解重新启用后设备仍需完成连接与安全检查。",
+        "type": "checkbox",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      }
+    ],
+    "tables": [],
+    "initial": {
+      "radio-enable-mode": "启用为待检查状态",
+      "f2": "恢复UAV-05演示设备，用于继续展示多设备管理流程。",
+      "f3": true,
+      "f4": false
+    },
+    "stats": []
+  },
+  "drone-enabled": {
+    "id": "drone-enabled",
+    "parent": "drones",
+    "theme": "371d0fafb1",
+    "bodyClass": "",
+    "fields": [],
+    "tables": [],
+    "initial": {},
+    "stats": []
+  },
+  "agent-create": {
+    "id": "agent-create",
+    "parent": "agents",
+    "next": "agent-created",
+    "theme": "15a7671f56",
+    "bodyClass": "register-page modal-page",
+    "fields": [
+      {
+        "key": "f0",
+        "label": "系统自动生成",
+        "type": "text",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": true,
+        "maxLength": 200
+      },
+      {
+        "key": "f1",
+        "label": "Agent名称",
+        "type": "text",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f2",
+        "label": "校验标识",
+        "type": "text",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f3",
+        "label": "Agent版本",
+        "type": "text",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f4",
+        "label": "配置版本",
+        "type": "text",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f5",
+        "label": "通信协议",
+        "type": "text",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f6",
+        "label": "视觉模块版本",
+        "type": "text",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "radio-binding",
+        "label": "暂不绑定",
+        "type": "radio",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "radio-binding",
+        "label": "立即绑定无人机",
+        "type": "radio",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f9",
+        "label": "接收与解析 Mission",
+        "type": "checkbox",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f10",
+        "label": "上报设备心跳",
+        "type": "checkbox",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f11",
+        "label": "上报任务状态",
+        "type": "checkbox",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f12",
+        "label": "上报基础遥测",
+        "type": "checkbox",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f13",
+        "label": "上报机载画面状态",
+        "type": "checkbox",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f14",
+        "label": "支持 AprilTag 视觉识别",
+        "type": "checkbox",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f15",
+        "label": "支持受控投放机构",
+        "type": "checkbox",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f16",
+        "label": "秒",
+        "type": "text",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f17",
+        "label": "秒",
+        "type": "text",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f18",
+        "label": "秒",
+        "type": "text",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f19",
+        "label": "管理员备注",
+        "type": "textarea",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f20",
+        "label": "已核对注册信息",
+        "type": "checkbox",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      }
+    ],
+    "tables": [],
+    "initial": {
+      "f0": "AGENT-05",
+      "f1": "学校站机载Agent-02",
+      "f2": "DEVICE-YXSD-20260906-005",
+      "f3": "v0.1.0",
+      "f4": "config-v0.1",
+      "f5": "MQTT 5 + HTTPS",
+      "f6": "vision-v0.1.0",
+      "radio-binding": "now",
+      "f9": true,
+      "f10": true,
+      "f11": true,
+      "f12": true,
+      "f13": true,
+      "f14": true,
+      "f15": false,
+      "f16": "5",
+      "f17": "15",
+      "f18": "1",
+      "f19": "",
+      "f20": false
+    },
+    "stats": []
+  },
+  "agent-created": {
+    "id": "agent-created",
+    "parent": "agents",
+    "theme": "15a7671f56",
+    "bodyClass": "success-page modal-page",
+    "fields": [],
+    "tables": [],
+    "initial": {},
+    "stats": []
+  },
+  "agent-restored": {
+    "id": "agent-restored",
+    "parent": "agent-health",
+    "theme": "15a7671f56",
+    "bodyClass": "restore-page modal-page",
+    "fields": [],
+    "tables": [
+      [
+        {
+          "id": "agent-restored-t0-r0",
+          "variant": 0,
+          "values": [
+            "CHK-20260906-005",
+            "UAV-05 | AGENT-05",
+            "模拟连接检查",
+            "通过",
+            "2026-09-06 13:18:36",
+            "系统管理员",
+            "已记录 ↗"
+          ],
+          "search": "CHK-20260906-005UAV-05 | AGENT-05模拟连接检查通过2026-09-06 13:18:36系统管理员已记录 ↗",
+          "disabled": false,
+          "busy": false
+        }
+      ]
+    ],
+    "initial": {},
+    "stats": []
+  },
+  "node-create": {
+    "id": "node-create",
+    "parent": "nodes",
+    "next": "node-created",
+    "theme": "15a4c80c2f",
+    "bodyClass": "",
+    "fields": [
+      {
+        "key": "f0",
+        "label": "系统自动生成",
+        "type": "text",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": true,
+        "maxLength": 200
+      },
+      {
+        "key": "f1",
+        "label": "所属配送站STATION-003 | 乡村便民配送服务站",
+        "type": "select",
+        "options": ["STATION-003 | 乡村便民配送服务站"],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "radio-node-mode",
+        "label": "实地节点",
+        "type": "radio",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "radio-node-mode",
+        "label": "演示节点",
+        "type": "radio",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f4",
+        "label": "请输入收货节点名称",
+        "type": "text",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "radio-node-type",
+        "label": "智能收货垫",
+        "type": "radio",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "radio-node-type",
+        "label": "智能收货柜",
+        "type": "radio",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "radio-node-type",
+        "label": "人工值守收货点",
+        "type": "radio",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f8",
+        "label": "请输入节点所在位置说明",
+        "type": "text",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f9",
+        "label": "纬度",
+        "type": "text",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f10",
+        "label": "经度",
+        "type": "text",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f11",
+        "label": "搜索节点位置",
+        "type": "text",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f12",
+        "label": "标识可用",
+        "type": "text",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f13",
+        "label": "cm",
+        "type": "text",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f14",
+        "label": "标签类型AprilTag 36h1",
+        "type": "select",
+        "options": ["AprilTag 36h1"],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f15",
+        "label": "安装方式水平固定",
+        "type": "select",
+        "options": ["水平固定"],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f16",
+        "label": "投放区域形状矩形区域",
+        "type": "select",
+        "options": ["矩形区域"],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f17",
+        "label": "mm",
+        "type": "text",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f18",
+        "label": "mm",
+        "type": "text",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f19",
+        "label": "kg",
+        "type": "text",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f20",
+        "label": "m",
+        "type": "text",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "radio-initial-state",
+        "label": "暂不启用",
+        "type": "radio",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "radio-initial-state",
+        "label": "完成检查后启用",
+        "type": "radio",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f23",
+        "label": "请输入节点安装位置、现场情况或维护说明、非必填……",
+        "type": "textarea",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f24",
+        "label": "我已核对所属配送站、节点坐标、AprilTag和受控投放区域，并了解新节点仍需完成现场验证。",
+        "type": "checkbox",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      }
+    ],
+    "tables": [],
+    "initial": {
+      "f0": "NODE-007",
+      "f1": "STATION-003 | 乡村便民配送服务站",
+      "radio-node-mode": "演示节点",
+      "f4": "",
+      "radio-node-type": "智能收货垫",
+      "f8": "",
+      "f9": "24.726018",
+      "f10": "116.734265",
+      "f11": "",
+      "f12": "TAG-NODE-007",
+      "f13": "40",
+      "f14": "AprilTag 36h1",
+      "f15": "水平固定",
+      "f16": "矩形区域",
+      "f17": "600",
+      "f18": "450",
+      "f19": "3",
+      "f20": "1.5",
+      "radio-initial-state": "暂不启用",
+      "f23": "",
+      "f24": false
+    },
+    "stats": []
+  },
+  "node-created": {
+    "id": "node-created",
+    "parent": "nodes",
+    "theme": "15a4c80c2f",
+    "bodyClass": "",
+    "fields": [],
+    "tables": [],
+    "initial": {},
+    "stats": []
+  },
+  "node-enabled": {
+    "id": "node-enabled",
+    "parent": "node-inspection",
+    "theme": "15a4c80c2f",
+    "bodyClass": "",
+    "fields": [],
+    "tables": [],
+    "initial": {},
+    "stats": []
+  },
+  "application-review": {
+    "id": "application-review",
+    "parent": "applications",
+    "theme": "6609a2a9c4",
+    "bodyClass": "drawer-page",
+    "fields": [
+      {
+        "key": "f0",
+        "label": "运营账号账号可用",
+        "type": "text",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "radio-validity",
+        "label": "长期有效",
+        "type": "radio",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "radio-validity",
+        "label": "指定有效期",
+        "type": "radio",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f3",
+        "label": "查看所属站点订单",
+        "type": "checkbox",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f4",
+        "label": "确认待处理订单",
+        "type": "checkbox",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f5",
+        "label": "分配可用无人机",
+        "type": "checkbox",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f6",
+        "label": "创建 Mission",
+        "type": "checkbox",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f7",
+        "label": "查看任务监控",
+        "type": "checkbox",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f8",
+        "label": "查看实时遥测",
+        "type": "checkbox",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f9",
+        "label": "查看机载实时画面",
+        "type": "checkbox",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f10",
+        "label": "查看异常告警",
+        "type": "checkbox",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f11",
+        "label": "记录处置结果",
+        "type": "checkbox",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f12",
+        "label": "申请人工中止 Mission",
+        "type": "checkbox",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f13",
+        "label": "请填写身份核验情况、权限配置依据或拒绝原因……",
+        "type": "textarea",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f14",
+        "label": "我已核实申请信息",
+        "type": "checkbox",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      }
+    ],
+    "tables": [],
+    "initial": {
+      "f0": "OP-0006",
+      "radio-validity": "permanent",
+      "f3": true,
+      "f4": true,
+      "f5": true,
+      "f6": true,
+      "f7": true,
+      "f8": true,
+      "f9": true,
+      "f10": true,
+      "f11": true,
+      "f12": false,
+      "f13": "",
+      "f14": false
+    },
+    "stats": []
+  },
+  "delivery-confirm": {
+    "id": "delivery-confirm",
+    "parent": "settings-delivery",
+    "next": "delivery-saved",
+    "theme": "17949b2f8c",
+    "bodyClass": "delivery delivery-confirm",
+    "fields": [
+      {
+        "key": "radio-effective",
+        "label": "保存后立即对新订单生效",
+        "type": "radio",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "radio-effective",
+        "label": "指定时间生效",
+        "type": "radio",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f2",
+        "label": "变更原因",
+        "type": "textarea",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 300
+      },
+      {
+        "key": "f3",
+        "label": "通知调度运营人员",
+        "type": "checkbox",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f4",
+        "label": "在用户端下单页更新限制说明",
+        "type": "checkbox",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f5",
+        "label": "记录系统配置变更日志",
+        "type": "checkbox",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f6",
+        "label": "我已核对配置变更、影响范围和生效方式，并确认本次修改符合平台安全要求。",
+        "type": "checkbox",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      }
+    ],
+    "tables": [
+      [
+        {
+          "id": "delivery-confirm-t0-r0",
+          "variant": 0,
+          "values": ["平台默认最大包裹重量", "3kg", "2.5kg", "新创建的用户订单"],
+          "search": "平台默认最大包裹重量3kg2.5kg新创建的用户订单",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "delivery-confirm-t0-r1",
+          "variant": 1,
+          "values": ["默认最大包裹数量", "1件", "2件", "新创建的用户订单"],
+          "search": "默认最大包裹数量1件2件新创建的用户订单",
+          "disabled": false,
+          "busy": false
+        }
+      ]
+    ],
+    "initial": {
+      "radio-effective": "保存后立即对新订单生效",
+      "f2": "根据当前演示设备与节点条件，调整默认包裹重量上限，并展示多件轻小包裹的订单能力。",
+      "f3": true,
+      "f4": true,
+      "f5": true,
+      "f6": false
+    },
+    "stats": []
+  },
+  "delivery-saved": {
+    "id": "delivery-saved",
+    "parent": "settings-delivery",
+    "theme": "fe12fdfb49",
+    "bodyClass": "",
+    "fields": [],
+    "tables": [
+      [
+        {
+          "id": "delivery-saved-t0-r0",
+          "variant": 0,
+          "values": ["平台默认最大包裹重量", "3kg", "2.5kg", "已生效"],
+          "search": "平台默认最大包裹重量3kg2.5kg已生效",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "delivery-saved-t0-r1",
+          "variant": 1,
+          "values": ["默认最大包裹数量", "1件", "2件", "已生效"],
+          "search": "默认最大包裹数量1件2件已生效",
+          "disabled": false,
+          "busy": false
+        }
+      ]
+    ],
+    "initial": {},
+    "stats": []
+  },
+  "notifications-confirm": {
+    "id": "notifications-confirm",
+    "parent": "settings-notifications",
+    "next": "notifications-saved",
+    "theme": "17949b2f8c",
+    "bodyClass": "notify notify-confirm",
+    "fields": [
+      {
+        "key": "radio-effective",
+        "label": "保存后立即生效",
+        "type": "radio",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "radio-effective",
+        "label": "指定时间生效",
+        "type": "radio",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f2",
+        "label": "变更原因",
+        "type": "textarea",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 300
+      },
+      {
+        "key": "f3",
+        "label": "保存后向当前管理员发送一条测试通知",
+        "type": "checkbox",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f4",
+        "label": "通知调度运营人员规则已更新",
+        "type": "checkbox",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f5",
+        "label": "通知系统管理员规则已更新",
+        "type": "checkbox",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f6",
+        "label": "向普通用户发送配置变更公告",
+        "type": "checkbox",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f7",
+        "label": "我已核对通知对象、发送渠道、升级时间和短信影响，并确认本次变更符合平台通知规则。",
+        "type": "checkbox",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      }
+    ],
+    "tables": [
+      [
+        {
+          "id": "notifications-confirm-t0-r0",
+          "variant": 0,
+          "values": ["接近收货节点短信通知", "关闭", "开启", "普通用户"],
+          "search": "接近收货节点短信通知关闭开启普通用户",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "notifications-confirm-t0-r1",
+          "variant": 1,
+          "values": ["订单长时间未处理升级提醒", "15分钟", "10分钟", "调度运营"],
+          "search": "订单长时间未处理升级提醒15分钟10分钟调度运营",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "notifications-confirm-t0-r2",
+          "variant": 2,
+          "values": ["Agent离线升级为高优先级", "3分钟", "2分钟", "调度运营、系统管理员"],
+          "search": "Agent离线升级为高优先级3分钟2分钟调度运营、系统管理员",
+          "disabled": false,
+          "busy": false
+        }
+      ]
+    ],
+    "initial": {
+      "radio-effective": "保存后立即生效",
+      "f2": "加强用户收货提醒，并缩短运营订单与Agent离线提醒的响应时间。",
+      "f3": true,
+      "f4": true,
+      "f5": true,
+      "f6": false,
+      "f7": false
+    },
+    "stats": []
+  },
+  "notifications-saved": {
+    "id": "notifications-saved",
+    "parent": "settings-notifications",
+    "theme": "17949b2f8c",
+    "bodyClass": "notify notify-success",
+    "fields": [],
+    "tables": [
+      [
+        {
+          "id": "notifications-saved-t0-r0",
+          "variant": 0,
+          "values": ["接近收货节点短信通知", "关闭", "开启", "已生效"],
+          "search": "接近收货节点短信通知关闭开启已生效",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "notifications-saved-t0-r1",
+          "variant": 1,
+          "values": ["订单长时间未处理升级提醒", "15分钟", "10分钟", "已生效"],
+          "search": "订单长时间未处理升级提醒15分钟10分钟已生效",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "notifications-saved-t0-r2",
+          "variant": 2,
+          "values": ["Agent离线高优先级升级时间", "3分钟", "2分钟", "已生效"],
+          "search": "Agent离线高优先级升级时间3分钟2分钟已生效",
+          "disabled": false,
+          "busy": false
+        }
+      ]
+    ],
+    "initial": {},
+    "stats": []
+  },
+  "security-confirm": {
+    "id": "security-confirm",
+    "parent": "settings-security",
+    "next": "security-saved",
+    "theme": "4b36146972",
+    "bodyClass": "dialog-page confirm-page security-page",
+    "fields": [
+      {
+        "key": "f0",
+        "label": "仅对新登录会话生效",
+        "type": "radio",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f1",
+        "label": "保存后更新现有会话策略",
+        "type": "radio",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f2",
+        "label": "变更原因",
+        "type": "textarea",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f3",
+        "label": "请输入当前登录密码",
+        "type": "password",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f4",
+        "label": "请输入图形验证码",
+        "type": "text",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f5",
+        "label": "通知调度运营人员会话策略已调整",
+        "type": "checkbox",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f6",
+        "label": "向系统管理员发送安全配置变更通知",
+        "type": "checkbox",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f7",
+        "label": "向全部普通用户发送系统公告",
+        "type": "checkbox",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f8",
+        "label": "我已核对安全策略变更、风险影响和会话生效方式，并确认本次修改符合平台账号安全要求。",
+        "type": "checkbox",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      }
+    ],
+    "tables": [
+      [
+        {
+          "id": "security-confirm-t0-r0",
+          "variant": 0,
+          "values": ["无操作自动退出时间", "30 分钟", "60 分钟", "普通用户"],
+          "search": "无操作自动退出时间30 分钟60 分钟普通用户",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "security-confirm-t0-r1",
+          "variant": 1,
+          "values": ["会话有效期", "8 小时", "6 小时", "调度运营"],
+          "search": "会话有效期8 小时6 小时调度运营",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "security-confirm-t0-r2",
+          "variant": 2,
+          "values": ["密码到期提前提醒", "7 天", "14 天", "系统管理员"],
+          "search": "密码到期提前提醒7 天14 天系统管理员",
+          "disabled": false,
+          "busy": false
+        }
+      ]
+    ],
+    "initial": {
+      "f0": "仅对新登录会话生效",
+      "f1": "",
+      "f2": "延长普通用户操作时间，缩短调度运营会话周期，并提前提醒管理员更新密码。",
+      "f3": "",
+      "f4": "",
+      "f5": true,
+      "f6": true,
+      "f7": false,
+      "f8": false
+    },
+    "stats": []
+  },
+  "security-saved": {
+    "id": "security-saved",
+    "parent": "settings-security",
+    "theme": "4b36146972",
+    "bodyClass": "dialog-page success-page security-page",
+    "fields": [],
+    "tables": [
+      [
+        {
+          "id": "security-saved-t0-r0",
+          "variant": 0,
+          "values": ["普通用户无操作自动退出", "30分钟", "60分钟", "已生效"],
+          "search": "普通用户无操作自动退出30分钟60分钟已生效",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "security-saved-t0-r1",
+          "variant": 1,
+          "values": ["调度运营会话有效期", "8 小时", "6 小时", "已生效"],
+          "search": "调度运营会话有效期8 小时6 小时已生效",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "security-saved-t0-r2",
+          "variant": 2,
+          "values": ["管理员密码到期提前提醒", "7 天", "14 天", "已生效"],
+          "search": "管理员密码到期提前提醒7 天14 天已生效",
+          "disabled": false,
+          "busy": false
+        }
+      ]
+    ],
+    "initial": {},
+    "stats": []
+  },
+  "data-confirm": {
+    "id": "data-confirm",
+    "parent": "settings-data",
+    "next": "data-saved",
+    "theme": "17949b2f8c",
+    "bodyClass": "data data-confirm",
+    "fields": [
+      {
+        "key": "radio-effective",
+        "label": "保存后立即对新任务生效",
+        "type": "radio",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "radio-effective",
+        "label": "指定时间生效",
+        "type": "radio",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f2",
+        "label": "变更原因",
+        "type": "textarea",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 300
+      },
+      {
+        "key": "f3",
+        "label": "保存配置前创建当前系统配置快照",
+        "type": "checkbox",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f4",
+        "label": "请输入当前登录密码",
+        "type": "password",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f5",
+        "label": "请输入图形验证码",
+        "type": "text",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f6",
+        "label": "向系统管理员发送数据策略变更通知",
+        "type": "checkbox",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f7",
+        "label": "记录系统配置变更日志",
+        "type": "checkbox",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f8",
+        "label": "通知调度运营人员",
+        "type": "checkbox",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      },
+      {
+        "key": "f9",
+        "label": "我已核对配置变更、数据影响、存储空间和生效方式，并确认核心审计数据保持完整。",
+        "type": "checkbox",
+        "options": [],
+        "filter": false,
+        "required": false,
+        "locked": false,
+        "maxLength": 200
+      }
+    ],
+    "tables": [
+      [
+        {
+          "id": "data-confirm-t0-r0",
+          "variant": 0,
+          "values": ["调试日志保留期限", "30 天", "15 天", "过期调试日志自动清理"],
+          "search": "调试日志保留期限30 天15 天过期调试日志自动清理",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "data-confirm-t0-r1",
+          "variant": 1,
+          "values": ["自动备份保留数量", "7 份", "14 份", "备份存储空间"],
+          "search": "自动备份保留数量7 份14 份备份存储空间",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "data-confirm-t0-r2",
+          "variant": 2,
+          "values": ["导出文件有效期", "24 小时", "12 小时", "后续新生成的导出文件"],
+          "search": "导出文件有效期24 小时12 小时后续新生成的导出文件",
+          "disabled": false,
+          "busy": false
+        }
+      ]
+    ],
+    "initial": {
+      "radio-effective": "保存后立即对新任务生效",
+      "f2": "减少无长期价值的调试日志占用，增加备份保留数量，并缩短导出文件暴露时间。",
+      "f3": true,
+      "f4": "",
+      "f5": "",
+      "f6": true,
+      "f7": true,
+      "f8": false,
+      "f9": false
+    },
+    "stats": []
+  },
+  "data-saved": {
+    "id": "data-saved",
+    "parent": "settings-data",
+    "theme": "17949b2f8c",
+    "bodyClass": "data data-success",
+    "fields": [],
+    "tables": [
+      [
+        {
+          "id": "data-saved-t0-r0",
+          "variant": 0,
+          "values": ["调试日志保留期限", "30 天", "15 天", "已生效"],
+          "search": "调试日志保留期限30 天15 天已生效",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "data-saved-t0-r1",
+          "variant": 1,
+          "values": ["自动备份保留数量", "7 份", "14 份", "已生效"],
+          "search": "自动备份保留数量7 份14 份已生效",
+          "disabled": false,
+          "busy": false
+        },
+        {
+          "id": "data-saved-t0-r2",
+          "variant": 2,
+          "values": ["导出文件有效期", "24 小时", "12 小时", "已生效"],
+          "search": "导出文件有效期24 小时12 小时已生效",
+          "disabled": false,
+          "busy": false
+        }
+      ]
+    ],
+    "initial": {},
+    "stats": []
+  },
+  "station-created": {
+    "id": "station-created",
+    "parent": "stations",
+    "theme": "893bd834db",
+    "bodyClass": "dialog-page",
+    "fields": [],
+    "tables": [],
+    "initial": {},
+    "stats": []
+  }
+}

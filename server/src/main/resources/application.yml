@@ -1,0 +1,60 @@
+server:
+  address: 127.0.0.1
+  port: ${CLOUDWING_PORT:8080}
+  shutdown: graceful
+  error:
+    include-message: never
+    include-stacktrace: never
+spring:
+  profiles:
+    default: local
+  application:
+    name: cloudwing-server
+  datasource:
+    url: ${CLOUDWING_DB_URL}
+    username: ${CLOUDWING_DB_USERNAME}
+    password: ${CLOUDWING_DB_PASSWORD}
+    hikari:
+      maximum-pool-size: 12
+      connection-init-sql: "SET time_zone = '+00:00'"
+  flyway:
+    enabled: ${CLOUDWING_MIGRATE:false}
+    clean-disabled: true
+    baseline-on-migrate: false
+  jackson:
+    deserialization:
+      fail-on-unknown-properties: true
+    serialization:
+      write-dates-as-timestamps: false
+  main:
+    banner-mode: console
+mybatis-plus:
+  mapper-locations: classpath*:mapper/**/*.xml
+  configuration:
+    map-underscore-to-camel-case: true
+    jdbc-type-for-null: 'NULL'
+  global-config:
+    banner: true
+cloudwing:
+  registration-enabled: ${CLOUDWING_REGISTRATION_ENABLED:false}
+  operator-registration-invite-code: ${CLOUDWING_OPERATOR_REGISTRATION_INVITE_CODE:}
+  development-sms-code-enabled: ${CLOUDWING_DEVELOPMENT_SMS_CODE_ENABLED:false}
+  jwt-secret: ${CLOUDWING_JWT_SECRET}
+  token-seconds: ${CLOUDWING_TOKEN_SECONDS:3600}
+  mqtt-enabled: ${CLOUDWING_MQTT_ENABLED:true}
+  mqtt-uri: ${CLOUDWING_MQTT_URI:tcp://127.0.0.1:1883}
+  mqtt-client-id: ${CLOUDWING_MQTT_CLIENT_ID}
+  mqtt-local-development: ${CLOUDWING_MQTT_LOCAL_DEVELOPMENT:false}
+  command-seconds: ${CLOUDWING_COMMAND_SECONDS:60}
+  offline-seconds: ${CLOUDWING_OFFLINE_SECONDS:15}
+  exception-detection-enabled: ${CLOUDWING_EXCEPTION_DETECTION_ENABLED:true}
+  exception-battery-warning-pct: ${CLOUDWING_EXCEPTION_BATTERY_WARNING_PCT:30}
+  max-weight-kg: ${CLOUDWING_MAX_WEIGHT_KG:2}
+logging:
+  file:
+    name: ${CLOUDWING_LOG_FILE:target/logs/server.log}
+  logback:
+    rollingpolicy:
+      max-file-size: 10MB
+      max-history: 5
+      total-size-cap: 100MB

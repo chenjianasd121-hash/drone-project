@@ -1,0 +1,167 @@
+[
+  {
+    "file": "brand-logo.svg",
+    "source": "成品/用户/普通用户登录页面/assets/brand-logo.svg",
+    "method": "已确认公共素材原样复制",
+    "sha256": "4f5ec5a4b6f2ef7010e786ec13ec573e6b907c418b55a68302a1180f557b1b84"
+  },
+  {
+    "file": "brand-logo.png",
+    "source": "成品/用户/普通用户登录页面/assets/brand-logo.png",
+    "method": "已确认公共素材原样复制",
+    "sha256": "2f81ba2538e33cf84291d36e34d78f1595161490b19a3860c606aff95bf07da6"
+  },
+  {
+    "file": "brand-mark.svg",
+    "source": "成品/用户/普通用户登录页面/assets/brand-mark.svg",
+    "method": "已确认公共素材原样复制",
+    "sha256": "1fdc9c3f71a2db2b573010d37d0a62b524ca949b382cd5f66ceb4cc8ae3d7336"
+  },
+  {
+    "file": "brand-mark.png",
+    "source": "成品/用户/普通用户登录页面/assets/brand-mark.png",
+    "method": "已确认公共素材原样复制",
+    "sha256": "f3b0f16f17dd578a7fd37ba618ed892af80f8a1a0cc905a912f5c6ed412069f0"
+  },
+  {
+    "file": "input-phone.svg",
+    "source": "成品/用户/普通用户登录页面/assets/input-phone.svg",
+    "method": "已确认公共素材原样复制",
+    "sha256": "08a50f0098a3bc66882acfb30e66fdd85a26c442b7ef683af20e2155b87bfd51"
+  },
+  {
+    "file": "input-phone.png",
+    "source": "成品/用户/普通用户登录页面/assets/input-phone.png",
+    "method": "已确认公共素材原样复制",
+    "sha256": "4ea71766489c1f56fb34e207662f2a5cf2c8c9f43d35d1137f17016c35fb1b48"
+  },
+  {
+    "file": "password-visible.svg",
+    "source": "成品/用户/普通用户登录页面/assets/password-visible.svg",
+    "method": "已确认公共素材原样复制",
+    "sha256": "18d355f51c0cd31c6958a700762433d68272039f7e36eaf4e8255fd9d9ca1632"
+  },
+  {
+    "file": "password-visible.png",
+    "source": "成品/用户/普通用户登录页面/assets/password-visible.png",
+    "method": "已确认公共素材原样复制",
+    "sha256": "fc1ed3ab7af477a4ced62f7cd1844c29d377e0af015a695d4e5920d51963d8df"
+  },
+  {
+    "file": "password-hidden.svg",
+    "source": "成品/用户/普通用户登录页面/assets/password-hidden.svg",
+    "method": "已确认公共素材原样复制",
+    "sha256": "1f492828c2b22db60f55364baaa7d0e5c3c275fcbe9c4e3eba9e5f5d1a4ae947"
+  },
+  {
+    "file": "password-hidden.png",
+    "source": "成品/用户/普通用户登录页面/assets/password-hidden.png",
+    "method": "已确认公共素材原样复制",
+    "sha256": "6f192e4cc42fdb5be3cd7756f39c930075b65e682051cf5c7ac498333b67a03d"
+  },
+  {
+    "file": "recovery-background.png",
+    "source": "export/登录页面/背景图_登录页.png",
+    "dimensions": [1586, 992],
+    "method": "现有对应登录场景原图，未修改、未重绘、未锐化或预裁切",
+    "sha256": "ca0a2341f102e05166c2007df389c15fa4c664b1209358d66896fd4d46d8b184"
+  },
+  {
+    "file": "feature-phone-orange.svg",
+    "png": "feature-phone-orange.png",
+    "pngSize": [384, 384],
+    "transparent": true,
+    "method": "按本次三张参考图可见轮廓手工绘制的真实矢量，无位图嵌入"
+  },
+  {
+    "file": "feature-phone-green.svg",
+    "png": "feature-phone-green.png",
+    "pngSize": [384, 384],
+    "transparent": true,
+    "method": "按本次三张参考图可见轮廓手工绘制的真实矢量，无位图嵌入"
+  },
+  {
+    "file": "feature-identity-orange.svg",
+    "png": "feature-identity-orange.png",
+    "pngSize": [384, 384],
+    "transparent": true,
+    "method": "按本次三张参考图可见轮廓手工绘制的真实矢量，无位图嵌入"
+  },
+  {
+    "file": "feature-identity-green.svg",
+    "png": "feature-identity-green.png",
+    "pngSize": [384, 384],
+    "transparent": true,
+    "method": "按本次三张参考图可见轮廓手工绘制的真实矢量，无位图嵌入"
+  },
+  {
+    "file": "feature-reset.svg",
+    "png": "feature-reset.png",
+    "pngSize": [384, 384],
+    "transparent": true,
+    "method": "按本次三张参考图可见轮廓手工绘制的真实矢量，无位图嵌入"
+  },
+  {
+    "file": "shield-check-orange.svg",
+    "png": "shield-check-orange.png",
+    "pngSize": [384, 384],
+    "transparent": true,
+    "method": "按本次三张参考图可见轮廓手工绘制的真实矢量，无位图嵌入"
+  },
+  {
+    "file": "shield-lock-orange.svg",
+    "png": "shield-lock-orange.png",
+    "pngSize": [384, 384],
+    "transparent": true,
+    "method": "按本次三张参考图可见轮廓手工绘制的真实矢量，无位图嵌入"
+  },
+  {
+    "file": "shield-check-green.svg",
+    "png": "shield-check-green.png",
+    "pngSize": [384, 384],
+    "transparent": true,
+    "method": "按本次三张参考图可见轮廓手工绘制的真实矢量，无位图嵌入"
+  },
+  {
+    "file": "shield-check-blue.svg",
+    "png": "shield-check-blue.png",
+    "pngSize": [384, 384],
+    "transparent": true,
+    "method": "按本次三张参考图可见轮廓手工绘制的真实矢量，无位图嵌入"
+  },
+  {
+    "file": "shield-notice-orange.svg",
+    "png": "shield-notice-orange.png",
+    "pngSize": [384, 384],
+    "transparent": true,
+    "method": "按本次三张参考图可见轮廓手工绘制的真实矢量，无位图嵌入"
+  },
+  {
+    "file": "check-circle-green.svg",
+    "png": "check-circle-green.png",
+    "pngSize": [384, 384],
+    "transparent": true,
+    "method": "按本次三张参考图可见轮廓手工绘制的真实矢量，无位图嵌入"
+  },
+  {
+    "file": "check-circle-gray.svg",
+    "png": "check-circle-gray.png",
+    "pngSize": [384, 384],
+    "transparent": true,
+    "method": "按本次三张参考图可见轮廓手工绘制的真实矢量，无位图嵌入"
+  },
+  {
+    "file": "success-check.svg",
+    "png": "success-check.png",
+    "pngSize": [384, 384],
+    "transparent": true,
+    "method": "按本次三张参考图可见轮廓手工绘制的真实矢量，无位图嵌入"
+  },
+  {
+    "file": "captcha-noise.svg",
+    "png": "captcha-noise.png",
+    "pngSize": [600, 264],
+    "transparent": true,
+    "method": "按本次三张参考图可见轮廓手工绘制的真实矢量，无位图嵌入"
+  }
+]

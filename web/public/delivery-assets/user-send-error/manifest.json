@@ -1,0 +1,194 @@
+{
+  "reference": "export/用户/云翼乡递_校验错误页_导航统一.png",
+  "reused": [
+    {
+      "name": "brand-logo.svg",
+      "source": "..\\..\\首页\\首页\\assets\\brand-logo.svg",
+      "sha256": "4f5ec5a4b6f2ef7010e786ec13ec573e6b907c418b55a68302a1180f557b1b84"
+    },
+    {
+      "name": "brand-logo.png",
+      "source": "..\\..\\首页\\首页\\assets\\brand-logo.png",
+      "sha256": "2f81ba2538e33cf84291d36e34d78f1595161490b19a3860c606aff95bf07da6"
+    },
+    {
+      "name": "brand-mark.svg",
+      "source": "..\\..\\首页\\首页\\assets\\brand-mark.svg",
+      "sha256": "1fdc9c3f71a2db2b573010d37d0a62b524ca949b382cd5f66ceb4cc8ae3d7336"
+    },
+    {
+      "name": "brand-mark.png",
+      "source": "..\\..\\首页\\首页\\assets\\brand-mark.png",
+      "sha256": "f3b0f16f17dd578a7fd37ba618ed892af80f8a1a0cc905a912f5c6ed412069f0"
+    },
+    {
+      "name": "fonts/NotoSansSC-VF.ttf",
+      "source": "..\\..\\首页\\首页\\assets\\fonts\\NotoSansSC-VF.ttf",
+      "sha256": "763146584cf0710223441356b4395e279021b0806c196614377a7a0174ae074a"
+    },
+    {
+      "name": "fonts/OFL.txt",
+      "source": "..\\..\\首页\\首页\\assets\\fonts\\OFL.txt",
+      "sha256": "760eb2367844e6c3f700cc04ebf39ceb9a1a9678d8dd4633cb72184d1926ef19"
+    },
+    {
+      "name": "avatar-user.png",
+      "source": "..\\交成功页_导航统一\\assets\\avatar-user.png",
+      "sha256": "5289097013294792e41ccb8345df22fd05177724bf963a59ff12554f2de25874"
+    },
+    {
+      "name": "avatar-rebuilt-prompt.txt",
+      "source": "..\\交成功页_导航统一\\assets\\avatar-rebuilt-prompt.txt",
+      "sha256": "4df1f2c2ae7f7beef1ceeeb0e3a45f63dbaf5f700b41f34d0c0e06371d1bae2a"
+    },
+    {
+      "name": "chevron-down.svg",
+      "source": "..\\交成功页_导航统一\\assets\\chevron-down.svg",
+      "sha256": "1f9427e6ea268fe14eddab9279de8d9f6af4d4e16619ed81bd2d53181cae3f2d"
+    },
+    {
+      "name": "chevron-down.png",
+      "source": "..\\交成功页_导航统一\\assets\\chevron-down.png",
+      "sha256": "ffc1f41b46200c98dddd49bc9838d2031fb24fca87b7769d547979ea2c2d7772"
+    },
+    {
+      "name": "logout.svg",
+      "source": "..\\交成功页_导航统一\\assets\\logout.svg",
+      "sha256": "1d82278688f6c79ff56f3113659d6cb97a2b40652a985f1fb05326bfdcda7aeb"
+    },
+    {
+      "name": "logout.png",
+      "source": "..\\交成功页_导航统一\\assets\\logout.png",
+      "sha256": "9cc879e113c7caa88128957e76ae0fd71ee56439f4c77059fded94c6f49d1697"
+    },
+    {
+      "name": "origin-station.svg",
+      "source": "..\\交成功页_导航统一\\assets\\origin-station.svg",
+      "sha256": "329e5adb229666dd9a85b7b784830b8c501343dc8081124dc94ccc7f3f87a425"
+    },
+    {
+      "name": "origin-station.png",
+      "source": "..\\交成功页_导航统一\\assets\\origin-station.png",
+      "sha256": "7aad9d555c06a245b5466c0d3ec5742c3dc714c090e59fe50185d6a0e0286457"
+    },
+    {
+      "name": "destination-pad.svg",
+      "source": "..\\交成功页_导航统一\\assets\\destination-pad.svg",
+      "sha256": "72930664a5dae51fe27eb5713aad8f91e2827cd71f64de73e9b63ea8a2e6a0d4"
+    },
+    {
+      "name": "destination-pad.png",
+      "source": "..\\交成功页_导航统一\\assets\\destination-pad.png",
+      "sha256": "f872d60d40683fb0965571c94fbb880f2fd08fb89e22827081da4511d94001d6"
+    },
+    {
+      "name": "map-drone.svg",
+      "source": "..\\交成功页_导航统一\\assets\\map-drone.svg",
+      "sha256": "21d6c36a27d790c94dadb9c5d7cae6e2ebc49b076917dbcbb272442591d797c9"
+    },
+    {
+      "name": "map-drone.png",
+      "source": "..\\交成功页_导航统一\\assets\\map-drone.png",
+      "sha256": "041c11a988800ef1ac3bc93ae9f2bdf6be3a787be5136947611a99f6a7b64c33"
+    },
+    {
+      "name": "legend-route.svg",
+      "source": "..\\交成功页_导航统一\\assets\\legend-route.svg",
+      "sha256": "4b74ed29be8e179f2dfba4e57688065e7bb0a867ede8663120d3b2e29caa2aba"
+    },
+    {
+      "name": "legend-route.png",
+      "source": "..\\交成功页_导航统一\\assets\\legend-route.png",
+      "sha256": "80cf1b57b88e3ff8c54af03d86b969558fe6f7f880d0bb2d762bbe9a3dbfc43f"
+    },
+    {
+      "name": "route-map-background.png",
+      "source": "..\\我要寄件页\\assets\\route-map-background.png",
+      "sha256": "cf6c9cb146216a74b25aeb239ff9b957ccb99f79558524d339542ee17468434b"
+    },
+    {
+      "name": "route-map-background-prompt.txt",
+      "source": "..\\我要寄件页\\assets\\route-map-background-prompt.txt",
+      "sha256": "f2bc07f96641fcf9cf900774eaf57e9b9b23de2a506e98f808dd0cc221b7d09f"
+    }
+  ],
+  "redrawn": [
+    {
+      "name": "legend-origin",
+      "svg": "legend-origin.svg",
+      "png": "legend-origin.png",
+      "pngScale": 4
+    },
+    {
+      "name": "legend-node",
+      "svg": "legend-node.svg",
+      "png": "legend-node.png",
+      "pngScale": 4
+    },
+    {
+      "name": "error-circle",
+      "svg": "error-circle.svg",
+      "png": "error-circle.png",
+      "pngScale": 4
+    },
+    {
+      "name": "info-circle",
+      "svg": "info-circle.svg",
+      "png": "info-circle.png",
+      "pngScale": 4
+    },
+    {
+      "name": "instruction-shield",
+      "svg": "instruction-shield.svg",
+      "png": "instruction-shield.png",
+      "pngScale": 4
+    },
+    {
+      "name": "instruction-operator",
+      "svg": "instruction-operator.svg",
+      "png": "instruction-operator.png",
+      "pngScale": 4
+    },
+    {
+      "name": "instruction-search",
+      "svg": "instruction-search.svg",
+      "png": "instruction-search.png",
+      "pngScale": 4
+    },
+    {
+      "name": "instruction-clock",
+      "svg": "instruction-clock.svg",
+      "png": "instruction-clock.png",
+      "pngScale": 4
+    },
+    {
+      "name": "distance-arrow",
+      "svg": "distance-arrow.svg",
+      "png": "distance-arrow.png",
+      "pngScale": 4
+    },
+    {
+      "name": "selector-pad",
+      "svg": "selector-pad.svg",
+      "png": "selector-pad.png",
+      "pngScale": 4
+    },
+    {
+      "name": "selector-station",
+      "svg": "selector-station.svg",
+      "png": "selector-station.png",
+      "pngScale": 4
+    },
+    {
+      "name": "flight-route",
+      "svg": "flight-route.svg",
+      "png": "flight-route.png",
+      "pngScale": 4
+    }
+  ],
+  "limitations": [
+    "地图底图复用同一寄件地图的高清重建素材；局部等高线、树木与建筑不能视为原始母版。",
+    "头像沿用已交付页面的透明头像重建素材，低分辨率参考中的面部细节无法精确恢复。",
+    "图标为真实矢量路径，保留既有公共图标；微小阴影与线条可能有差异。"
+  ]
+}

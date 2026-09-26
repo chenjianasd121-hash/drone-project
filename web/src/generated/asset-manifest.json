@@ -1,0 +1,3792 @@
+[
+  {
+    "source": "ui/成品/成品/管理员/系统管理总览_导航展开版/assets/fonts/NotoSansSC-VF.ttf",
+    "url": "/assets/763146584cf07102.ttf",
+    "sha256": "763146584cf0710223441356b4395e279021b0806c196614377a7a0174ae074a"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统管理总览_导航展开版/assets/brand-mark.svg",
+    "url": "/assets/1fdc9c3f71a2db2b.svg",
+    "sha256": "1fdc9c3f71a2db2b573010d37d0a62b524ca949b382cd5f66ceb4cc8ae3d7336"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统管理总览_导航展开版/assets/brand-wordmark.svg",
+    "url": "/assets/de5c98663690cf07.svg",
+    "sha256": "de5c98663690cf071e56cbbbfbeb50e5e44a48be0332f67e330e8485ac7c2b6b"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统管理总览_导航展开版/assets/nav-home.svg",
+    "url": "/assets/8793fe763b6b97cc.svg",
+    "sha256": "8793fe763b6b97cc6321dae466b97779eaadfeaab51af4101ef1ea20ab2093a2"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统管理总览_导航展开版/assets/nav-user.svg",
+    "url": "/assets/eceeac919e28487d.svg",
+    "sha256": "eceeac919e28487d25d8965bd931bf8a442693f77e0bc2f78011cac776c0eae2"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统管理总览_导航展开版/assets/nav-operator.svg",
+    "url": "/assets/cfdd2d4bdcc00be3.svg",
+    "sha256": "cfdd2d4bdcc00be34e79f61ac9d42dd35f039cb2360057127563f88e148286ac"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统管理总览_导航展开版/assets/nav-role.svg",
+    "url": "/assets/c6fbb05faff91b9d.svg",
+    "sha256": "c6fbb05faff91b9d5c28fbc4284ad9b7b32aee598eb8d25f64e5b95dd9cd5f63"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统管理总览_导航展开版/assets/nav-drone.svg",
+    "url": "/assets/fa0fe569d0a1ddd5.svg",
+    "sha256": "fa0fe569d0a1ddd507a71ea92b25a3d93f4da4c88ed0be4bec756ac5ad469ac9"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统管理总览_导航展开版/assets/nav-agent.svg",
+    "url": "/assets/ceb0504d860073ff.svg",
+    "sha256": "ceb0504d860073ffd9ce1b9df2043f599f47362fa98a5f8d21ac7a0a0b5f114a"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统管理总览_导航展开版/assets/nav-station.svg",
+    "url": "/assets/860e42f5ddb1effa.svg",
+    "sha256": "860e42f5ddb1effa4234ed1b92972caa77b03f6ef16c60ffad8be264caea12ae"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统管理总览_导航展开版/assets/nav-pin.svg",
+    "url": "/assets/69f52d2527b06ac5.svg",
+    "sha256": "69f52d2527b06ac51fbd7ea052cdd8dac9da913e270326f26ddd611e50cc21c0"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统管理总览_导航展开版/assets/nav-mission.svg",
+    "url": "/assets/1e4c732a73efa208.svg",
+    "sha256": "1e4c732a73efa2082e0c92d32c792e6fca6a1437d5285e5b2429bb08159c55d1"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统管理总览_导航展开版/assets/nav-logs.svg",
+    "url": "/assets/6ef4b6d0bcb29cff.svg",
+    "sha256": "6ef4b6d0bcb29cff47c380636d858430ac9024b91dbe88e2ac8b8c3c9c5ae9ee"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统管理总览_导航展开版/assets/nav-settings.svg",
+    "url": "/assets/78503ff1d0855060.svg",
+    "sha256": "78503ff1d08550609b2cc419b0aac927bda232fd8cbd3491d1359852c6785c9b"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统管理总览_导航展开版/assets/system-shield.svg",
+    "url": "/assets/ff65c50e030dc7c9.svg",
+    "sha256": "ff65c50e030dc7c9d407bb7fe41747d036b86ecd0036f72a89b930e55ac1d50d"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统管理总览_导航展开版/assets/search.svg",
+    "url": "/assets/cb6488ed1b666cef.svg",
+    "sha256": "cb6488ed1b666cefc7be71de774475bc7b3d084cccf15a5d3d9856e1a0ae8652"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统管理总览_导航展开版/assets/bell.svg",
+    "url": "/assets/762f2dfc79012255.svg",
+    "sha256": "762f2dfc79012255cc204e9f7b2b8f13566b644621f6b97629830ead03ffdc77"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统管理总览_导航展开版/assets/admin-avatar.svg",
+    "url": "/assets/29100c8294a0cc96.svg",
+    "sha256": "29100c8294a0cc96c00a966031bff9430a5464c77ed3634d0685c731ce3b544d"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统管理总览_导航展开版/assets/refresh.svg",
+    "url": "/assets/f7208f561dd104e8.svg",
+    "sha256": "f7208f561dd104e80790cbed446d3dafbb520b7c0392bb95f3fe18118494d8e4"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统管理总览_导航展开版/assets/stat-account.svg",
+    "url": "/assets/8395c7d2ccfdc53e.svg",
+    "sha256": "8395c7d2ccfdc53eb7c51186da8cfbbd087ab58c86ec180ddd9a493efcb28840"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统管理总览_导航展开版/assets/stat-station.svg",
+    "url": "/assets/1c0e7db13b39f900.svg",
+    "sha256": "1c0e7db13b39f900d89a6db0c319980a89cf6718679187836d408b241d3e3f47"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统管理总览_导航展开版/assets/stat-drone.svg",
+    "url": "/assets/4189b8d18819fb48.svg",
+    "sha256": "4189b8d18819fb48af422704f176daea0696a6c19cba877c3953868df0d605b3"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统管理总览_导航展开版/assets/stat-mission.svg",
+    "url": "/assets/b0b417221d90f35b.svg",
+    "sha256": "b0b417221d90f35ba83577cc151183cc55d4f49e7a3159c825438a01f0ecfe15"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统管理总览_导航展开版/assets/map-station.svg",
+    "url": "/assets/1b1add4ca5541104.svg",
+    "sha256": "1b1add4ca5541104895e89a004462b8abfbd508fc4a10009085150d1a0ef69fc"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统管理总览_导航展开版/assets/map-pin.svg",
+    "url": "/assets/fab4c2fcc601e150.svg",
+    "sha256": "fab4c2fcc601e150e8a932fc337679d569b7235a649cfa19e6f6d112c267eb13"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统管理总览_导航展开版/assets/overview-map-base.png",
+    "url": "/assets/58026620176795bb.png",
+    "sha256": "58026620176795bbb64a06471a4ad6bf7769aa8d5310656d4609e49c0fee9afd"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统管理总览_导航展开版/assets/map-route.svg",
+    "url": "/assets/c9ba4bcb17fbd985.svg",
+    "sha256": "c9ba4bcb17fbd98565b340b4881842999b0ce3fb611713044453364f95df1fab"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统管理总览_导航展开版/assets/map-drone.svg",
+    "url": "/assets/072fa018de854569.svg",
+    "sha256": "072fa018de8545694384bffac9709142620dff491ccb5b23d9aeedb447cc9d76"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统管理总览_导航展开版/assets/pending-user.svg",
+    "url": "/assets/22f334da7e0db0c8.svg",
+    "sha256": "22f334da7e0db0c8e422a27dfaa1794ed1b410d318c1a239fa820952e7a39e24"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统管理总览_导航展开版/assets/pending-warning.svg",
+    "url": "/assets/e2dd6ce3f401d86c.svg",
+    "sha256": "e2dd6ce3f401d86c33308a6ee5d0abdfdb0c06608a7906846c7c67f1477c96ec"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统管理总览_导航展开版/assets/pending-alarm.svg",
+    "url": "/assets/22e6e8595fd9962d.svg",
+    "sha256": "22e6e8595fd9962dd0ef8aabb45651de817c85612329c2ccb16ab4d3751f9c6d"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统管理总览_导航展开版/assets/battery.svg",
+    "url": "/assets/bc0ba74d9576648d.svg",
+    "sha256": "bc0ba74d9576648def266ed9e908452e4ffe8e0658ad99cbc78d1f533d0b18a1"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统管理总览_导航展开版/assets/audit-login.svg",
+    "url": "/assets/dc927f8ae9e7fef1.svg",
+    "sha256": "dc927f8ae9e7fef1aa7e3965b350df0cfec2d3a11975bc632ae3253e141bae31"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统管理总览_导航展开版/assets/trend-blue.svg",
+    "url": "/assets/ba54e8bbd20236f5.svg",
+    "sha256": "ba54e8bbd20236f5e28cb3920e875cc4c69b674877f6ecf29beeb4469452ca79"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统管理总览_导航展开版/assets/audit-warning.svg",
+    "url": "/assets/83027638f7b30354.svg",
+    "sha256": "83027638f7b30354f2f89f68c229849e1fef0ee072a16128e6d240977bb73519"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统管理总览_导航展开版/assets/trend-orange.svg",
+    "url": "/assets/f6d5a724dc2f1738.svg",
+    "sha256": "f6d5a724dc2f1738858cd6625838d519f1bf547a7e27c50f281a215f21671354"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统管理总览_导航展开版/assets/audit-permission.svg",
+    "url": "/assets/84e3638fbbb47169.svg",
+    "sha256": "84e3638fbbb47169f877a9e0b2e5cb0cad9c4545db08be827b591bba64acc23b"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统管理总览_导航展开版/assets/trend-green.svg",
+    "url": "/assets/eda68516d66c8164.svg",
+    "sha256": "eda68516d66c816462bc1cfec1d6dbd239a3229c7e035b974d672dfe469f54e5"
+  },
+  {
+    "source": "ui/成品/成品/管理员/普通用户管理/普通用户管理/assets/fonts/NotoSansSC-VF.ttf",
+    "url": "/assets/763146584cf07102.ttf",
+    "sha256": "763146584cf0710223441356b4395e279021b0806c196614377a7a0174ae074a"
+  },
+  {
+    "source": "ui/成品/成品/管理员/普通用户管理/普通用户管理/assets/brand-mark.svg",
+    "url": "/assets/1fdc9c3f71a2db2b.svg",
+    "sha256": "1fdc9c3f71a2db2b573010d37d0a62b524ca949b382cd5f66ceb4cc8ae3d7336"
+  },
+  {
+    "source": "ui/成品/成品/管理员/普通用户管理/普通用户管理/assets/brand-wordmark.svg",
+    "url": "/assets/de5c98663690cf07.svg",
+    "sha256": "de5c98663690cf071e56cbbbfbeb50e5e44a48be0332f67e330e8485ac7c2b6b"
+  },
+  {
+    "source": "ui/成品/成品/管理员/普通用户管理/普通用户管理/assets/nav-home.svg",
+    "url": "/assets/2d3069eacdd7ec96.svg",
+    "sha256": "2d3069eacdd7ec963a1f258a9df82172a52e540b8ce42062613e9951d32443d6"
+  },
+  {
+    "source": "ui/成品/成品/管理员/普通用户管理/普通用户管理/assets/nav-user-active.svg",
+    "url": "/assets/6282b6a2164256f7.svg",
+    "sha256": "6282b6a2164256f7efecf4ca3272f709ba56082746e756f55271c1672f94bb1c"
+  },
+  {
+    "source": "ui/成品/成品/管理员/普通用户管理/普通用户管理/assets/nav-operator.svg",
+    "url": "/assets/cfdd2d4bdcc00be3.svg",
+    "sha256": "cfdd2d4bdcc00be34e79f61ac9d42dd35f039cb2360057127563f88e148286ac"
+  },
+  {
+    "source": "ui/成品/成品/管理员/普通用户管理/普通用户管理/assets/nav-role.svg",
+    "url": "/assets/c6fbb05faff91b9d.svg",
+    "sha256": "c6fbb05faff91b9d5c28fbc4284ad9b7b32aee598eb8d25f64e5b95dd9cd5f63"
+  },
+  {
+    "source": "ui/成品/成品/管理员/普通用户管理/普通用户管理/assets/nav-drone.svg",
+    "url": "/assets/fa0fe569d0a1ddd5.svg",
+    "sha256": "fa0fe569d0a1ddd507a71ea92b25a3d93f4da4c88ed0be4bec756ac5ad469ac9"
+  },
+  {
+    "source": "ui/成品/成品/管理员/普通用户管理/普通用户管理/assets/nav-agent.svg",
+    "url": "/assets/ceb0504d860073ff.svg",
+    "sha256": "ceb0504d860073ffd9ce1b9df2043f599f47362fa98a5f8d21ac7a0a0b5f114a"
+  },
+  {
+    "source": "ui/成品/成品/管理员/普通用户管理/普通用户管理/assets/nav-station.svg",
+    "url": "/assets/860e42f5ddb1effa.svg",
+    "sha256": "860e42f5ddb1effa4234ed1b92972caa77b03f6ef16c60ffad8be264caea12ae"
+  },
+  {
+    "source": "ui/成品/成品/管理员/普通用户管理/普通用户管理/assets/nav-pin.svg",
+    "url": "/assets/69f52d2527b06ac5.svg",
+    "sha256": "69f52d2527b06ac51fbd7ea052cdd8dac9da913e270326f26ddd611e50cc21c0"
+  },
+  {
+    "source": "ui/成品/成品/管理员/普通用户管理/普通用户管理/assets/nav-mission.svg",
+    "url": "/assets/1e4c732a73efa208.svg",
+    "sha256": "1e4c732a73efa2082e0c92d32c792e6fca6a1437d5285e5b2429bb08159c55d1"
+  },
+  {
+    "source": "ui/成品/成品/管理员/普通用户管理/普通用户管理/assets/nav-logs.svg",
+    "url": "/assets/6ef4b6d0bcb29cff.svg",
+    "sha256": "6ef4b6d0bcb29cff47c380636d858430ac9024b91dbe88e2ac8b8c3c9c5ae9ee"
+  },
+  {
+    "source": "ui/成品/成品/管理员/普通用户管理/普通用户管理/assets/nav-settings.svg",
+    "url": "/assets/78503ff1d0855060.svg",
+    "sha256": "78503ff1d08550609b2cc419b0aac927bda232fd8cbd3491d1359852c6785c9b"
+  },
+  {
+    "source": "ui/成品/成品/管理员/普通用户管理/普通用户管理/assets/system-shield.svg",
+    "url": "/assets/ff65c50e030dc7c9.svg",
+    "sha256": "ff65c50e030dc7c9d407bb7fe41747d036b86ecd0036f72a89b930e55ac1d50d"
+  },
+  {
+    "source": "ui/成品/成品/管理员/普通用户管理/普通用户管理/assets/search.svg",
+    "url": "/assets/cb6488ed1b666cef.svg",
+    "sha256": "cb6488ed1b666cefc7be71de774475bc7b3d084cccf15a5d3d9856e1a0ae8652"
+  },
+  {
+    "source": "ui/成品/成品/管理员/普通用户管理/普通用户管理/assets/bell.svg",
+    "url": "/assets/762f2dfc79012255.svg",
+    "sha256": "762f2dfc79012255cc204e9f7b2b8f13566b644621f6b97629830ead03ffdc77"
+  },
+  {
+    "source": "ui/成品/成品/管理员/普通用户管理/普通用户管理/assets/admin-avatar.svg",
+    "url": "/assets/29100c8294a0cc96.svg",
+    "sha256": "29100c8294a0cc96c00a966031bff9430a5464c77ed3634d0685c731ce3b544d"
+  },
+  {
+    "source": "ui/成品/成品/管理员/普通用户管理/普通用户管理/assets/users-all.svg",
+    "url": "/assets/f40e6c75dd832ddf.svg",
+    "sha256": "f40e6c75dd832ddfaeeed7fbc5ed1834fa07b12ab60b257e2dbe968823c4ce28"
+  },
+  {
+    "source": "ui/成品/成品/管理员/普通用户管理/普通用户管理/assets/users-normal.svg",
+    "url": "/assets/755dc29fe066e8ba.svg",
+    "sha256": "755dc29fe066e8ba62c2a6f8402dd31445734120a1088ef333589e1b18f89c4a"
+  },
+  {
+    "source": "ui/成品/成品/管理员/普通用户管理/普通用户管理/assets/users-added.svg",
+    "url": "/assets/a72ddbc98287783c.svg",
+    "sha256": "a72ddbc98287783c6af1eec25197f15642ab4f9abb70114bbfec23b0682d050a"
+  },
+  {
+    "source": "ui/成品/成品/管理员/普通用户管理/普通用户管理/assets/users-disabled.svg",
+    "url": "/assets/559900bc0bed7662.svg",
+    "sha256": "559900bc0bed7662624766e032fe122c82c7f9de13d9b1106621dc58e6c777b7"
+  },
+  {
+    "source": "ui/成品/成品/管理员/普通用户管理/普通用户管理/assets/chevron-down.svg",
+    "url": "/assets/3e3dd2583ae9113e.svg",
+    "sha256": "3e3dd2583ae9113e2052375407774784d5f417a8ff6357367a217601d8b43b76"
+  },
+  {
+    "source": "ui/成品/成品/管理员/普通用户管理/普通用户管理/assets/calendar.svg",
+    "url": "/assets/4aabc4a722473cf2.svg",
+    "sha256": "4aabc4a722473cf2db7f61ba667c39975facd51ec2d87074ce447ca52bd7ed38"
+  },
+  {
+    "source": "ui/成品/成品/管理员/普通用户管理/普通用户管理/assets/user-avatar-1.svg",
+    "url": "/assets/3e27dd135d364779.svg",
+    "sha256": "3e27dd135d36477955505f0895543f43420e59f3c7fd19ee6430b743452ac1f8"
+  },
+  {
+    "source": "ui/成品/成品/管理员/普通用户管理/普通用户管理/assets/user-avatar-2.svg",
+    "url": "/assets/73228386db96756c.svg",
+    "sha256": "73228386db96756cd40522ea5479b903d7e06ff3141b335e1b8c5a3ab759952b"
+  },
+  {
+    "source": "ui/成品/成品/管理员/普通用户管理/普通用户管理/assets/user-avatar-3.svg",
+    "url": "/assets/091448958b579062.svg",
+    "sha256": "091448958b57906292cedf11b46e81a4404b5ad63591f492746076dee277fe30"
+  },
+  {
+    "source": "ui/成品/成品/管理员/普通用户管理/普通用户管理/assets/user-avatar-4.svg",
+    "url": "/assets/1856778f4c3ce665.svg",
+    "sha256": "1856778f4c3ce665f90522d5139f64c5837194a6d8a056041d222cf960e087e9"
+  },
+  {
+    "source": "ui/成品/成品/管理员/普通用户管理/普通用户管理/assets/user-avatar-5.svg",
+    "url": "/assets/037a4e8c16347ece.svg",
+    "sha256": "037a4e8c16347ece89556c4b4ae16a66224714c21e772f2e45a5ab7a51d5d108"
+  },
+  {
+    "source": "ui/成品/成品/管理员/普通用户管理/普通用户管理/assets/more.svg",
+    "url": "/assets/7c4399381dc18c63.svg",
+    "sha256": "7c4399381dc18c631010ea10df1743e585eeefdcabcb7a4488bdfb6f51152fcf"
+  },
+  {
+    "source": "ui/成品/成品/管理员/普通用户管理/普通用户管理/assets/circle-info.svg",
+    "url": "/assets/7d000ef9e7ff1be5.svg",
+    "sha256": "7d000ef9e7ff1be5ffc93d90b41461740c63a380255edb637bfe583c6f531b06"
+  },
+  {
+    "source": "ui/成品/成品/管理员/调度运营/调度运营管理/assets/fonts/NotoSansSC-VF.ttf",
+    "url": "/assets/763146584cf07102.ttf",
+    "sha256": "763146584cf0710223441356b4395e279021b0806c196614377a7a0174ae074a"
+  },
+  {
+    "source": "ui/成品/成品/管理员/调度运营/调度运营管理/assets/brand-mark.svg",
+    "url": "/assets/1fdc9c3f71a2db2b.svg",
+    "sha256": "1fdc9c3f71a2db2b573010d37d0a62b524ca949b382cd5f66ceb4cc8ae3d7336"
+  },
+  {
+    "source": "ui/成品/成品/管理员/调度运营/调度运营管理/assets/brand-wordmark.svg",
+    "url": "/assets/de5c98663690cf07.svg",
+    "sha256": "de5c98663690cf071e56cbbbfbeb50e5e44a48be0332f67e330e8485ac7c2b6b"
+  },
+  {
+    "source": "ui/成品/成品/管理员/调度运营/调度运营管理/assets/nav-home.svg",
+    "url": "/assets/2d3069eacdd7ec96.svg",
+    "sha256": "2d3069eacdd7ec963a1f258a9df82172a52e540b8ce42062613e9951d32443d6"
+  },
+  {
+    "source": "ui/成品/成品/管理员/调度运营/调度运营管理/assets/nav-user.svg",
+    "url": "/assets/eceeac919e28487d.svg",
+    "sha256": "eceeac919e28487d25d8965bd931bf8a442693f77e0bc2f78011cac776c0eae2"
+  },
+  {
+    "source": "ui/成品/成品/管理员/调度运营/调度运营管理/assets/nav-operator-active.svg",
+    "url": "/assets/7c5f23d4ca8bbd0d.svg",
+    "sha256": "7c5f23d4ca8bbd0dbd3ec87e47b298ffb1bc7d65e115724b609efb947baab2c7"
+  },
+  {
+    "source": "ui/成品/成品/管理员/调度运营/调度运营管理/assets/nav-role.svg",
+    "url": "/assets/f457633dfb06d8bf.svg",
+    "sha256": "f457633dfb06d8bf12d08eb54fcca7dd5d8d837e993cc254647a9f9daf4099e4"
+  },
+  {
+    "source": "ui/成品/成品/管理员/调度运营/调度运营管理/assets/nav-drone.svg",
+    "url": "/assets/fa0fe569d0a1ddd5.svg",
+    "sha256": "fa0fe569d0a1ddd507a71ea92b25a3d93f4da4c88ed0be4bec756ac5ad469ac9"
+  },
+  {
+    "source": "ui/成品/成品/管理员/调度运营/调度运营管理/assets/nav-agent.svg",
+    "url": "/assets/5ae5a8ccb2aa6d06.svg",
+    "sha256": "5ae5a8ccb2aa6d06ff9945bc28febc608cdbcb6aabbc842528adee308a258d17"
+  },
+  {
+    "source": "ui/成品/成品/管理员/调度运营/调度运营管理/assets/nav-station.svg",
+    "url": "/assets/860e42f5ddb1effa.svg",
+    "sha256": "860e42f5ddb1effa4234ed1b92972caa77b03f6ef16c60ffad8be264caea12ae"
+  },
+  {
+    "source": "ui/成品/成品/管理员/调度运营/调度运营管理/assets/nav-pin.svg",
+    "url": "/assets/69f52d2527b06ac5.svg",
+    "sha256": "69f52d2527b06ac51fbd7ea052cdd8dac9da913e270326f26ddd611e50cc21c0"
+  },
+  {
+    "source": "ui/成品/成品/管理员/调度运营/调度运营管理/assets/nav-mission.svg",
+    "url": "/assets/1e4c732a73efa208.svg",
+    "sha256": "1e4c732a73efa2082e0c92d32c792e6fca6a1437d5285e5b2429bb08159c55d1"
+  },
+  {
+    "source": "ui/成品/成品/管理员/调度运营/调度运营管理/assets/nav-logs.svg",
+    "url": "/assets/6ef4b6d0bcb29cff.svg",
+    "sha256": "6ef4b6d0bcb29cff47c380636d858430ac9024b91dbe88e2ac8b8c3c9c5ae9ee"
+  },
+  {
+    "source": "ui/成品/成品/管理员/调度运营/调度运营管理/assets/nav-settings.svg",
+    "url": "/assets/78503ff1d0855060.svg",
+    "sha256": "78503ff1d08550609b2cc419b0aac927bda232fd8cbd3491d1359852c6785c9b"
+  },
+  {
+    "source": "ui/成品/成品/管理员/调度运营/调度运营管理/assets/system-shield.svg",
+    "url": "/assets/ff65c50e030dc7c9.svg",
+    "sha256": "ff65c50e030dc7c9d407bb7fe41747d036b86ecd0036f72a89b930e55ac1d50d"
+  },
+  {
+    "source": "ui/成品/成品/管理员/调度运营/调度运营管理/assets/search.svg",
+    "url": "/assets/cb6488ed1b666cef.svg",
+    "sha256": "cb6488ed1b666cefc7be71de774475bc7b3d084cccf15a5d3d9856e1a0ae8652"
+  },
+  {
+    "source": "ui/成品/成品/管理员/调度运营/调度运营管理/assets/bell.svg",
+    "url": "/assets/762f2dfc79012255.svg",
+    "sha256": "762f2dfc79012255cc204e9f7b2b8f13566b644621f6b97629830ead03ffdc77"
+  },
+  {
+    "source": "ui/成品/成品/管理员/调度运营/调度运营管理/assets/admin-avatar.svg",
+    "url": "/assets/29100c8294a0cc96.svg",
+    "sha256": "29100c8294a0cc96c00a966031bff9430a5464c77ed3634d0685c731ce3b544d"
+  },
+  {
+    "source": "ui/成品/成品/管理员/调度运营/调度运营管理/assets/stat-all.svg",
+    "url": "/assets/3217c143593b5781.svg",
+    "sha256": "3217c143593b57811410b8888c16e1dbdc8ca1fdfb16f27115f4315bbd8d4f08"
+  },
+  {
+    "source": "ui/成品/成品/管理员/调度运营/调度运营管理/assets/stat-normal.svg",
+    "url": "/assets/9563512e3a2d5039.svg",
+    "sha256": "9563512e3a2d5039fadf239cac3c246b2759c1307e8b0e87f80762585de3d40f"
+  },
+  {
+    "source": "ui/成品/成品/管理员/调度运营/调度运营管理/assets/stat-pending.svg",
+    "url": "/assets/6fb35e3cad928e81.svg",
+    "sha256": "6fb35e3cad928e81e479016dc275dd47d66ca4d90ad419392215e0bb111765ea"
+  },
+  {
+    "source": "ui/成品/成品/管理员/调度运营/调度运营管理/assets/stat-disabled.svg",
+    "url": "/assets/0a1dc426b34ad567.svg",
+    "sha256": "0a1dc426b34ad567f9caa7d1ecfb1f555c712d12a2f7a93fd9d629d8c5e0b023"
+  },
+  {
+    "source": "ui/成品/成品/管理员/调度运营/调度运营管理/assets/avatar-1.svg",
+    "url": "/assets/c6ff161ff8c778af.svg",
+    "sha256": "c6ff161ff8c778af9f57b1e51b6aedc5ea1b70b4ac4587fb39e980e2d94b5e6c"
+  },
+  {
+    "source": "ui/成品/成品/管理员/调度运营/调度运营管理/assets/avatar-2.svg",
+    "url": "/assets/8d92c051b800a994.svg",
+    "sha256": "8d92c051b800a9948f657f851487cc2cc62bca31febe9562d8d310b45dc33af7"
+  },
+  {
+    "source": "ui/成品/成品/管理员/调度运营/调度运营管理/assets/avatar-3.svg",
+    "url": "/assets/a4a7d5d1736fe126.svg",
+    "sha256": "a4a7d5d1736fe126eb5e92685c1058d258cf05d6ff45ff06c47e9167a96eea3a"
+  },
+  {
+    "source": "ui/成品/成品/管理员/调度运营/调度运营管理/assets/avatar-4.svg",
+    "url": "/assets/89a0125fe7ca4390.svg",
+    "sha256": "89a0125fe7ca439010626f2e1a943f7290dd098d8fe54d6a0c5b8a169240ef23"
+  },
+  {
+    "source": "ui/成品/成品/管理员/调度运营/调度运营管理/assets/avatar-5.svg",
+    "url": "/assets/563786411c7f1841.svg",
+    "sha256": "563786411c7f1841a9862927f1f82263cddba5657221a88045782ef41e99a7de"
+  },
+  {
+    "source": "ui/成品/成品/管理员/调度运营/调度运营管理/assets/info.svg",
+    "url": "/assets/d0541702a72b817f.svg",
+    "sha256": "d0541702a72b817f4434b34b225adedadcfa59f50eb1821f9f83131426395e2e"
+  },
+  {
+    "source": "ui/成品/成品/管理员/调度运营/调度运营注册申请/assets/brand-mark.svg",
+    "url": "/assets/1fdc9c3f71a2db2b.svg",
+    "sha256": "1fdc9c3f71a2db2b573010d37d0a62b524ca949b382cd5f66ceb4cc8ae3d7336"
+  },
+  {
+    "source": "ui/成品/成品/管理员/调度运营/调度运营注册申请/assets/brand-wordmark.svg",
+    "url": "/assets/de5c98663690cf07.svg",
+    "sha256": "de5c98663690cf071e56cbbbfbeb50e5e44a48be0332f67e330e8485ac7c2b6b"
+  },
+  {
+    "source": "ui/成品/成品/管理员/调度运营/调度运营注册申请/assets/nav-home.svg",
+    "url": "/assets/2d3069eacdd7ec96.svg",
+    "sha256": "2d3069eacdd7ec963a1f258a9df82172a52e540b8ce42062613e9951d32443d6"
+  },
+  {
+    "source": "ui/成品/成品/管理员/调度运营/调度运营注册申请/assets/nav-user.svg",
+    "url": "/assets/eceeac919e28487d.svg",
+    "sha256": "eceeac919e28487d25d8965bd931bf8a442693f77e0bc2f78011cac776c0eae2"
+  },
+  {
+    "source": "ui/成品/成品/管理员/调度运营/调度运营注册申请/assets/nav-operator-active.svg",
+    "url": "/assets/7c5f23d4ca8bbd0d.svg",
+    "sha256": "7c5f23d4ca8bbd0dbd3ec87e47b298ffb1bc7d65e115724b609efb947baab2c7"
+  },
+  {
+    "source": "ui/成品/成品/管理员/调度运营/调度运营注册申请/assets/nav-role.svg",
+    "url": "/assets/f457633dfb06d8bf.svg",
+    "sha256": "f457633dfb06d8bf12d08eb54fcca7dd5d8d837e993cc254647a9f9daf4099e4"
+  },
+  {
+    "source": "ui/成品/成品/管理员/调度运营/调度运营注册申请/assets/nav-drone.svg",
+    "url": "/assets/fa0fe569d0a1ddd5.svg",
+    "sha256": "fa0fe569d0a1ddd507a71ea92b25a3d93f4da4c88ed0be4bec756ac5ad469ac9"
+  },
+  {
+    "source": "ui/成品/成品/管理员/调度运营/调度运营注册申请/assets/nav-agent.svg",
+    "url": "/assets/5ae5a8ccb2aa6d06.svg",
+    "sha256": "5ae5a8ccb2aa6d06ff9945bc28febc608cdbcb6aabbc842528adee308a258d17"
+  },
+  {
+    "source": "ui/成品/成品/管理员/调度运营/调度运营注册申请/assets/nav-station.svg",
+    "url": "/assets/860e42f5ddb1effa.svg",
+    "sha256": "860e42f5ddb1effa4234ed1b92972caa77b03f6ef16c60ffad8be264caea12ae"
+  },
+  {
+    "source": "ui/成品/成品/管理员/调度运营/调度运营注册申请/assets/nav-pin.svg",
+    "url": "/assets/69f52d2527b06ac5.svg",
+    "sha256": "69f52d2527b06ac51fbd7ea052cdd8dac9da913e270326f26ddd611e50cc21c0"
+  },
+  {
+    "source": "ui/成品/成品/管理员/调度运营/调度运营注册申请/assets/nav-mission.svg",
+    "url": "/assets/1e4c732a73efa208.svg",
+    "sha256": "1e4c732a73efa2082e0c92d32c792e6fca6a1437d5285e5b2429bb08159c55d1"
+  },
+  {
+    "source": "ui/成品/成品/管理员/调度运营/调度运营注册申请/assets/nav-logs.svg",
+    "url": "/assets/6ef4b6d0bcb29cff.svg",
+    "sha256": "6ef4b6d0bcb29cff47c380636d858430ac9024b91dbe88e2ac8b8c3c9c5ae9ee"
+  },
+  {
+    "source": "ui/成品/成品/管理员/调度运营/调度运营注册申请/assets/nav-settings.svg",
+    "url": "/assets/78503ff1d0855060.svg",
+    "sha256": "78503ff1d08550609b2cc419b0aac927bda232fd8cbd3491d1359852c6785c9b"
+  },
+  {
+    "source": "ui/成品/成品/管理员/调度运营/调度运营注册申请/assets/system-shield.svg",
+    "url": "/assets/ff65c50e030dc7c9.svg",
+    "sha256": "ff65c50e030dc7c9d407bb7fe41747d036b86ecd0036f72a89b930e55ac1d50d"
+  },
+  {
+    "source": "ui/成品/成品/管理员/调度运营/调度运营注册申请/assets/search.svg",
+    "url": "/assets/cb6488ed1b666cef.svg",
+    "sha256": "cb6488ed1b666cefc7be71de774475bc7b3d084cccf15a5d3d9856e1a0ae8652"
+  },
+  {
+    "source": "ui/成品/成品/管理员/调度运营/调度运营注册申请/assets/bell.svg",
+    "url": "/assets/762f2dfc79012255.svg",
+    "sha256": "762f2dfc79012255cc204e9f7b2b8f13566b644621f6b97629830ead03ffdc77"
+  },
+  {
+    "source": "ui/成品/成品/管理员/调度运营/调度运营注册申请/assets/admin-avatar.svg",
+    "url": "/assets/29100c8294a0cc96.svg",
+    "sha256": "29100c8294a0cc96c00a966031bff9430a5464c77ed3634d0685c731ce3b544d"
+  },
+  {
+    "source": "ui/成品/成品/管理员/调度运营/调度运营注册申请/assets/stat-all.svg",
+    "url": "/assets/3217c143593b5781.svg",
+    "sha256": "3217c143593b57811410b8888c16e1dbdc8ca1fdfb16f27115f4315bbd8d4f08"
+  },
+  {
+    "source": "ui/成品/成品/管理员/调度运营/调度运营注册申请/assets/stat-normal.svg",
+    "url": "/assets/9563512e3a2d5039.svg",
+    "sha256": "9563512e3a2d5039fadf239cac3c246b2759c1307e8b0e87f80762585de3d40f"
+  },
+  {
+    "source": "ui/成品/成品/管理员/调度运营/调度运营注册申请/assets/stat-pending.svg",
+    "url": "/assets/6fb35e3cad928e81.svg",
+    "sha256": "6fb35e3cad928e81e479016dc275dd47d66ca4d90ad419392215e0bb111765ea"
+  },
+  {
+    "source": "ui/成品/成品/管理员/调度运营/调度运营注册申请/assets/stat-disabled.svg",
+    "url": "/assets/0a1dc426b34ad567.svg",
+    "sha256": "0a1dc426b34ad567f9caa7d1ecfb1f555c712d12a2f7a93fd9d629d8c5e0b023"
+  },
+  {
+    "source": "ui/成品/成品/管理员/调度运营/调度运营注册申请/assets/calendar.svg",
+    "url": "/assets/08146984ae234e29.svg",
+    "sha256": "08146984ae234e29753f590fea06230c2aa69f84b447b013521b2f0a2fafe2ac"
+  },
+  {
+    "source": "ui/成品/成品/管理员/调度运营/调度运营注册申请/assets/app-avatar-1.svg",
+    "url": "/assets/acd060e2ee5e0fa3.svg",
+    "sha256": "acd060e2ee5e0fa3c910bcf0c8727e8448afc9b5e5fbf94e261f23e7b00b3b1a"
+  },
+  {
+    "source": "ui/成品/成品/管理员/调度运营/调度运营注册申请/assets/app-avatar-2.svg",
+    "url": "/assets/f6e0ec1fcc2c3954.svg",
+    "sha256": "f6e0ec1fcc2c39545d05f5f849dea7ee290f1fd859b5d3e2ef9c872fe1b9eadd"
+  },
+  {
+    "source": "ui/成品/成品/管理员/调度运营/调度运营注册申请/assets/app-avatar-3.svg",
+    "url": "/assets/9aed9ab262be10db.svg",
+    "sha256": "9aed9ab262be10db43cce12387ef9585acd804fb07b3d8686cb20f4f732954fd"
+  },
+  {
+    "source": "ui/成品/成品/管理员/调度运营/调度运营注册申请/assets/app-avatar-4.svg",
+    "url": "/assets/8b7e72fb2f67564a.svg",
+    "sha256": "8b7e72fb2f67564afba0ac3bb9407baaf78912cde061e1244677201cf0609c29"
+  },
+  {
+    "source": "ui/成品/成品/管理员/调度运营/调度运营注册申请/assets/app-avatar-5.svg",
+    "url": "/assets/38ca0488698d52e4.svg",
+    "sha256": "38ca0488698d52e4c26945095341f68abd1da70617c57441c467b9a6a13f9e7d"
+  },
+  {
+    "source": "ui/成品/成品/管理员/调度运营/调度运营注册申请/assets/info.svg",
+    "url": "/assets/d0541702a72b817f.svg",
+    "sha256": "d0541702a72b817f4434b34b225adedadcfa59f50eb1821f9f83131426395e2e"
+  },
+  {
+    "source": "ui/成品/成品/管理员/角色权限管理主页面/assets/fonts/NotoSansSC-VF.ttf",
+    "url": "/assets/763146584cf07102.ttf",
+    "sha256": "763146584cf0710223441356b4395e279021b0806c196614377a7a0174ae074a"
+  },
+  {
+    "source": "ui/成品/成品/管理员/角色权限管理主页面/assets/brand-mark.svg",
+    "url": "/assets/1fdc9c3f71a2db2b.svg",
+    "sha256": "1fdc9c3f71a2db2b573010d37d0a62b524ca949b382cd5f66ceb4cc8ae3d7336"
+  },
+  {
+    "source": "ui/成品/成品/管理员/角色权限管理主页面/assets/brand-wordmark.svg",
+    "url": "/assets/de5c98663690cf07.svg",
+    "sha256": "de5c98663690cf071e56cbbbfbeb50e5e44a48be0332f67e330e8485ac7c2b6b"
+  },
+  {
+    "source": "ui/成品/成品/管理员/角色权限管理主页面/assets/nav-home.svg",
+    "url": "/assets/2d3069eacdd7ec96.svg",
+    "sha256": "2d3069eacdd7ec963a1f258a9df82172a52e540b8ce42062613e9951d32443d6"
+  },
+  {
+    "source": "ui/成品/成品/管理员/角色权限管理主页面/assets/nav-user.svg",
+    "url": "/assets/eceeac919e28487d.svg",
+    "sha256": "eceeac919e28487d25d8965bd931bf8a442693f77e0bc2f78011cac776c0eae2"
+  },
+  {
+    "source": "ui/成品/成品/管理员/角色权限管理主页面/assets/nav-operator.svg",
+    "url": "/assets/84a3ab7c8ebb4e25.svg",
+    "sha256": "84a3ab7c8ebb4e2570b3083cfee96b5dba0431477f402ae07cef675684c2fcd3"
+  },
+  {
+    "source": "ui/成品/成品/管理员/角色权限管理主页面/assets/nav-role.svg",
+    "url": "/assets/1a9da0cc54e86142.svg",
+    "sha256": "1a9da0cc54e861428677d86d8c815f15abc18b7a5c2580bb97c84bef777b475f"
+  },
+  {
+    "source": "ui/成品/成品/管理员/角色权限管理主页面/assets/nav-drone.svg",
+    "url": "/assets/fa0fe569d0a1ddd5.svg",
+    "sha256": "fa0fe569d0a1ddd507a71ea92b25a3d93f4da4c88ed0be4bec756ac5ad469ac9"
+  },
+  {
+    "source": "ui/成品/成品/管理员/角色权限管理主页面/assets/nav-agent.svg",
+    "url": "/assets/5ae5a8ccb2aa6d06.svg",
+    "sha256": "5ae5a8ccb2aa6d06ff9945bc28febc608cdbcb6aabbc842528adee308a258d17"
+  },
+  {
+    "source": "ui/成品/成品/管理员/角色权限管理主页面/assets/nav-station.svg",
+    "url": "/assets/860e42f5ddb1effa.svg",
+    "sha256": "860e42f5ddb1effa4234ed1b92972caa77b03f6ef16c60ffad8be264caea12ae"
+  },
+  {
+    "source": "ui/成品/成品/管理员/角色权限管理主页面/assets/nav-pin.svg",
+    "url": "/assets/69f52d2527b06ac5.svg",
+    "sha256": "69f52d2527b06ac51fbd7ea052cdd8dac9da913e270326f26ddd611e50cc21c0"
+  },
+  {
+    "source": "ui/成品/成品/管理员/角色权限管理主页面/assets/nav-mission.svg",
+    "url": "/assets/1e4c732a73efa208.svg",
+    "sha256": "1e4c732a73efa2082e0c92d32c792e6fca6a1437d5285e5b2429bb08159c55d1"
+  },
+  {
+    "source": "ui/成品/成品/管理员/角色权限管理主页面/assets/nav-logs.svg",
+    "url": "/assets/6ef4b6d0bcb29cff.svg",
+    "sha256": "6ef4b6d0bcb29cff47c380636d858430ac9024b91dbe88e2ac8b8c3c9c5ae9ee"
+  },
+  {
+    "source": "ui/成品/成品/管理员/角色权限管理主页面/assets/nav-settings.svg",
+    "url": "/assets/78503ff1d0855060.svg",
+    "sha256": "78503ff1d08550609b2cc419b0aac927bda232fd8cbd3491d1359852c6785c9b"
+  },
+  {
+    "source": "ui/成品/成品/管理员/角色权限管理主页面/assets/system-shield.svg",
+    "url": "/assets/ff65c50e030dc7c9.svg",
+    "sha256": "ff65c50e030dc7c9d407bb7fe41747d036b86ecd0036f72a89b930e55ac1d50d"
+  },
+  {
+    "source": "ui/成品/成品/管理员/角色权限管理主页面/assets/search.svg",
+    "url": "/assets/cb6488ed1b666cef.svg",
+    "sha256": "cb6488ed1b666cefc7be71de774475bc7b3d084cccf15a5d3d9856e1a0ae8652"
+  },
+  {
+    "source": "ui/成品/成品/管理员/角色权限管理主页面/assets/bell.svg",
+    "url": "/assets/762f2dfc79012255.svg",
+    "sha256": "762f2dfc79012255cc204e9f7b2b8f13566b644621f6b97629830ead03ffdc77"
+  },
+  {
+    "source": "ui/成品/成品/管理员/角色权限管理主页面/assets/admin-avatar.svg",
+    "url": "/assets/29100c8294a0cc96.svg",
+    "sha256": "29100c8294a0cc96c00a966031bff9430a5464c77ed3634d0685c731ce3b544d"
+  },
+  {
+    "source": "ui/成品/成品/管理员/角色权限管理主页面/assets/role-admin.svg",
+    "url": "/assets/d6572ebbcd966455.svg",
+    "sha256": "d6572ebbcd966455921a6845e97a94d2ba0bfb72a31cd095f9365eb868ba1e69"
+  },
+  {
+    "source": "ui/成品/成品/管理员/角色权限管理主页面/assets/role-operator.svg",
+    "url": "/assets/a69911428dcbd050.svg",
+    "sha256": "a69911428dcbd0506997710419e6297a201a193b67e350dc6a379238b660ecbf"
+  },
+  {
+    "source": "ui/成品/成品/管理员/角色权限管理主页面/assets/role-assigned.svg",
+    "url": "/assets/d00837102513a74b.svg",
+    "sha256": "d00837102513a74b76c304fb50edae48ba04df5278ca32baee171b01c831209b"
+  },
+  {
+    "source": "ui/成品/成品/管理员/角色权限管理主页面/assets/role-review.svg",
+    "url": "/assets/80f1bf66c2672eb6.svg",
+    "sha256": "80f1bf66c2672eb6c90ca3d754a9c47c607ba9904a67c01dfdadba72be087e03"
+  },
+  {
+    "source": "ui/成品/成品/管理员/角色权限管理主页面/assets/permission-lock.svg",
+    "url": "/assets/7f07d0433e46ea1f.svg",
+    "sha256": "7f07d0433e46ea1f54641e55f9be5786fb63708ecb318b34cdddc0e34ca6f80e"
+  },
+  {
+    "source": "ui/成品/成品/管理员/角色权限管理主页面/assets/role-user.svg",
+    "url": "/assets/5fe2416948da3935.svg",
+    "sha256": "5fe2416948da3935f0e2046697a2a6e46ef95cba4e397bb840f4c6f0d6addf5a"
+  },
+  {
+    "source": "ui/成品/成品/管理员/角色权限管理主页面/assets/role-station.svg",
+    "url": "/assets/72b52b43a5edab7d.svg",
+    "sha256": "72b52b43a5edab7d1f361082aeaf160e502a8ce734a0cbe810f441beec91e7ca"
+  },
+  {
+    "source": "ui/成品/成品/管理员/角色权限管理主页面/assets/role-auditor.svg",
+    "url": "/assets/3c56d60d1a42884f.svg",
+    "sha256": "3c56d60d1a42884f03572fc78beb91e841bc9b5f306c64c38cf47c6539c8ac6c"
+  },
+  {
+    "source": "ui/成品/成品/管理员/角色权限管理主页面/assets/permission-check.svg",
+    "url": "/assets/ca6e39055209f9d3.svg",
+    "sha256": "ca6e39055209f9d38e934303a52862509c0d041cd621741dd502c78b191e8bfc"
+  },
+  {
+    "source": "ui/成品/成品/管理员/角色权限管理主页面/assets/permission-limited.svg",
+    "url": "/assets/83917a7422b82cf1.svg",
+    "sha256": "83917a7422b82cf1813b92d3cec76b50c1520cd36f706d61aa6a9bb5aacac612"
+  },
+  {
+    "source": "ui/成品/成品/管理员/角色权限管理主页面/assets/sensitive-shield.svg",
+    "url": "/assets/a0d453bc721a2247.svg",
+    "sha256": "a0d453bc721a22473e10fad2b525d5b84c460289bec6398597ee819a729e617d"
+  },
+  {
+    "source": "ui/成品/成品/管理员/角色权限管理主页面/assets/notice-info.svg",
+    "url": "/assets/b0b197d7d6dda2be.svg",
+    "sha256": "b0b197d7d6dda2bed7dc06fd2a4692f6481f968238f49054a33aa54d8a7a4304"
+  },
+  {
+    "source": "ui/成品/成品/管理员/无人机设备管理/无人机设备管理主页面/assets/fonts/NotoSansSC-VF.ttf",
+    "url": "/assets/763146584cf07102.ttf",
+    "sha256": "763146584cf0710223441356b4395e279021b0806c196614377a7a0174ae074a"
+  },
+  {
+    "source": "ui/成品/成品/管理员/无人机设备管理/无人机设备管理主页面/assets/brand-mark.svg",
+    "url": "/assets/1fdc9c3f71a2db2b.svg",
+    "sha256": "1fdc9c3f71a2db2b573010d37d0a62b524ca949b382cd5f66ceb4cc8ae3d7336"
+  },
+  {
+    "source": "ui/成品/成品/管理员/无人机设备管理/无人机设备管理主页面/assets/brand-wordmark.svg",
+    "url": "/assets/de5c98663690cf07.svg",
+    "sha256": "de5c98663690cf071e56cbbbfbeb50e5e44a48be0332f67e330e8485ac7c2b6b"
+  },
+  {
+    "source": "ui/成品/成品/管理员/无人机设备管理/无人机设备管理主页面/assets/nav-home.svg",
+    "url": "/assets/2d3069eacdd7ec96.svg",
+    "sha256": "2d3069eacdd7ec963a1f258a9df82172a52e540b8ce42062613e9951d32443d6"
+  },
+  {
+    "source": "ui/成品/成品/管理员/无人机设备管理/无人机设备管理主页面/assets/nav-user.svg",
+    "url": "/assets/eceeac919e28487d.svg",
+    "sha256": "eceeac919e28487d25d8965bd931bf8a442693f77e0bc2f78011cac776c0eae2"
+  },
+  {
+    "source": "ui/成品/成品/管理员/无人机设备管理/无人机设备管理主页面/assets/nav-operator.svg",
+    "url": "/assets/84a3ab7c8ebb4e25.svg",
+    "sha256": "84a3ab7c8ebb4e2570b3083cfee96b5dba0431477f402ae07cef675684c2fcd3"
+  },
+  {
+    "source": "ui/成品/成品/管理员/无人机设备管理/无人机设备管理主页面/assets/nav-role.svg",
+    "url": "/assets/1a9da0cc54e86142.svg",
+    "sha256": "1a9da0cc54e861428677d86d8c815f15abc18b7a5c2580bb97c84bef777b475f"
+  },
+  {
+    "source": "ui/成品/成品/管理员/无人机设备管理/无人机设备管理主页面/assets/nav-drone.svg",
+    "url": "/assets/fa0fe569d0a1ddd5.svg",
+    "sha256": "fa0fe569d0a1ddd507a71ea92b25a3d93f4da4c88ed0be4bec756ac5ad469ac9"
+  },
+  {
+    "source": "ui/成品/成品/管理员/无人机设备管理/无人机设备管理主页面/assets/nav-agent.svg",
+    "url": "/assets/5ae5a8ccb2aa6d06.svg",
+    "sha256": "5ae5a8ccb2aa6d06ff9945bc28febc608cdbcb6aabbc842528adee308a258d17"
+  },
+  {
+    "source": "ui/成品/成品/管理员/无人机设备管理/无人机设备管理主页面/assets/nav-station.svg",
+    "url": "/assets/860e42f5ddb1effa.svg",
+    "sha256": "860e42f5ddb1effa4234ed1b92972caa77b03f6ef16c60ffad8be264caea12ae"
+  },
+  {
+    "source": "ui/成品/成品/管理员/无人机设备管理/无人机设备管理主页面/assets/nav-pin.svg",
+    "url": "/assets/69f52d2527b06ac5.svg",
+    "sha256": "69f52d2527b06ac51fbd7ea052cdd8dac9da913e270326f26ddd611e50cc21c0"
+  },
+  {
+    "source": "ui/成品/成品/管理员/无人机设备管理/无人机设备管理主页面/assets/nav-mission.svg",
+    "url": "/assets/1e4c732a73efa208.svg",
+    "sha256": "1e4c732a73efa2082e0c92d32c792e6fca6a1437d5285e5b2429bb08159c55d1"
+  },
+  {
+    "source": "ui/成品/成品/管理员/无人机设备管理/无人机设备管理主页面/assets/nav-logs.svg",
+    "url": "/assets/6ef4b6d0bcb29cff.svg",
+    "sha256": "6ef4b6d0bcb29cff47c380636d858430ac9024b91dbe88e2ac8b8c3c9c5ae9ee"
+  },
+  {
+    "source": "ui/成品/成品/管理员/无人机设备管理/无人机设备管理主页面/assets/nav-settings.svg",
+    "url": "/assets/78503ff1d0855060.svg",
+    "sha256": "78503ff1d08550609b2cc419b0aac927bda232fd8cbd3491d1359852c6785c9b"
+  },
+  {
+    "source": "ui/成品/成品/管理员/无人机设备管理/无人机设备管理主页面/assets/system-shield.svg",
+    "url": "/assets/ff65c50e030dc7c9.svg",
+    "sha256": "ff65c50e030dc7c9d407bb7fe41747d036b86ecd0036f72a89b930e55ac1d50d"
+  },
+  {
+    "source": "ui/成品/成品/管理员/无人机设备管理/无人机设备管理主页面/assets/search.svg",
+    "url": "/assets/cb6488ed1b666cef.svg",
+    "sha256": "cb6488ed1b666cefc7be71de774475bc7b3d084cccf15a5d3d9856e1a0ae8652"
+  },
+  {
+    "source": "ui/成品/成品/管理员/无人机设备管理/无人机设备管理主页面/assets/bell.svg",
+    "url": "/assets/762f2dfc79012255.svg",
+    "sha256": "762f2dfc79012255cc204e9f7b2b8f13566b644621f6b97629830ead03ffdc77"
+  },
+  {
+    "source": "ui/成品/成品/管理员/无人机设备管理/无人机设备管理主页面/assets/admin-avatar.svg",
+    "url": "/assets/29100c8294a0cc96.svg",
+    "sha256": "29100c8294a0cc96c00a966031bff9430a5464c77ed3634d0685c731ce3b544d"
+  },
+  {
+    "source": "ui/成品/成品/管理员/无人机设备管理/无人机设备管理主页面/assets/drone.svg",
+    "url": "/assets/b6b48fefc67849e9.svg",
+    "sha256": "b6b48fefc67849e948c2544fe3daf61ff76b9d045cee541cf5fae63d1847b3db"
+  },
+  {
+    "source": "ui/成品/成品/管理员/无人机设备管理/无人机设备管理主页面/assets/signal.svg",
+    "url": "/assets/a4572724a5b2b5c1.svg",
+    "sha256": "a4572724a5b2b5c17c169009e34073667bcf11df571c194d6ea01d7e111fc5f6"
+  },
+  {
+    "source": "ui/成品/成品/管理员/无人机设备管理/无人机设备管理主页面/assets/tasks.svg",
+    "url": "/assets/07d4cdc0ed8bae75.svg",
+    "sha256": "07d4cdc0ed8bae7560a8d03f9533ff18bdfabd58ca453962e4c85a10961ba2f7"
+  },
+  {
+    "source": "ui/成品/成品/管理员/无人机设备管理/无人机设备管理主页面/assets/alert.svg",
+    "url": "/assets/f2c068201541c213.svg",
+    "sha256": "f2c068201541c2136606f1b5de2f7b2fc3bc79221ac5752a2fa0b98eca438943"
+  },
+  {
+    "source": "ui/成品/成品/管理员/无人机设备管理/无人机设备管理主页面/assets/info.svg",
+    "url": "/assets/ec7c66e3dfbf5190.svg",
+    "sha256": "ec7c66e3dfbf5190fb8127bffb49153951a001d91d120cd259f0f2c328e45b5d"
+  },
+  {
+    "source": "ui/成品/成品/管理员/无人机设备管理/无人机设备管理主页面/assets/refresh.svg",
+    "url": "/assets/f76ff500b8331aa7.svg",
+    "sha256": "f76ff500b8331aa76fc239dd4f382f1bf30ff74603109eeb998a6b65a75a8e51"
+  },
+  {
+    "source": "ui/成品/成品/管理员/无人机设备管理/无人机设备管理主页面/assets/battery.svg",
+    "url": "/assets/03bdec950621e3f1.svg",
+    "sha256": "03bdec950621e3f191014aa9baa85008fd6b1abfed2e9c6b7e9484856aed6e14"
+  },
+  {
+    "source": "ui/成品/成品/管理员/无人机设备管理/无人机设备管理主页面/assets/battery-status.svg",
+    "url": "/assets/70f97564bc348a9b.svg",
+    "sha256": "70f97564bc348a9b8beb9aab1abe713777a391aa8a407fef51186a8273026734"
+  },
+  {
+    "source": "ui/成品/成品/管理员/无人机设备管理/无人机设备管理主页面/assets/gps.svg",
+    "url": "/assets/b7ba7aa2e09398e0.svg",
+    "sha256": "b7ba7aa2e09398e0368cd353410d3c4f4f9f69210a7d81cdb7e08e4ad0b33f9d"
+  },
+  {
+    "source": "ui/成品/成品/管理员/无人机设备管理/无人机设备管理主页面/assets/camera.svg",
+    "url": "/assets/a5d13f477ca6b2b2.svg",
+    "sha256": "a5d13f477ca6b2b24cf410b8f0c116eb2dad35514f6e78541a0e45f66de5d539"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Agent管理/Agent管理主页面/assets/fonts/NotoSansSC-VF.ttf",
+    "url": "/assets/763146584cf07102.ttf",
+    "sha256": "763146584cf0710223441356b4395e279021b0806c196614377a7a0174ae074a"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Agent管理/Agent管理主页面/assets/brand-mark.svg",
+    "url": "/assets/1fdc9c3f71a2db2b.svg",
+    "sha256": "1fdc9c3f71a2db2b573010d37d0a62b524ca949b382cd5f66ceb4cc8ae3d7336"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Agent管理/Agent管理主页面/assets/brand-wordmark.svg",
+    "url": "/assets/de5c98663690cf07.svg",
+    "sha256": "de5c98663690cf071e56cbbbfbeb50e5e44a48be0332f67e330e8485ac7c2b6b"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Agent管理/Agent管理主页面/assets/nav-home.svg",
+    "url": "/assets/2d3069eacdd7ec96.svg",
+    "sha256": "2d3069eacdd7ec963a1f258a9df82172a52e540b8ce42062613e9951d32443d6"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Agent管理/Agent管理主页面/assets/nav-user.svg",
+    "url": "/assets/eceeac919e28487d.svg",
+    "sha256": "eceeac919e28487d25d8965bd931bf8a442693f77e0bc2f78011cac776c0eae2"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Agent管理/Agent管理主页面/assets/nav-operator.svg",
+    "url": "/assets/84a3ab7c8ebb4e25.svg",
+    "sha256": "84a3ab7c8ebb4e2570b3083cfee96b5dba0431477f402ae07cef675684c2fcd3"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Agent管理/Agent管理主页面/assets/nav-role.svg",
+    "url": "/assets/f457633dfb06d8bf.svg",
+    "sha256": "f457633dfb06d8bf12d08eb54fcca7dd5d8d837e993cc254647a9f9daf4099e4"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Agent管理/Agent管理主页面/assets/nav-drone.svg",
+    "url": "/assets/fa0fe569d0a1ddd5.svg",
+    "sha256": "fa0fe569d0a1ddd507a71ea92b25a3d93f4da4c88ed0be4bec756ac5ad469ac9"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Agent管理/Agent管理主页面/assets/nav-agent-active.svg",
+    "url": "/assets/117f23be73e4342b.svg",
+    "sha256": "117f23be73e4342b55998181760eaf5148e756b00c5c92aa61ebec8681eb2716"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Agent管理/Agent管理主页面/assets/nav-station.svg",
+    "url": "/assets/860e42f5ddb1effa.svg",
+    "sha256": "860e42f5ddb1effa4234ed1b92972caa77b03f6ef16c60ffad8be264caea12ae"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Agent管理/Agent管理主页面/assets/nav-pin.svg",
+    "url": "/assets/69f52d2527b06ac5.svg",
+    "sha256": "69f52d2527b06ac51fbd7ea052cdd8dac9da913e270326f26ddd611e50cc21c0"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Agent管理/Agent管理主页面/assets/nav-mission.svg",
+    "url": "/assets/1e4c732a73efa208.svg",
+    "sha256": "1e4c732a73efa2082e0c92d32c792e6fca6a1437d5285e5b2429bb08159c55d1"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Agent管理/Agent管理主页面/assets/nav-logs.svg",
+    "url": "/assets/6ef4b6d0bcb29cff.svg",
+    "sha256": "6ef4b6d0bcb29cff47c380636d858430ac9024b91dbe88e2ac8b8c3c9c5ae9ee"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Agent管理/Agent管理主页面/assets/nav-settings.svg",
+    "url": "/assets/78503ff1d0855060.svg",
+    "sha256": "78503ff1d08550609b2cc419b0aac927bda232fd8cbd3491d1359852c6785c9b"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Agent管理/Agent管理主页面/assets/search.svg",
+    "url": "/assets/cb6488ed1b666cef.svg",
+    "sha256": "cb6488ed1b666cefc7be71de774475bc7b3d084cccf15a5d3d9856e1a0ae8652"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Agent管理/Agent管理主页面/assets/bell.svg",
+    "url": "/assets/762f2dfc79012255.svg",
+    "sha256": "762f2dfc79012255cc204e9f7b2b8f13566b644621f6b97629830ead03ffdc77"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Agent管理/Agent管理主页面/assets/admin-avatar.svg",
+    "url": "/assets/29100c8294a0cc96.svg",
+    "sha256": "29100c8294a0cc96c00a966031bff9430a5464c77ed3634d0685c731ce3b544d"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Agent管理/Agent管理主页面/assets/stat-chip.svg",
+    "url": "/assets/58503bc752258ce1.svg",
+    "sha256": "58503bc752258ce1da416ad76d036ea0bc8fe5d273118aa8f5708e9f65557ced"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Agent管理/Agent管理主页面/assets/stat-online.svg",
+    "url": "/assets/4f3c67f2ce3f6ce0.svg",
+    "sha256": "4f3c67f2ce3f6ce0bc5696157a2975df1cd54e7725f80e1522d6dfcedc956029"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Agent管理/Agent管理主页面/assets/stat-version.svg",
+    "url": "/assets/98a0003accdfeef5.svg",
+    "sha256": "98a0003accdfeef5c277df78f7ef2c8629687cb01ce9daad526ba864fbc38857"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Agent管理/Agent管理主页面/assets/stat-warning.svg",
+    "url": "/assets/589468db17edf6d7.svg",
+    "sha256": "589468db17edf6d7f1344ccd8357a246a01a8fbc6108749cac9be105d826be7d"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Agent管理/Agent管理主页面/assets/info.svg",
+    "url": "/assets/d0541702a72b817f.svg",
+    "sha256": "d0541702a72b817f4434b34b225adedadcfa59f50eb1821f9f83131426395e2e"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Agent管理/Agent管理主页面/assets/refresh.svg",
+    "url": "/assets/f76ff500b8331aa7.svg",
+    "sha256": "f76ff500b8331aa76fc239dd4f382f1bf30ff74603109eeb998a6b65a75a8e51"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Agent管理/Agent管理主页面/assets/chip.svg",
+    "url": "/assets/c62c1edb27844228.svg",
+    "sha256": "c62c1edb27844228a8e1e7d7b67bcd4135e65ef389aa11da5dd8e663ff060794"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Agent管理/Agent管理主页面/assets/chip-muted.svg",
+    "url": "/assets/4dc4cd236332ad94.svg",
+    "sha256": "4dc4cd236332ad94f1ba465cac02a8ea620be0aeb88680927a8066475b2b768e"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Agent管理/Agent管理主页面/assets/service-task.svg",
+    "url": "/assets/3d23d42c5aae7012.svg",
+    "sha256": "3d23d42c5aae7012f8cda3016a7b1721ae74d46fc8d40d0807f981d017e2ed4f"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Agent管理/Agent管理主页面/assets/service-link.svg",
+    "url": "/assets/ff9ef3a553acd8f9.svg",
+    "sha256": "ff9ef3a553acd8f9dba123126be059f5d27cdf2a10e2f5c45960e9c344b1a54d"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Agent管理/Agent管理主页面/assets/service-report.svg",
+    "url": "/assets/11d91cc595554e44.svg",
+    "sha256": "11d91cc595554e44ae96624ef6237300967132554646b3822e29b59b973a776d"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Agent管理/Agent管理主页面/assets/service-video.svg",
+    "url": "/assets/057f0072f79352d3.svg",
+    "sha256": "057f0072f79352d34c412e3169f64180035905c20abda9e264ddce1f4f39edc5"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Agent管理/Agent管理主页面/assets/service-file.svg",
+    "url": "/assets/0cd2a48f6be29972.svg",
+    "sha256": "0cd2a48f6be299729a90fb2e626b183ae07a1cbdd36bd14cb0e99da23b0aeb19"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Agent管理/Agent管理主页面/assets/warning.svg",
+    "url": "/assets/0f2368c5b224110c.svg",
+    "sha256": "0f2368c5b224110c78e160ea3bdaa929dff79349d7be03e738f5768734c9f84e"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Agent管理/Agent管理主页面/assets/error.svg",
+    "url": "/assets/3e1810b80801f77f.svg",
+    "sha256": "3e1810b80801f77f348301f510a99e9d2811049f174cc07d049f4b30a1ef48a2"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Agent管理/Agent连接与服务健康检查页/assets/brand-mark.svg",
+    "url": "/assets/1fdc9c3f71a2db2b.svg",
+    "sha256": "1fdc9c3f71a2db2b573010d37d0a62b524ca949b382cd5f66ceb4cc8ae3d7336"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Agent管理/Agent连接与服务健康检查页/assets/brand-wordmark.svg",
+    "url": "/assets/de5c98663690cf07.svg",
+    "sha256": "de5c98663690cf071e56cbbbfbeb50e5e44a48be0332f67e330e8485ac7c2b6b"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Agent管理/Agent连接与服务健康检查页/assets/nav-home.svg",
+    "url": "/assets/2d3069eacdd7ec96.svg",
+    "sha256": "2d3069eacdd7ec963a1f258a9df82172a52e540b8ce42062613e9951d32443d6"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Agent管理/Agent连接与服务健康检查页/assets/nav-user.svg",
+    "url": "/assets/eceeac919e28487d.svg",
+    "sha256": "eceeac919e28487d25d8965bd931bf8a442693f77e0bc2f78011cac776c0eae2"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Agent管理/Agent连接与服务健康检查页/assets/nav-operator.svg",
+    "url": "/assets/84a3ab7c8ebb4e25.svg",
+    "sha256": "84a3ab7c8ebb4e2570b3083cfee96b5dba0431477f402ae07cef675684c2fcd3"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Agent管理/Agent连接与服务健康检查页/assets/nav-role.svg",
+    "url": "/assets/f457633dfb06d8bf.svg",
+    "sha256": "f457633dfb06d8bf12d08eb54fcca7dd5d8d837e993cc254647a9f9daf4099e4"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Agent管理/Agent连接与服务健康检查页/assets/nav-drone.svg",
+    "url": "/assets/fa0fe569d0a1ddd5.svg",
+    "sha256": "fa0fe569d0a1ddd507a71ea92b25a3d93f4da4c88ed0be4bec756ac5ad469ac9"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Agent管理/Agent连接与服务健康检查页/assets/nav-agent-active.svg",
+    "url": "/assets/117f23be73e4342b.svg",
+    "sha256": "117f23be73e4342b55998181760eaf5148e756b00c5c92aa61ebec8681eb2716"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Agent管理/Agent连接与服务健康检查页/assets/nav-station.svg",
+    "url": "/assets/860e42f5ddb1effa.svg",
+    "sha256": "860e42f5ddb1effa4234ed1b92972caa77b03f6ef16c60ffad8be264caea12ae"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Agent管理/Agent连接与服务健康检查页/assets/nav-pin.svg",
+    "url": "/assets/69f52d2527b06ac5.svg",
+    "sha256": "69f52d2527b06ac51fbd7ea052cdd8dac9da913e270326f26ddd611e50cc21c0"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Agent管理/Agent连接与服务健康检查页/assets/nav-mission.svg",
+    "url": "/assets/1e4c732a73efa208.svg",
+    "sha256": "1e4c732a73efa2082e0c92d32c792e6fca6a1437d5285e5b2429bb08159c55d1"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Agent管理/Agent连接与服务健康检查页/assets/nav-logs.svg",
+    "url": "/assets/6ef4b6d0bcb29cff.svg",
+    "sha256": "6ef4b6d0bcb29cff47c380636d858430ac9024b91dbe88e2ac8b8c3c9c5ae9ee"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Agent管理/Agent连接与服务健康检查页/assets/nav-settings.svg",
+    "url": "/assets/78503ff1d0855060.svg",
+    "sha256": "78503ff1d08550609b2cc419b0aac927bda232fd8cbd3491d1359852c6785c9b"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Agent管理/Agent连接与服务健康检查页/assets/search.svg",
+    "url": "/assets/cb6488ed1b666cef.svg",
+    "sha256": "cb6488ed1b666cefc7be71de774475bc7b3d084cccf15a5d3d9856e1a0ae8652"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Agent管理/Agent连接与服务健康检查页/assets/bell.svg",
+    "url": "/assets/762f2dfc79012255.svg",
+    "sha256": "762f2dfc79012255cc204e9f7b2b8f13566b644621f6b97629830ead03ffdc77"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Agent管理/Agent连接与服务健康检查页/assets/admin-avatar.svg",
+    "url": "/assets/29100c8294a0cc96.svg",
+    "sha256": "29100c8294a0cc96c00a966031bff9430a5464c77ed3634d0685c731ce3b544d"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Agent管理/Agent连接与服务健康检查页/assets/lock.svg",
+    "url": "/assets/596bc79a999ffc3d.svg",
+    "sha256": "596bc79a999ffc3dfaa8f19399710fb9180c602cd881281a2ce31a4e7b9ff58f"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Agent管理/Agent连接与服务健康检查页/assets/check.svg",
+    "url": "/assets/16a5e28470e4a1f2.svg",
+    "sha256": "16a5e28470e4a1f2fb46f4ee463841d9066de3d5912fc3c7ac219e5f34fa7c57"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Agent管理/Agent连接与服务健康检查页/assets/arrows.svg",
+    "url": "/assets/0883f2311a1b9626.svg",
+    "sha256": "0883f2311a1b96263cc9d2eed9988dd68ed9fb8a0b4a5618070b2b3f30684222"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Agent管理/Agent连接与服务健康检查页/assets/image-placeholder.svg",
+    "url": "/assets/1dba6af5110a012d.svg",
+    "sha256": "1dba6af5110a012de896692540c6a340a5432a12a656ec4011bdaa0db5cd2e4b"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Agent管理/Agent连接与服务健康检查页/assets/info.svg",
+    "url": "/assets/d0541702a72b817f.svg",
+    "sha256": "d0541702a72b817f4434b34b225adedadcfa59f50eb1821f9f83131426395e2e"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Agent管理/Agent连接与服务健康检查页/assets/chip.svg",
+    "url": "/assets/c62c1edb27844228.svg",
+    "sha256": "c62c1edb27844228a8e1e7d7b67bcd4135e65ef389aa11da5dd8e663ff060794"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Agent管理/Agent连接与服务健康检查页/assets/stat-online.svg",
+    "url": "/assets/4f3c67f2ce3f6ce0.svg",
+    "sha256": "4f3c67f2ce3f6ce0bc5696157a2975df1cd54e7725f80e1522d6dfcedc956029"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Agent管理/Agent连接与服务健康检查页/assets/pending.svg",
+    "url": "/assets/578adb53c42cdeaa.svg",
+    "sha256": "578adb53c42cdeaa12f311246262e1a4f0bd7d60c654e619bb9746c5b32984f7"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Agent管理/Agent连接与服务健康检查页/assets/shield-orange.svg",
+    "url": "/assets/2e07d9acfffc200a.svg",
+    "sha256": "2e07d9acfffc200ac839aa3ed4ca21b1e378bc1730c4926734c060f347be3819"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Agent管理/Agent连接与服务健康检查页/assets/lock-orange.svg",
+    "url": "/assets/64bde54f05b63156.svg",
+    "sha256": "64bde54f05b63156623c0c851fcc59898974a7ff392395c75c155256ed33120b"
+  },
+  {
+    "source": "ui/成品/成品/管理员/配送站管理/配送站管理主页面/assets/fonts/NotoSansSC-VF.ttf",
+    "url": "/assets/763146584cf07102.ttf",
+    "sha256": "763146584cf0710223441356b4395e279021b0806c196614377a7a0174ae074a"
+  },
+  {
+    "source": "ui/成品/成品/管理员/配送站管理/配送站管理主页面/assets/brand-mark.svg",
+    "url": "/assets/1fdc9c3f71a2db2b.svg",
+    "sha256": "1fdc9c3f71a2db2b573010d37d0a62b524ca949b382cd5f66ceb4cc8ae3d7336"
+  },
+  {
+    "source": "ui/成品/成品/管理员/配送站管理/配送站管理主页面/assets/brand-wordmark.svg",
+    "url": "/assets/de5c98663690cf07.svg",
+    "sha256": "de5c98663690cf071e56cbbbfbeb50e5e44a48be0332f67e330e8485ac7c2b6b"
+  },
+  {
+    "source": "ui/成品/成品/管理员/配送站管理/配送站管理主页面/assets/nav-home.svg",
+    "url": "/assets/2d3069eacdd7ec96.svg",
+    "sha256": "2d3069eacdd7ec963a1f258a9df82172a52e540b8ce42062613e9951d32443d6"
+  },
+  {
+    "source": "ui/成品/成品/管理员/配送站管理/配送站管理主页面/assets/nav-user.svg",
+    "url": "/assets/eceeac919e28487d.svg",
+    "sha256": "eceeac919e28487d25d8965bd931bf8a442693f77e0bc2f78011cac776c0eae2"
+  },
+  {
+    "source": "ui/成品/成品/管理员/配送站管理/配送站管理主页面/assets/nav-operator.svg",
+    "url": "/assets/84a3ab7c8ebb4e25.svg",
+    "sha256": "84a3ab7c8ebb4e2570b3083cfee96b5dba0431477f402ae07cef675684c2fcd3"
+  },
+  {
+    "source": "ui/成品/成品/管理员/配送站管理/配送站管理主页面/assets/nav-role.svg",
+    "url": "/assets/30fd24dbf2502655.svg",
+    "sha256": "30fd24dbf25026553aa3438af4adfdfee5b7d63c64938102da1fe91d665dc67a"
+  },
+  {
+    "source": "ui/成品/成品/管理员/配送站管理/配送站管理主页面/assets/nav-drone.svg",
+    "url": "/assets/fa0fe569d0a1ddd5.svg",
+    "sha256": "fa0fe569d0a1ddd507a71ea92b25a3d93f4da4c88ed0be4bec756ac5ad469ac9"
+  },
+  {
+    "source": "ui/成品/成品/管理员/配送站管理/配送站管理主页面/assets/nav-agent.svg",
+    "url": "/assets/5ae5a8ccb2aa6d06.svg",
+    "sha256": "5ae5a8ccb2aa6d06ff9945bc28febc608cdbcb6aabbc842528adee308a258d17"
+  },
+  {
+    "source": "ui/成品/成品/管理员/配送站管理/配送站管理主页面/assets/nav-station-active.svg",
+    "url": "/assets/c2ff6fe51429b1c4.svg",
+    "sha256": "c2ff6fe51429b1c4b8d891bc7e42ac189dfb580588c8afaadfd296457babdf0f"
+  },
+  {
+    "source": "ui/成品/成品/管理员/配送站管理/配送站管理主页面/assets/nav-pin.svg",
+    "url": "/assets/69f52d2527b06ac5.svg",
+    "sha256": "69f52d2527b06ac51fbd7ea052cdd8dac9da913e270326f26ddd611e50cc21c0"
+  },
+  {
+    "source": "ui/成品/成品/管理员/配送站管理/配送站管理主页面/assets/nav-mission.svg",
+    "url": "/assets/1e4c732a73efa208.svg",
+    "sha256": "1e4c732a73efa2082e0c92d32c792e6fca6a1437d5285e5b2429bb08159c55d1"
+  },
+  {
+    "source": "ui/成品/成品/管理员/配送站管理/配送站管理主页面/assets/nav-logs.svg",
+    "url": "/assets/6ef4b6d0bcb29cff.svg",
+    "sha256": "6ef4b6d0bcb29cff47c380636d858430ac9024b91dbe88e2ac8b8c3c9c5ae9ee"
+  },
+  {
+    "source": "ui/成品/成品/管理员/配送站管理/配送站管理主页面/assets/nav-settings.svg",
+    "url": "/assets/78503ff1d0855060.svg",
+    "sha256": "78503ff1d08550609b2cc419b0aac927bda232fd8cbd3491d1359852c6785c9b"
+  },
+  {
+    "source": "ui/成品/成品/管理员/配送站管理/配送站管理主页面/assets/system-shield.svg",
+    "url": "/assets/ff65c50e030dc7c9.svg",
+    "sha256": "ff65c50e030dc7c9d407bb7fe41747d036b86ecd0036f72a89b930e55ac1d50d"
+  },
+  {
+    "source": "ui/成品/成品/管理员/配送站管理/配送站管理主页面/assets/search.svg",
+    "url": "/assets/cb6488ed1b666cef.svg",
+    "sha256": "cb6488ed1b666cefc7be71de774475bc7b3d084cccf15a5d3d9856e1a0ae8652"
+  },
+  {
+    "source": "ui/成品/成品/管理员/配送站管理/配送站管理主页面/assets/bell.svg",
+    "url": "/assets/762f2dfc79012255.svg",
+    "sha256": "762f2dfc79012255cc204e9f7b2b8f13566b644621f6b97629830ead03ffdc77"
+  },
+  {
+    "source": "ui/成品/成品/管理员/配送站管理/配送站管理主页面/assets/admin-avatar.svg",
+    "url": "/assets/29100c8294a0cc96.svg",
+    "sha256": "29100c8294a0cc96c00a966031bff9430a5464c77ed3634d0685c731ce3b544d"
+  },
+  {
+    "source": "ui/成品/成品/管理员/配送站管理/配送站管理主页面/assets/station-building.svg",
+    "url": "/assets/1f3203bb03ae2b82.svg",
+    "sha256": "1f3203bb03ae2b82de4ebdeac33a0e1ce9d70a73d859645e4fb75b5b3db51e21"
+  },
+  {
+    "source": "ui/成品/成品/管理员/配送站管理/配送站管理主页面/assets/power.svg",
+    "url": "/assets/ee5c2161765c86c6.svg",
+    "sha256": "ee5c2161765c86c63198f3946a0ae7c0d2bc51b1dff2772bf4b3d2b07efe3518"
+  },
+  {
+    "source": "ui/成品/成品/管理员/配送站管理/配送站管理主页面/assets/map-pin.svg",
+    "url": "/assets/aa9f5563865eabe2.svg",
+    "sha256": "aa9f5563865eabe23bac8e56877b408f8ad2f2dcef09913f48847dcd2d11b449"
+  },
+  {
+    "source": "ui/成品/成品/管理员/配送站管理/配送站管理主页面/assets/stat-drone.svg",
+    "url": "/assets/137aa53a4367ee60.svg",
+    "sha256": "137aa53a4367ee60fa71900842669d4e4ed51a232e5390e96e6831b704092718"
+  },
+  {
+    "source": "ui/成品/成品/管理员/配送站管理/配送站管理主页面/assets/notice-info.svg",
+    "url": "/assets/b0b197d7d6dda2be.svg",
+    "sha256": "b0b197d7d6dda2bed7dc06fd2a4692f6481f968238f49054a33aa54d8a7a4304"
+  },
+  {
+    "source": "ui/成品/成品/管理员/配送站管理/配送站管理主页面/assets/refresh.svg",
+    "url": "/assets/f76ff500b8331aa7.svg",
+    "sha256": "f76ff500b8331aa76fc239dd4f382f1bf30ff74603109eeb998a6b65a75a8e51"
+  },
+  {
+    "source": "ui/成品/成品/管理员/配送站管理/配送站管理主页面/assets/station-building-amber.svg",
+    "url": "/assets/4f22977a17809bb7.svg",
+    "sha256": "4f22977a17809bb7068c2e0dac426d8682c4c2eb3fc6cba5e3ccab29c0a168d8"
+  },
+  {
+    "source": "ui/成品/成品/管理员/配送站管理/配送站管理主页面/assets/distribution-map.png",
+    "url": "/assets/37ec3d22c7923600.png",
+    "sha256": "37ec3d22c7923600756df5fbb6bec6f2ea989f838fe1bfe97d0e497a3d38a8a9"
+  },
+  {
+    "source": "ui/成品/成品/管理员/配送站管理/配送站管理主页面/assets/distribution-routes.svg",
+    "url": "/assets/8badb43ace5e1033.svg",
+    "sha256": "8badb43ace5e10339c5ec26757d77e1ec6b148491530eb1a6153d88b78271171"
+  },
+  {
+    "source": "ui/成品/成品/管理员/配送站管理/配送站管理主页面/assets/map-station.svg",
+    "url": "/assets/a5f95a08bf152f10.svg",
+    "sha256": "a5f95a08bf152f10437d37724f50b9de20adef606ea71653b56176cdae72d2a2"
+  },
+  {
+    "source": "ui/成品/成品/管理员/配送站管理/配送站管理主页面/assets/map-station-amber.svg",
+    "url": "/assets/06e2ea86f475923b.svg",
+    "sha256": "06e2ea86f475923bb9c9d40f97399b04f6908e0f3c85a7a2bdb1833c8e45aea8"
+  },
+  {
+    "source": "ui/成品/成品/管理员/配送站管理/配送站管理主页面/assets/resource-drone.svg",
+    "url": "/assets/a89993aaaa37de76.svg",
+    "sha256": "a89993aaaa37de769e542bded314dce620b9567e0db9d2a79dbee9b8fec0bf50"
+  },
+  {
+    "source": "ui/成品/成品/管理员/配送站管理/配送站管理主页面/assets/battery.svg",
+    "url": "/assets/9234749b04d8f7a4.svg",
+    "sha256": "9234749b04d8f7a48565488a352f05ce98ffb1c9be4be111fa4b3f16c6c02bd2"
+  },
+  {
+    "source": "ui/成品/成品/管理员/配送站管理/配送站管理主页面/assets/resource-agent.svg",
+    "url": "/assets/31909674508f0110.svg",
+    "sha256": "31909674508f0110f02d7ceb619f310a505be14c4f310263ac19dc3318d6c8c9"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/收货节点管理主页面/assets/fonts/NotoSansSC-VF.ttf",
+    "url": "/assets/763146584cf07102.ttf",
+    "sha256": "763146584cf0710223441356b4395e279021b0806c196614377a7a0174ae074a"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/收货节点管理主页面/assets/brand-mark.svg",
+    "url": "/assets/1fdc9c3f71a2db2b.svg",
+    "sha256": "1fdc9c3f71a2db2b573010d37d0a62b524ca949b382cd5f66ceb4cc8ae3d7336"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/收货节点管理主页面/assets/brand-wordmark.svg",
+    "url": "/assets/de5c98663690cf07.svg",
+    "sha256": "de5c98663690cf071e56cbbbfbeb50e5e44a48be0332f67e330e8485ac7c2b6b"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/收货节点管理主页面/assets/nav-home.svg",
+    "url": "/assets/2d3069eacdd7ec96.svg",
+    "sha256": "2d3069eacdd7ec963a1f258a9df82172a52e540b8ce42062613e9951d32443d6"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/收货节点管理主页面/assets/nav-user.svg",
+    "url": "/assets/eceeac919e28487d.svg",
+    "sha256": "eceeac919e28487d25d8965bd931bf8a442693f77e0bc2f78011cac776c0eae2"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/收货节点管理主页面/assets/nav-operator.svg",
+    "url": "/assets/84a3ab7c8ebb4e25.svg",
+    "sha256": "84a3ab7c8ebb4e2570b3083cfee96b5dba0431477f402ae07cef675684c2fcd3"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/收货节点管理主页面/assets/nav-role.svg",
+    "url": "/assets/1a9da0cc54e86142.svg",
+    "sha256": "1a9da0cc54e861428677d86d8c815f15abc18b7a5c2580bb97c84bef777b475f"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/收货节点管理主页面/assets/nav-drone.svg",
+    "url": "/assets/fa0fe569d0a1ddd5.svg",
+    "sha256": "fa0fe569d0a1ddd507a71ea92b25a3d93f4da4c88ed0be4bec756ac5ad469ac9"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/收货节点管理主页面/assets/nav-agent.svg",
+    "url": "/assets/5ae5a8ccb2aa6d06.svg",
+    "sha256": "5ae5a8ccb2aa6d06ff9945bc28febc608cdbcb6aabbc842528adee308a258d17"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/收货节点管理主页面/assets/nav-station.svg",
+    "url": "/assets/860e42f5ddb1effa.svg",
+    "sha256": "860e42f5ddb1effa4234ed1b92972caa77b03f6ef16c60ffad8be264caea12ae"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/收货节点管理主页面/assets/nav-pin.svg",
+    "url": "/assets/69f52d2527b06ac5.svg",
+    "sha256": "69f52d2527b06ac51fbd7ea052cdd8dac9da913e270326f26ddd611e50cc21c0"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/收货节点管理主页面/assets/nav-mission.svg",
+    "url": "/assets/1e4c732a73efa208.svg",
+    "sha256": "1e4c732a73efa2082e0c92d32c792e6fca6a1437d5285e5b2429bb08159c55d1"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/收货节点管理主页面/assets/nav-logs.svg",
+    "url": "/assets/6ef4b6d0bcb29cff.svg",
+    "sha256": "6ef4b6d0bcb29cff47c380636d858430ac9024b91dbe88e2ac8b8c3c9c5ae9ee"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/收货节点管理主页面/assets/nav-settings.svg",
+    "url": "/assets/78503ff1d0855060.svg",
+    "sha256": "78503ff1d08550609b2cc419b0aac927bda232fd8cbd3491d1359852c6785c9b"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/收货节点管理主页面/assets/system-shield.svg",
+    "url": "/assets/ff65c50e030dc7c9.svg",
+    "sha256": "ff65c50e030dc7c9d407bb7fe41747d036b86ecd0036f72a89b930e55ac1d50d"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/收货节点管理主页面/assets/search.svg",
+    "url": "/assets/cb6488ed1b666cef.svg",
+    "sha256": "cb6488ed1b666cefc7be71de774475bc7b3d084cccf15a5d3d9856e1a0ae8652"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/收货节点管理主页面/assets/bell.svg",
+    "url": "/assets/762f2dfc79012255.svg",
+    "sha256": "762f2dfc79012255cc204e9f7b2b8f13566b644621f6b97629830ead03ffdc77"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/收货节点管理主页面/assets/admin-avatar.svg",
+    "url": "/assets/29100c8294a0cc96.svg",
+    "sha256": "29100c8294a0cc96c00a966031bff9430a5464c77ed3634d0685c731ce3b544d"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/收货节点管理主页面/assets/pin-blue.svg",
+    "url": "/assets/3cfba09c402a07cf.svg",
+    "sha256": "3cfba09c402a07cfc5a5e6d91a03b9e40532a6f70689ef05565bf6fa65536465"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/收货节点管理主页面/assets/power.svg",
+    "url": "/assets/5772d744be8e5c9d.svg",
+    "sha256": "5772d744be8e5c9da1c85322e23a49e24311905fb6aa58c021ffcd91333e8350"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/收货节点管理主页面/assets/wrench.svg",
+    "url": "/assets/4d0e0271363d50f4.svg",
+    "sha256": "4d0e0271363d50f45650d8ceb0b262ee6e5aa8bb0af36116d463952efec3b001"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/收货节点管理主页面/assets/tag-scan.svg",
+    "url": "/assets/376c7971101ca5f4.svg",
+    "sha256": "376c7971101ca5f418b5d0aff1400926676cc9ff14bcd748b34b8231a2daa06b"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/收货节点管理主页面/assets/info.svg",
+    "url": "/assets/ec7c66e3dfbf5190.svg",
+    "sha256": "ec7c66e3dfbf5190fb8127bffb49153951a001d91d120cd259f0f2c328e45b5d"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/收货节点管理主页面/assets/refresh.svg",
+    "url": "/assets/53f6a6196c2cfebf.svg",
+    "sha256": "53f6a6196c2cfebfcdd7edc83bb65b98c098d6078e05f180b8b5521a8be42693"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/收货节点管理主页面/assets/pin-gray.svg",
+    "url": "/assets/52589d7774743427.svg",
+    "sha256": "52589d7774743427c41d50eb37a63da747adcccbd5718dcfd120c18e80f49c76"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/收货节点管理主页面/assets/map-distribution.svg",
+    "url": "/assets/0180b80f2a885485.svg",
+    "sha256": "0180b80f2a885485676a70683afa3dc29b0f9548decbeb2df7c6a339fc1a8731"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/收货节点管理主页面/assets/station.svg",
+    "url": "/assets/d2aca1e14547893b.svg",
+    "sha256": "d2aca1e14547893b2102d9bedf2de3ab5e7afb7fb744331ac9cfac3f0a46af36"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/收货节点管理主页面/assets/tag-inspection.svg",
+    "url": "/assets/84ffb2cd50da03d8.svg",
+    "sha256": "84ffb2cd50da03d8ebaccbaeab824bf286fa4e0034e31463ead1d611f8a50c28"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/收货节点管理主页面/assets/check.svg",
+    "url": "/assets/88a0e4f373847a13.svg",
+    "sha256": "88a0e4f373847a139dd54a3e0faa235d00ece2b329ea3d9723483335cf3bbef5"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/收货节点管理主页面/assets/warning.svg",
+    "url": "/assets/ae54a73b20dbf0ce.svg",
+    "sha256": "ae54a73b20dbf0ceb151e20a899f79b96b2859fec9e039681275813561270a76"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/节点现场检查与启用页/assets/brand-mark.svg",
+    "url": "/assets/1fdc9c3f71a2db2b.svg",
+    "sha256": "1fdc9c3f71a2db2b573010d37d0a62b524ca949b382cd5f66ceb4cc8ae3d7336"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/节点现场检查与启用页/assets/brand-wordmark.svg",
+    "url": "/assets/de5c98663690cf07.svg",
+    "sha256": "de5c98663690cf071e56cbbbfbeb50e5e44a48be0332f67e330e8485ac7c2b6b"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/节点现场检查与启用页/assets/nav-home.svg",
+    "url": "/assets/2d3069eacdd7ec96.svg",
+    "sha256": "2d3069eacdd7ec963a1f258a9df82172a52e540b8ce42062613e9951d32443d6"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/节点现场检查与启用页/assets/nav-user.svg",
+    "url": "/assets/eceeac919e28487d.svg",
+    "sha256": "eceeac919e28487d25d8965bd931bf8a442693f77e0bc2f78011cac776c0eae2"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/节点现场检查与启用页/assets/nav-operator.svg",
+    "url": "/assets/84a3ab7c8ebb4e25.svg",
+    "sha256": "84a3ab7c8ebb4e2570b3083cfee96b5dba0431477f402ae07cef675684c2fcd3"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/节点现场检查与启用页/assets/nav-role.svg",
+    "url": "/assets/1a9da0cc54e86142.svg",
+    "sha256": "1a9da0cc54e861428677d86d8c815f15abc18b7a5c2580bb97c84bef777b475f"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/节点现场检查与启用页/assets/nav-drone.svg",
+    "url": "/assets/fa0fe569d0a1ddd5.svg",
+    "sha256": "fa0fe569d0a1ddd507a71ea92b25a3d93f4da4c88ed0be4bec756ac5ad469ac9"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/节点现场检查与启用页/assets/nav-agent.svg",
+    "url": "/assets/5ae5a8ccb2aa6d06.svg",
+    "sha256": "5ae5a8ccb2aa6d06ff9945bc28febc608cdbcb6aabbc842528adee308a258d17"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/节点现场检查与启用页/assets/nav-station.svg",
+    "url": "/assets/860e42f5ddb1effa.svg",
+    "sha256": "860e42f5ddb1effa4234ed1b92972caa77b03f6ef16c60ffad8be264caea12ae"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/节点现场检查与启用页/assets/nav-pin.svg",
+    "url": "/assets/69f52d2527b06ac5.svg",
+    "sha256": "69f52d2527b06ac51fbd7ea052cdd8dac9da913e270326f26ddd611e50cc21c0"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/节点现场检查与启用页/assets/nav-mission.svg",
+    "url": "/assets/1e4c732a73efa208.svg",
+    "sha256": "1e4c732a73efa2082e0c92d32c792e6fca6a1437d5285e5b2429bb08159c55d1"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/节点现场检查与启用页/assets/nav-logs.svg",
+    "url": "/assets/6ef4b6d0bcb29cff.svg",
+    "sha256": "6ef4b6d0bcb29cff47c380636d858430ac9024b91dbe88e2ac8b8c3c9c5ae9ee"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/节点现场检查与启用页/assets/nav-settings.svg",
+    "url": "/assets/78503ff1d0855060.svg",
+    "sha256": "78503ff1d08550609b2cc419b0aac927bda232fd8cbd3491d1359852c6785c9b"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/节点现场检查与启用页/assets/system-shield.svg",
+    "url": "/assets/ff65c50e030dc7c9.svg",
+    "sha256": "ff65c50e030dc7c9d407bb7fe41747d036b86ecd0036f72a89b930e55ac1d50d"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/节点现场检查与启用页/assets/search.svg",
+    "url": "/assets/cb6488ed1b666cef.svg",
+    "sha256": "cb6488ed1b666cefc7be71de774475bc7b3d084cccf15a5d3d9856e1a0ae8652"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/节点现场检查与启用页/assets/bell.svg",
+    "url": "/assets/762f2dfc79012255.svg",
+    "sha256": "762f2dfc79012255cc204e9f7b2b8f13566b644621f6b97629830ead03ffdc77"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/节点现场检查与启用页/assets/admin-avatar.svg",
+    "url": "/assets/29100c8294a0cc96.svg",
+    "sha256": "29100c8294a0cc96c00a966031bff9430a5464c77ed3634d0685c731ce3b544d"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/节点现场检查与启用页/assets/info.svg",
+    "url": "/assets/ec7c66e3dfbf5190.svg",
+    "sha256": "ec7c66e3dfbf5190fb8127bffb49153951a001d91d120cd259f0f2c328e45b5d"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/节点现场检查与启用页/assets/map-base.svg",
+    "url": "/assets/4b2e2a046550adb1.svg",
+    "sha256": "4b2e2a046550adb15f6e2c94e77676899add1acddcc74effdb18ef9436242da6"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/节点现场检查与启用页/assets/station.svg",
+    "url": "/assets/d2aca1e14547893b.svg",
+    "sha256": "d2aca1e14547893b2102d9bedf2de3ab5e7afb7fb744331ac9cfac3f0a46af36"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/节点现场检查与启用页/assets/pin-blue.svg",
+    "url": "/assets/3cfba09c402a07cf.svg",
+    "sha256": "3cfba09c402a07cfc5a5e6d91a03b9e40532a6f70689ef05565bf6fa65536465"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/节点现场检查与启用页/assets/check.svg",
+    "url": "/assets/88a0e4f373847a13.svg",
+    "sha256": "88a0e4f373847a139dd54a3e0faa235d00ece2b329ea3d9723483335cf3bbef5"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/节点现场检查与启用页/assets/empty.svg",
+    "url": "/assets/e1a1010dbaa8a9ca.svg",
+    "sha256": "e1a1010dbaa8a9cada72bb8c4e11f6ad62ce29166314ee094df9867b781eff87"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/节点现场检查与启用页/assets/tag-inspection.svg",
+    "url": "/assets/84ffb2cd50da03d8.svg",
+    "sha256": "84ffb2cd50da03d8ebaccbaeab824bf286fa4e0034e31463ead1d611f8a50c28"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/节点现场检查与启用页/assets/pending.svg",
+    "url": "/assets/0d72863355cb842a.svg",
+    "sha256": "0d72863355cb842ab5a23a5ab8f29f2ce3fb2bfac6de73f0909bd06eca1c2139"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/节点现场检查与启用页/assets/field-photo-reference.png",
+    "url": "/assets/c581068f3cd55632.png",
+    "sha256": "c581068f3cd556323aa1e154be4a873925ce7186f442900abb4c23c243562d92"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/节点现场检查与启用页/assets/upload.svg",
+    "url": "/assets/ca5493d4262a3f90.svg",
+    "sha256": "ca5493d4262a3f901c5c554eb3d696a562fa52ddcf54e8c8ad5d9b1d05188a04"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/节点现场检查与启用页/assets/shield-orange.svg",
+    "url": "/assets/9d7495a6b6b417c9.svg",
+    "sha256": "9d7495a6b6b417c99ab22246cdf63920fbbb3ed47cd8b3319b6f3979238cf459"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Mission管理主页面/assets/fonts/NotoSansSC-VF.ttf",
+    "url": "/assets/763146584cf07102.ttf",
+    "sha256": "763146584cf0710223441356b4395e279021b0806c196614377a7a0174ae074a"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Mission管理主页面/assets/chevron-down.svg",
+    "url": "/assets/5656d6e6ebb94d65.svg",
+    "sha256": "5656d6e6ebb94d655306da304db96991ecb943d55ff27dc1c07a85cf48a513a7"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Mission管理主页面/assets/brand-mark.svg",
+    "url": "/assets/1fdc9c3f71a2db2b.svg",
+    "sha256": "1fdc9c3f71a2db2b573010d37d0a62b524ca949b382cd5f66ceb4cc8ae3d7336"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Mission管理主页面/assets/brand-wordmark.svg",
+    "url": "/assets/de5c98663690cf07.svg",
+    "sha256": "de5c98663690cf071e56cbbbfbeb50e5e44a48be0332f67e330e8485ac7c2b6b"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Mission管理主页面/assets/nav-home.svg",
+    "url": "/assets/2d3069eacdd7ec96.svg",
+    "sha256": "2d3069eacdd7ec963a1f258a9df82172a52e540b8ce42062613e9951d32443d6"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Mission管理主页面/assets/nav-user.svg",
+    "url": "/assets/eceeac919e28487d.svg",
+    "sha256": "eceeac919e28487d25d8965bd931bf8a442693f77e0bc2f78011cac776c0eae2"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Mission管理主页面/assets/nav-operator.svg",
+    "url": "/assets/84a3ab7c8ebb4e25.svg",
+    "sha256": "84a3ab7c8ebb4e2570b3083cfee96b5dba0431477f402ae07cef675684c2fcd3"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Mission管理主页面/assets/nav-role.svg",
+    "url": "/assets/d891bae4cebc71fb.svg",
+    "sha256": "d891bae4cebc71fb0fe7a7ce63581e654a155a8e941945b2f85b598a0fd137a1"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Mission管理主页面/assets/nav-drone.svg",
+    "url": "/assets/fa0fe569d0a1ddd5.svg",
+    "sha256": "fa0fe569d0a1ddd507a71ea92b25a3d93f4da4c88ed0be4bec756ac5ad469ac9"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Mission管理主页面/assets/nav-agent.svg",
+    "url": "/assets/5ae5a8ccb2aa6d06.svg",
+    "sha256": "5ae5a8ccb2aa6d06ff9945bc28febc608cdbcb6aabbc842528adee308a258d17"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Mission管理主页面/assets/nav-station.svg",
+    "url": "/assets/860e42f5ddb1effa.svg",
+    "sha256": "860e42f5ddb1effa4234ed1b92972caa77b03f6ef16c60ffad8be264caea12ae"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Mission管理主页面/assets/nav-pin.svg",
+    "url": "/assets/69f52d2527b06ac5.svg",
+    "sha256": "69f52d2527b06ac51fbd7ea052cdd8dac9da913e270326f26ddd611e50cc21c0"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Mission管理主页面/assets/nav-mission-active.svg",
+    "url": "/assets/61a454be775699dc.svg",
+    "sha256": "61a454be775699dcc6c54f07881e8c516ebc07873077a1a5cf1724914d750f1a"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Mission管理主页面/assets/nav-logs.svg",
+    "url": "/assets/6ef4b6d0bcb29cff.svg",
+    "sha256": "6ef4b6d0bcb29cff47c380636d858430ac9024b91dbe88e2ac8b8c3c9c5ae9ee"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Mission管理主页面/assets/nav-settings.svg",
+    "url": "/assets/78503ff1d0855060.svg",
+    "sha256": "78503ff1d08550609b2cc419b0aac927bda232fd8cbd3491d1359852c6785c9b"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Mission管理主页面/assets/system-shield.svg",
+    "url": "/assets/ff65c50e030dc7c9.svg",
+    "sha256": "ff65c50e030dc7c9d407bb7fe41747d036b86ecd0036f72a89b930e55ac1d50d"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Mission管理主页面/assets/search.svg",
+    "url": "/assets/cb6488ed1b666cef.svg",
+    "sha256": "cb6488ed1b666cefc7be71de774475bc7b3d084cccf15a5d3d9856e1a0ae8652"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Mission管理主页面/assets/bell.svg",
+    "url": "/assets/762f2dfc79012255.svg",
+    "sha256": "762f2dfc79012255cc204e9f7b2b8f13566b644621f6b97629830ead03ffdc77"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Mission管理主页面/assets/admin-avatar.svg",
+    "url": "/assets/29100c8294a0cc96.svg",
+    "sha256": "29100c8294a0cc96c00a966031bff9430a5464c77ed3634d0685c731ce3b544d"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Mission管理主页面/assets/mission-total.svg",
+    "url": "/assets/087f09e8c52d67de.svg",
+    "sha256": "087f09e8c52d67de9e77c2f891ceb6de458d71f799ace07dc8117d5e54553ddc"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Mission管理主页面/assets/mission-running.svg",
+    "url": "/assets/2f439a212c447eee.svg",
+    "sha256": "2f439a212c447eeec3ffe856546c7d08bbc6f975e2ce957c9ab5262116fb29ea"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Mission管理主页面/assets/mission-completed.svg",
+    "url": "/assets/45321032af0769d4.svg",
+    "sha256": "45321032af0769d46ec71832f98eeafd82d9f34a93e833b55b7a18e67b6a96bd"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Mission管理主页面/assets/mission-error.svg",
+    "url": "/assets/85d3c947b6b4bfbf.svg",
+    "sha256": "85d3c947b6b4bfbfb61558cd3b369687f7cd0a58376e37b7a3e03e2a102b200f"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Mission管理主页面/assets/mission-stopped.svg",
+    "url": "/assets/5e3c33e50de84102.svg",
+    "sha256": "5e3c33e50de84102996c2ce0434f9fc16443759c3ae2e78940f44809784cd194"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Mission管理主页面/assets/calendar.svg",
+    "url": "/assets/eef313bfd7cc7bb4.svg",
+    "sha256": "eef313bfd7cc7bb4262fcd9f8ddfc6bca23df225b62a87d5aac7539539fed906"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Mission管理主页面/assets/more.svg",
+    "url": "/assets/053a47c0c1eb3060.svg",
+    "sha256": "053a47c0c1eb3060b45d5ee27260e670b3364d267c4c1acc395a96e754ca6497"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Mission管理主页面/assets/mission-status-ring.svg",
+    "url": "/assets/d4190c5bdfe564f5.svg",
+    "sha256": "d4190c5bdfe564f5de86204e3e6aa2e73aa4c3be064063dfbe247445d9cf9609"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Mission管理主页面/assets/step-arrow.svg",
+    "url": "/assets/bbd9642417fc0392.svg",
+    "sha256": "bbd9642417fc03923a3a4f3c2688753dc173f035bf2c7f5654c25470d3ad8f9f"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Mission管理主页面/assets/notice-info.svg",
+    "url": "/assets/b0b197d7d6dda2be.svg",
+    "sha256": "b0b197d7d6dda2bed7dc06fd2a4692f6481f968238f49054a33aa54d8a7a4304"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统日志主页面/assets/fonts/NotoSansSC-VF.ttf",
+    "url": "/assets/763146584cf07102.ttf",
+    "sha256": "763146584cf0710223441356b4395e279021b0806c196614377a7a0174ae074a"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统日志主页面/assets/brand-mark.svg",
+    "url": "/assets/1fdc9c3f71a2db2b.svg",
+    "sha256": "1fdc9c3f71a2db2b573010d37d0a62b524ca949b382cd5f66ceb4cc8ae3d7336"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统日志主页面/assets/brand-wordmark.svg",
+    "url": "/assets/de5c98663690cf07.svg",
+    "sha256": "de5c98663690cf071e56cbbbfbeb50e5e44a48be0332f67e330e8485ac7c2b6b"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统日志主页面/assets/nav-home.svg",
+    "url": "/assets/2d3069eacdd7ec96.svg",
+    "sha256": "2d3069eacdd7ec963a1f258a9df82172a52e540b8ce42062613e9951d32443d6"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统日志主页面/assets/nav-user.svg",
+    "url": "/assets/eceeac919e28487d.svg",
+    "sha256": "eceeac919e28487d25d8965bd931bf8a442693f77e0bc2f78011cac776c0eae2"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统日志主页面/assets/nav-operator.svg",
+    "url": "/assets/84a3ab7c8ebb4e25.svg",
+    "sha256": "84a3ab7c8ebb4e2570b3083cfee96b5dba0431477f402ae07cef675684c2fcd3"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统日志主页面/assets/nav-role.svg",
+    "url": "/assets/f457633dfb06d8bf.svg",
+    "sha256": "f457633dfb06d8bf12d08eb54fcca7dd5d8d837e993cc254647a9f9daf4099e4"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统日志主页面/assets/nav-drone.svg",
+    "url": "/assets/fa0fe569d0a1ddd5.svg",
+    "sha256": "fa0fe569d0a1ddd507a71ea92b25a3d93f4da4c88ed0be4bec756ac5ad469ac9"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统日志主页面/assets/nav-agent.svg",
+    "url": "/assets/5ae5a8ccb2aa6d06.svg",
+    "sha256": "5ae5a8ccb2aa6d06ff9945bc28febc608cdbcb6aabbc842528adee308a258d17"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统日志主页面/assets/nav-station.svg",
+    "url": "/assets/860e42f5ddb1effa.svg",
+    "sha256": "860e42f5ddb1effa4234ed1b92972caa77b03f6ef16c60ffad8be264caea12ae"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统日志主页面/assets/nav-pin.svg",
+    "url": "/assets/69f52d2527b06ac5.svg",
+    "sha256": "69f52d2527b06ac51fbd7ea052cdd8dac9da913e270326f26ddd611e50cc21c0"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统日志主页面/assets/nav-mission.svg",
+    "url": "/assets/1e4c732a73efa208.svg",
+    "sha256": "1e4c732a73efa2082e0c92d32c792e6fca6a1437d5285e5b2429bb08159c55d1"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统日志主页面/assets/nav-logs-active.svg",
+    "url": "/assets/70df305c00f66097.svg",
+    "sha256": "70df305c00f66097457e88a65080c013d0a3dff7fc9c8fb4dc43402e30d8f3e4"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统日志主页面/assets/nav-settings.svg",
+    "url": "/assets/78503ff1d0855060.svg",
+    "sha256": "78503ff1d08550609b2cc419b0aac927bda232fd8cbd3491d1359852c6785c9b"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统日志主页面/assets/system-shield.svg",
+    "url": "/assets/ff65c50e030dc7c9.svg",
+    "sha256": "ff65c50e030dc7c9d407bb7fe41747d036b86ecd0036f72a89b930e55ac1d50d"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统日志主页面/assets/search.svg",
+    "url": "/assets/cb6488ed1b666cef.svg",
+    "sha256": "cb6488ed1b666cefc7be71de774475bc7b3d084cccf15a5d3d9856e1a0ae8652"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统日志主页面/assets/bell.svg",
+    "url": "/assets/762f2dfc79012255.svg",
+    "sha256": "762f2dfc79012255cc204e9f7b2b8f13566b644621f6b97629830ead03ffdc77"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统日志主页面/assets/admin-avatar.svg",
+    "url": "/assets/29100c8294a0cc96.svg",
+    "sha256": "29100c8294a0cc96c00a966031bff9430a5464c77ed3634d0685c731ce3b544d"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统日志主页面/assets/stat-log.svg",
+    "url": "/assets/8292d6899d4c7f02.svg",
+    "sha256": "8292d6899d4c7f023451fe86e7cbe8b3cfa0232eb09f22188255ac13c6176a55"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统日志主页面/assets/stat-login.svg",
+    "url": "/assets/0abf785b7495438f.svg",
+    "sha256": "0abf785b7495438f53d68b12149a3884dd4d370552a475d26f6ec41dda8cc1a1"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统日志主页面/assets/stat-permission.svg",
+    "url": "/assets/3ed8d21c9e3971d0.svg",
+    "sha256": "3ed8d21c9e3971d00fe33975b3cd38a7b2f5ceb9b09e59e3447e6f0656a8396e"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统日志主页面/assets/stat-warning.svg",
+    "url": "/assets/589468db17edf6d7.svg",
+    "sha256": "589468db17edf6d7f1344ccd8357a246a01a8fbc6108749cac9be105d826be7d"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统日志主页面/assets/stat-device.svg",
+    "url": "/assets/58b81cae9a875eae.svg",
+    "sha256": "58b81cae9a875eae174d51364a285ca4b9aa2c2178350063c7a2eb2a8f3295b5"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统日志主页面/assets/calendar.svg",
+    "url": "/assets/08146984ae234e29.svg",
+    "sha256": "08146984ae234e29753f590fea06230c2aa69f84b447b013521b2f0a2fafe2ac"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统日志主页面/assets/risk-shield.svg",
+    "url": "/assets/17758a0bd87197ab.svg",
+    "sha256": "17758a0bd87197ab640b0c463f48374508befc789b12b10e6c559880ed5d15e7"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统日志主页面/assets/automatic-gear.svg",
+    "url": "/assets/37ea715ff6b2eed9.svg",
+    "sha256": "37ea715ff6b2eed9ac0b174cf737f9fe65e37b42e6c66a59c3fe882099867d7c"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统日志主页面/assets/audit-check.svg",
+    "url": "/assets/74772136baf7c7ee.svg",
+    "sha256": "74772136baf7c7ee841bffb217bc6ed27f88d650a4432005a1b0907678fb645a"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置主页面_基础信息/assets/fonts/NotoSansSC-VF.ttf",
+    "url": "/assets/763146584cf07102.ttf",
+    "sha256": "763146584cf0710223441356b4395e279021b0806c196614377a7a0174ae074a"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置主页面_基础信息/assets/brand-mark.svg",
+    "url": "/assets/1fdc9c3f71a2db2b.svg",
+    "sha256": "1fdc9c3f71a2db2b573010d37d0a62b524ca949b382cd5f66ceb4cc8ae3d7336"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置主页面_基础信息/assets/brand-wordmark.svg",
+    "url": "/assets/de5c98663690cf07.svg",
+    "sha256": "de5c98663690cf071e56cbbbfbeb50e5e44a48be0332f67e330e8485ac7c2b6b"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置主页面_基础信息/assets/nav-home.svg",
+    "url": "/assets/2d3069eacdd7ec96.svg",
+    "sha256": "2d3069eacdd7ec963a1f258a9df82172a52e540b8ce42062613e9951d32443d6"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置主页面_基础信息/assets/nav-user.svg",
+    "url": "/assets/eceeac919e28487d.svg",
+    "sha256": "eceeac919e28487d25d8965bd931bf8a442693f77e0bc2f78011cac776c0eae2"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置主页面_基础信息/assets/nav-operator.svg",
+    "url": "/assets/84a3ab7c8ebb4e25.svg",
+    "sha256": "84a3ab7c8ebb4e2570b3083cfee96b5dba0431477f402ae07cef675684c2fcd3"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置主页面_基础信息/assets/nav-role.svg",
+    "url": "/assets/1a9da0cc54e86142.svg",
+    "sha256": "1a9da0cc54e861428677d86d8c815f15abc18b7a5c2580bb97c84bef777b475f"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置主页面_基础信息/assets/nav-drone.svg",
+    "url": "/assets/fa0fe569d0a1ddd5.svg",
+    "sha256": "fa0fe569d0a1ddd507a71ea92b25a3d93f4da4c88ed0be4bec756ac5ad469ac9"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置主页面_基础信息/assets/nav-agent.svg",
+    "url": "/assets/5ae5a8ccb2aa6d06.svg",
+    "sha256": "5ae5a8ccb2aa6d06ff9945bc28febc608cdbcb6aabbc842528adee308a258d17"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置主页面_基础信息/assets/nav-station.svg",
+    "url": "/assets/860e42f5ddb1effa.svg",
+    "sha256": "860e42f5ddb1effa4234ed1b92972caa77b03f6ef16c60ffad8be264caea12ae"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置主页面_基础信息/assets/nav-pin.svg",
+    "url": "/assets/69f52d2527b06ac5.svg",
+    "sha256": "69f52d2527b06ac51fbd7ea052cdd8dac9da913e270326f26ddd611e50cc21c0"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置主页面_基础信息/assets/nav-mission.svg",
+    "url": "/assets/1e4c732a73efa208.svg",
+    "sha256": "1e4c732a73efa2082e0c92d32c792e6fca6a1437d5285e5b2429bb08159c55d1"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置主页面_基础信息/assets/nav-logs.svg",
+    "url": "/assets/6ef4b6d0bcb29cff.svg",
+    "sha256": "6ef4b6d0bcb29cff47c380636d858430ac9024b91dbe88e2ac8b8c3c9c5ae9ee"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置主页面_基础信息/assets/nav-settings-active.svg",
+    "url": "/assets/473587d47832e847.svg",
+    "sha256": "473587d47832e84743234cc6da1622fa8120570b0a0ddcc20c26b723b315dfc6"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置主页面_基础信息/assets/system-shield.svg",
+    "url": "/assets/ff65c50e030dc7c9.svg",
+    "sha256": "ff65c50e030dc7c9d407bb7fe41747d036b86ecd0036f72a89b930e55ac1d50d"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置主页面_基础信息/assets/search.svg",
+    "url": "/assets/cb6488ed1b666cef.svg",
+    "sha256": "cb6488ed1b666cefc7be71de774475bc7b3d084cccf15a5d3d9856e1a0ae8652"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置主页面_基础信息/assets/bell.svg",
+    "url": "/assets/762f2dfc79012255.svg",
+    "sha256": "762f2dfc79012255cc204e9f7b2b8f13566b644621f6b97629830ead03ffdc77"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置主页面_基础信息/assets/admin-avatar.svg",
+    "url": "/assets/29100c8294a0cc96.svg",
+    "sha256": "29100c8294a0cc96c00a966031bff9430a5464c77ed3634d0685c731ce3b544d"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置主页面_基础信息/assets/shield-confirm.svg",
+    "url": "/assets/a5d2dc4cde8b1777.svg",
+    "sha256": "a5d2dc4cde8b1777a9f3324c93de5aad5e14379c314d6fa99d29a75c518b07a9"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置主页面_基础信息/assets/bell-orange.svg",
+    "url": "/assets/4071070267b8a645.svg",
+    "sha256": "4071070267b8a645b0caf8e388c59632db426c66ad53ac5c5514568abbd94ac7"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置主页面_基础信息/assets/tab-data.svg",
+    "url": "/assets/e7a3778e29cd7977.svg",
+    "sha256": "e7a3778e29cd79771e977c0f1147556e70950e76612e1ab580f2f5875e946d04"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置主页面_基础信息/assets/tab-status.svg",
+    "url": "/assets/526fd0399692bfe1.svg",
+    "sha256": "526fd0399692bfe17689679c4fc685ead87743bd0e9f98d1128c102b86742d5c"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置主页面_基础信息/assets/down.svg",
+    "url": "/assets/e6d3f267bde1732c.svg",
+    "sha256": "e6d3f267bde1732c6a7cdb421523be63f5f91f236cbb0fabae1013e8c7ea79a5"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置主页面_基础信息/assets/info.svg",
+    "url": "/assets/1875d6924bff4f67.svg",
+    "sha256": "1875d6924bff4f67ee39aae3f1ebd871c0c5e2b1d7ea9e5226812009849c20db"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置主页面_基础信息/assets/calendar.svg",
+    "url": "/assets/0f6ed128bb4ad8ac.svg",
+    "sha256": "0f6ed128bb4ad8ac16ace6367bf23df70636ddb95878530f30f5179bf43e3141"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_配送业务规则_无弹窗/assets/fonts/NotoSansSC-VF.ttf",
+    "url": "/assets/763146584cf07102.ttf",
+    "sha256": "763146584cf0710223441356b4395e279021b0806c196614377a7a0174ae074a"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_配送业务规则_无弹窗/assets/brand-mark.svg",
+    "url": "/assets/1fdc9c3f71a2db2b.svg",
+    "sha256": "1fdc9c3f71a2db2b573010d37d0a62b524ca949b382cd5f66ceb4cc8ae3d7336"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_配送业务规则_无弹窗/assets/brand-wordmark.svg",
+    "url": "/assets/de5c98663690cf07.svg",
+    "sha256": "de5c98663690cf071e56cbbbfbeb50e5e44a48be0332f67e330e8485ac7c2b6b"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_配送业务规则_无弹窗/assets/nav-home.svg",
+    "url": "/assets/2d3069eacdd7ec96.svg",
+    "sha256": "2d3069eacdd7ec963a1f258a9df82172a52e540b8ce42062613e9951d32443d6"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_配送业务规则_无弹窗/assets/nav-user.svg",
+    "url": "/assets/eceeac919e28487d.svg",
+    "sha256": "eceeac919e28487d25d8965bd931bf8a442693f77e0bc2f78011cac776c0eae2"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_配送业务规则_无弹窗/assets/nav-operator.svg",
+    "url": "/assets/84a3ab7c8ebb4e25.svg",
+    "sha256": "84a3ab7c8ebb4e2570b3083cfee96b5dba0431477f402ae07cef675684c2fcd3"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_配送业务规则_无弹窗/assets/nav-role.svg",
+    "url": "/assets/1a9da0cc54e86142.svg",
+    "sha256": "1a9da0cc54e861428677d86d8c815f15abc18b7a5c2580bb97c84bef777b475f"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_配送业务规则_无弹窗/assets/nav-drone.svg",
+    "url": "/assets/fa0fe569d0a1ddd5.svg",
+    "sha256": "fa0fe569d0a1ddd507a71ea92b25a3d93f4da4c88ed0be4bec756ac5ad469ac9"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_配送业务规则_无弹窗/assets/nav-agent.svg",
+    "url": "/assets/5ae5a8ccb2aa6d06.svg",
+    "sha256": "5ae5a8ccb2aa6d06ff9945bc28febc608cdbcb6aabbc842528adee308a258d17"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_配送业务规则_无弹窗/assets/nav-station.svg",
+    "url": "/assets/860e42f5ddb1effa.svg",
+    "sha256": "860e42f5ddb1effa4234ed1b92972caa77b03f6ef16c60ffad8be264caea12ae"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_配送业务规则_无弹窗/assets/nav-pin.svg",
+    "url": "/assets/69f52d2527b06ac5.svg",
+    "sha256": "69f52d2527b06ac51fbd7ea052cdd8dac9da913e270326f26ddd611e50cc21c0"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_配送业务规则_无弹窗/assets/nav-mission.svg",
+    "url": "/assets/1e4c732a73efa208.svg",
+    "sha256": "1e4c732a73efa2082e0c92d32c792e6fca6a1437d5285e5b2429bb08159c55d1"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_配送业务规则_无弹窗/assets/nav-logs.svg",
+    "url": "/assets/6ef4b6d0bcb29cff.svg",
+    "sha256": "6ef4b6d0bcb29cff47c380636d858430ac9024b91dbe88e2ac8b8c3c9c5ae9ee"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_配送业务规则_无弹窗/assets/nav-settings-active.svg",
+    "url": "/assets/473587d47832e847.svg",
+    "sha256": "473587d47832e84743234cc6da1622fa8120570b0a0ddcc20c26b723b315dfc6"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_配送业务规则_无弹窗/assets/search.svg",
+    "url": "/assets/cb6488ed1b666cef.svg",
+    "sha256": "cb6488ed1b666cefc7be71de774475bc7b3d084cccf15a5d3d9856e1a0ae8652"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_配送业务规则_无弹窗/assets/bell.svg",
+    "url": "/assets/762f2dfc79012255.svg",
+    "sha256": "762f2dfc79012255cc204e9f7b2b8f13566b644621f6b97629830ead03ffdc77"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_配送业务规则_无弹窗/assets/admin-avatar.svg",
+    "url": "/assets/29100c8294a0cc96.svg",
+    "sha256": "29100c8294a0cc96c00a966031bff9430a5464c77ed3634d0685c731ce3b544d"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_配送业务规则_无弹窗/assets/alert.svg",
+    "url": "/assets/43eef05222c858d8.svg",
+    "sha256": "43eef05222c858d82e4190787d8b42a6f2652861d333e98809e81b00b5bd54b5"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_配送业务规则_无弹窗/assets/lock.svg",
+    "url": "/assets/5f9d2ac8a2ef77b9.svg",
+    "sha256": "5f9d2ac8a2ef77b9c474b5fed674083c5bf559fa749825c5a7444e8b9a0f0854"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_配送业务规则_无弹窗/assets/info.svg",
+    "url": "/assets/1875d6924bff4f67.svg",
+    "sha256": "1875d6924bff4f67ee39aae3f1ebd871c0c5e2b1d7ea9e5226812009849c20db"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_配送业务规则_无弹窗/assets/shield-navy.svg",
+    "url": "/assets/d394b4ecf62c54a1.svg",
+    "sha256": "d394b4ecf62c54a12f6db3a82db89937dc4778e579e6d0c86ca78988154d8716"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_配送业务规则_无弹窗/assets/warning.svg",
+    "url": "/assets/e4101c6ac543a6b9.svg",
+    "sha256": "e4101c6ac543a6b90164715d4ecd4ed6d5e78ecd41c0525c543162899e7abd9e"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_配送业务规则_无弹窗/assets/down.svg",
+    "url": "/assets/e6d3f267bde1732c.svg",
+    "sha256": "e6d3f267bde1732c6a7cdb421523be63f5f91f236cbb0fabae1013e8c7ea79a5"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_配送业务规则_无弹窗/assets/shield-green.svg",
+    "url": "/assets/e0f065ae17a94701.svg",
+    "sha256": "e0f065ae17a947013150f7eb02cb9e0759ff90eefd3560f8754b0c6c76ece9a3"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_配送业务规则_无弹窗/assets/circle-check.svg",
+    "url": "/assets/69580f9125294fe4.svg",
+    "sha256": "69580f9125294fe42d6d2366da6965d756225cd12c1b47744a1ee4225b0a4cc5"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_配送业务规则_无弹窗/assets/system-shield.svg",
+    "url": "/assets/ff65c50e030dc7c9.svg",
+    "sha256": "ff65c50e030dc7c9d407bb7fe41747d036b86ecd0036f72a89b930e55ac1d50d"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_通知设置页/assets/brand-mark.svg",
+    "url": "/assets/1fdc9c3f71a2db2b.svg",
+    "sha256": "1fdc9c3f71a2db2b573010d37d0a62b524ca949b382cd5f66ceb4cc8ae3d7336"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_通知设置页/assets/brand-wordmark.svg",
+    "url": "/assets/de5c98663690cf07.svg",
+    "sha256": "de5c98663690cf071e56cbbbfbeb50e5e44a48be0332f67e330e8485ac7c2b6b"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_通知设置页/assets/nav-home.svg",
+    "url": "/assets/2d3069eacdd7ec96.svg",
+    "sha256": "2d3069eacdd7ec963a1f258a9df82172a52e540b8ce42062613e9951d32443d6"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_通知设置页/assets/nav-user.svg",
+    "url": "/assets/eceeac919e28487d.svg",
+    "sha256": "eceeac919e28487d25d8965bd931bf8a442693f77e0bc2f78011cac776c0eae2"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_通知设置页/assets/nav-operator.svg",
+    "url": "/assets/84a3ab7c8ebb4e25.svg",
+    "sha256": "84a3ab7c8ebb4e2570b3083cfee96b5dba0431477f402ae07cef675684c2fcd3"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_通知设置页/assets/nav-role.svg",
+    "url": "/assets/1a9da0cc54e86142.svg",
+    "sha256": "1a9da0cc54e861428677d86d8c815f15abc18b7a5c2580bb97c84bef777b475f"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_通知设置页/assets/nav-drone.svg",
+    "url": "/assets/fa0fe569d0a1ddd5.svg",
+    "sha256": "fa0fe569d0a1ddd507a71ea92b25a3d93f4da4c88ed0be4bec756ac5ad469ac9"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_通知设置页/assets/nav-agent.svg",
+    "url": "/assets/5ae5a8ccb2aa6d06.svg",
+    "sha256": "5ae5a8ccb2aa6d06ff9945bc28febc608cdbcb6aabbc842528adee308a258d17"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_通知设置页/assets/nav-station.svg",
+    "url": "/assets/860e42f5ddb1effa.svg",
+    "sha256": "860e42f5ddb1effa4234ed1b92972caa77b03f6ef16c60ffad8be264caea12ae"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_通知设置页/assets/nav-pin.svg",
+    "url": "/assets/69f52d2527b06ac5.svg",
+    "sha256": "69f52d2527b06ac51fbd7ea052cdd8dac9da913e270326f26ddd611e50cc21c0"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_通知设置页/assets/nav-mission.svg",
+    "url": "/assets/1e4c732a73efa208.svg",
+    "sha256": "1e4c732a73efa2082e0c92d32c792e6fca6a1437d5285e5b2429bb08159c55d1"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_通知设置页/assets/nav-logs.svg",
+    "url": "/assets/6ef4b6d0bcb29cff.svg",
+    "sha256": "6ef4b6d0bcb29cff47c380636d858430ac9024b91dbe88e2ac8b8c3c9c5ae9ee"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_通知设置页/assets/nav-settings-active.svg",
+    "url": "/assets/473587d47832e847.svg",
+    "sha256": "473587d47832e84743234cc6da1622fa8120570b0a0ddcc20c26b723b315dfc6"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_通知设置页/assets/search.svg",
+    "url": "/assets/cb6488ed1b666cef.svg",
+    "sha256": "cb6488ed1b666cefc7be71de774475bc7b3d084cccf15a5d3d9856e1a0ae8652"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_通知设置页/assets/bell.svg",
+    "url": "/assets/762f2dfc79012255.svg",
+    "sha256": "762f2dfc79012255cc204e9f7b2b8f13566b644621f6b97629830ead03ffdc77"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_通知设置页/assets/admin-avatar.svg",
+    "url": "/assets/29100c8294a0cc96.svg",
+    "sha256": "29100c8294a0cc96c00a966031bff9430a5464c77ed3634d0685c731ce3b544d"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_通知设置页/assets/bell-orange.svg",
+    "url": "/assets/4071070267b8a645.svg",
+    "sha256": "4071070267b8a645b0caf8e388c59632db426c66ad53ac5c5514568abbd94ac7"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_通知设置页/assets/shield-confirm.svg",
+    "url": "/assets/a5d2dc4cde8b1777.svg",
+    "sha256": "a5d2dc4cde8b1777a9f3324c93de5aad5e14379c314d6fa99d29a75c518b07a9"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_通知设置页/assets/tab-data.svg",
+    "url": "/assets/e7a3778e29cd7977.svg",
+    "sha256": "e7a3778e29cd79771e977c0f1147556e70950e76612e1ab580f2f5875e946d04"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_通知设置页/assets/tab-status.svg",
+    "url": "/assets/526fd0399692bfe1.svg",
+    "sha256": "526fd0399692bfe17689679c4fc685ead87743bd0e9f98d1128c102b86742d5c"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_通知设置页/assets/circle-check.svg",
+    "url": "/assets/69580f9125294fe4.svg",
+    "sha256": "69580f9125294fe42d6d2366da6965d756225cd12c1b47744a1ee4225b0a4cc5"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_通知设置页/assets/chat-blue.svg",
+    "url": "/assets/d36aa27b1157336e.svg",
+    "sha256": "d36aa27b1157336ee4d02869bd2bf33ce113b76a350806716bf2a67904589297"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_通知设置页/assets/lock.svg",
+    "url": "/assets/5f9d2ac8a2ef77b9.svg",
+    "sha256": "5f9d2ac8a2ef77b9c474b5fed674083c5bf559fa749825c5a7444e8b9a0f0854"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_通知设置页/assets/chat-amber.svg",
+    "url": "/assets/aa9dd0db22e2f248.svg",
+    "sha256": "aa9dd0db22e2f2485b9fc548fc67db07c1528388830a8f15e2bb3bffc2e2f5ae"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_通知设置页/assets/bell-purple.svg",
+    "url": "/assets/0769e7ef369a78a9.svg",
+    "sha256": "0769e7ef369a78a9332d2677853490d5a88fe1aad9cc04b6aa6178fdf5a7f707"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_通知设置页/assets/info.svg",
+    "url": "/assets/1875d6924bff4f67.svg",
+    "sha256": "1875d6924bff4f67ee39aae3f1ebd871c0c5e2b1d7ea9e5226812009849c20db"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_通知设置页/assets/meta-clock.svg",
+    "url": "/assets/379f53233849981e.svg",
+    "sha256": "379f53233849981ef729b3aeec39b22a669a39b67d609b77c0c7253efc963214"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_通知设置页/assets/chat-outline.svg",
+    "url": "/assets/b139999d7c0b0c01.svg",
+    "sha256": "b139999d7c0b0c013bf3d28b33e4c1ed942e81ebce9b0307d79a2fbd234d1cdf"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_通知设置页/assets/warning.svg",
+    "url": "/assets/e4101c6ac543a6b9.svg",
+    "sha256": "e4101c6ac543a6b90164715d4ecd4ed6d5e78ecd41c0525c543162899e7abd9e"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_通知设置页/assets/shield-navy.svg",
+    "url": "/assets/d394b4ecf62c54a1.svg",
+    "sha256": "d394b4ecf62c54a12f6db3a82db89937dc4778e579e6d0c86ca78988154d8716"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_通知设置页/assets/down.svg",
+    "url": "/assets/e6d3f267bde1732c.svg",
+    "sha256": "e6d3f267bde1732c6a7cdb421523be63f5f91f236cbb0fabae1013e8c7ea79a5"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_账号安全页/assets/brand-mark.svg",
+    "url": "/assets/1fdc9c3f71a2db2b.svg",
+    "sha256": "1fdc9c3f71a2db2b573010d37d0a62b524ca949b382cd5f66ceb4cc8ae3d7336"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_账号安全页/assets/brand-wordmark.svg",
+    "url": "/assets/de5c98663690cf07.svg",
+    "sha256": "de5c98663690cf071e56cbbbfbeb50e5e44a48be0332f67e330e8485ac7c2b6b"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_账号安全页/assets/nav-home.svg",
+    "url": "/assets/2d3069eacdd7ec96.svg",
+    "sha256": "2d3069eacdd7ec963a1f258a9df82172a52e540b8ce42062613e9951d32443d6"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_账号安全页/assets/nav-user.svg",
+    "url": "/assets/eceeac919e28487d.svg",
+    "sha256": "eceeac919e28487d25d8965bd931bf8a442693f77e0bc2f78011cac776c0eae2"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_账号安全页/assets/nav-operator.svg",
+    "url": "/assets/84a3ab7c8ebb4e25.svg",
+    "sha256": "84a3ab7c8ebb4e2570b3083cfee96b5dba0431477f402ae07cef675684c2fcd3"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_账号安全页/assets/nav-role.svg",
+    "url": "/assets/1a9da0cc54e86142.svg",
+    "sha256": "1a9da0cc54e861428677d86d8c815f15abc18b7a5c2580bb97c84bef777b475f"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_账号安全页/assets/nav-drone.svg",
+    "url": "/assets/fa0fe569d0a1ddd5.svg",
+    "sha256": "fa0fe569d0a1ddd507a71ea92b25a3d93f4da4c88ed0be4bec756ac5ad469ac9"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_账号安全页/assets/nav-agent.svg",
+    "url": "/assets/5ae5a8ccb2aa6d06.svg",
+    "sha256": "5ae5a8ccb2aa6d06ff9945bc28febc608cdbcb6aabbc842528adee308a258d17"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_账号安全页/assets/nav-station.svg",
+    "url": "/assets/860e42f5ddb1effa.svg",
+    "sha256": "860e42f5ddb1effa4234ed1b92972caa77b03f6ef16c60ffad8be264caea12ae"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_账号安全页/assets/nav-pin.svg",
+    "url": "/assets/69f52d2527b06ac5.svg",
+    "sha256": "69f52d2527b06ac51fbd7ea052cdd8dac9da913e270326f26ddd611e50cc21c0"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_账号安全页/assets/nav-mission.svg",
+    "url": "/assets/1e4c732a73efa208.svg",
+    "sha256": "1e4c732a73efa2082e0c92d32c792e6fca6a1437d5285e5b2429bb08159c55d1"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_账号安全页/assets/nav-logs.svg",
+    "url": "/assets/6ef4b6d0bcb29cff.svg",
+    "sha256": "6ef4b6d0bcb29cff47c380636d858430ac9024b91dbe88e2ac8b8c3c9c5ae9ee"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_账号安全页/assets/nav-settings-active.svg",
+    "url": "/assets/473587d47832e847.svg",
+    "sha256": "473587d47832e84743234cc6da1622fa8120570b0a0ddcc20c26b723b315dfc6"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_账号安全页/assets/search.svg",
+    "url": "/assets/cb6488ed1b666cef.svg",
+    "sha256": "cb6488ed1b666cefc7be71de774475bc7b3d084cccf15a5d3d9856e1a0ae8652"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_账号安全页/assets/bell.svg",
+    "url": "/assets/762f2dfc79012255.svg",
+    "sha256": "762f2dfc79012255cc204e9f7b2b8f13566b644621f6b97629830ead03ffdc77"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_账号安全页/assets/admin-avatar.svg",
+    "url": "/assets/29100c8294a0cc96.svg",
+    "sha256": "29100c8294a0cc96c00a966031bff9430a5464c77ed3634d0685c731ce3b544d"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_账号安全页/assets/shield-confirm.svg",
+    "url": "/assets/a5d2dc4cde8b1777.svg",
+    "sha256": "a5d2dc4cde8b1777a9f3324c93de5aad5e14379c314d6fa99d29a75c518b07a9"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_账号安全页/assets/bell-orange.svg",
+    "url": "/assets/4071070267b8a645.svg",
+    "sha256": "4071070267b8a645b0caf8e388c59632db426c66ad53ac5c5514568abbd94ac7"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_账号安全页/assets/tab-data.svg",
+    "url": "/assets/e7a3778e29cd7977.svg",
+    "sha256": "e7a3778e29cd79771e977c0f1147556e70950e76612e1ab580f2f5875e946d04"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_账号安全页/assets/tab-status.svg",
+    "url": "/assets/526fd0399692bfe1.svg",
+    "sha256": "526fd0399692bfe17689679c4fc685ead87743bd0e9f98d1128c102b86742d5c"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_账号安全页/assets/shield-blue.svg",
+    "url": "/assets/a5eeb22c952cba5b.svg",
+    "sha256": "a5eeb22c952cba5b8b824c0cdee0ca50a84d4a1e684192cc9c52d60542953ec3"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_账号安全页/assets/meta-user.svg",
+    "url": "/assets/5e23ecd948eafaa3.svg",
+    "sha256": "5e23ecd948eafaa3381d3d421c8a6bf1e2ed1fc4ee8af3370d6d25de381815d3"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_账号安全页/assets/info.svg",
+    "url": "/assets/1875d6924bff4f67.svg",
+    "sha256": "1875d6924bff4f67ee39aae3f1ebd871c0c5e2b1d7ea9e5226812009849c20db"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_账号安全页/assets/down.svg",
+    "url": "/assets/e6d3f267bde1732c.svg",
+    "sha256": "e6d3f267bde1732c6a7cdb421523be63f5f91f236cbb0fabae1013e8c7ea79a5"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_账号安全页/assets/alert.svg",
+    "url": "/assets/43eef05222c858d8.svg",
+    "sha256": "43eef05222c858d82e4190787d8b42a6f2652861d333e98809e81b00b5bd54b5"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_账号安全页/assets/circle-check.svg",
+    "url": "/assets/69580f9125294fe4.svg",
+    "sha256": "69580f9125294fe42d6d2366da6965d756225cd12c1b47744a1ee4225b0a4cc5"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_账号安全页/assets/permission-off.svg",
+    "url": "/assets/6833abefb54b03d5.svg",
+    "sha256": "6833abefb54b03d5de994f82267cf295c1f9d921fb0373aeefbfde9263f69599"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_账号安全页/assets/shield-green.svg",
+    "url": "/assets/e0f065ae17a94701.svg",
+    "sha256": "e0f065ae17a947013150f7eb02cb9e0759ff90eefd3560f8754b0c6c76ece9a3"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_日志与数据/assets/brand-mark.svg",
+    "url": "/assets/1fdc9c3f71a2db2b.svg",
+    "sha256": "1fdc9c3f71a2db2b573010d37d0a62b524ca949b382cd5f66ceb4cc8ae3d7336"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_日志与数据/assets/brand-wordmark.svg",
+    "url": "/assets/de5c98663690cf07.svg",
+    "sha256": "de5c98663690cf071e56cbbbfbeb50e5e44a48be0332f67e330e8485ac7c2b6b"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_日志与数据/assets/nav-home.svg",
+    "url": "/assets/2d3069eacdd7ec96.svg",
+    "sha256": "2d3069eacdd7ec963a1f258a9df82172a52e540b8ce42062613e9951d32443d6"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_日志与数据/assets/nav-user.svg",
+    "url": "/assets/eceeac919e28487d.svg",
+    "sha256": "eceeac919e28487d25d8965bd931bf8a442693f77e0bc2f78011cac776c0eae2"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_日志与数据/assets/nav-operator.svg",
+    "url": "/assets/84a3ab7c8ebb4e25.svg",
+    "sha256": "84a3ab7c8ebb4e2570b3083cfee96b5dba0431477f402ae07cef675684c2fcd3"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_日志与数据/assets/nav-role.svg",
+    "url": "/assets/1a9da0cc54e86142.svg",
+    "sha256": "1a9da0cc54e861428677d86d8c815f15abc18b7a5c2580bb97c84bef777b475f"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_日志与数据/assets/nav-drone.svg",
+    "url": "/assets/fa0fe569d0a1ddd5.svg",
+    "sha256": "fa0fe569d0a1ddd507a71ea92b25a3d93f4da4c88ed0be4bec756ac5ad469ac9"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_日志与数据/assets/nav-agent.svg",
+    "url": "/assets/5ae5a8ccb2aa6d06.svg",
+    "sha256": "5ae5a8ccb2aa6d06ff9945bc28febc608cdbcb6aabbc842528adee308a258d17"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_日志与数据/assets/nav-station.svg",
+    "url": "/assets/860e42f5ddb1effa.svg",
+    "sha256": "860e42f5ddb1effa4234ed1b92972caa77b03f6ef16c60ffad8be264caea12ae"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_日志与数据/assets/nav-pin.svg",
+    "url": "/assets/69f52d2527b06ac5.svg",
+    "sha256": "69f52d2527b06ac51fbd7ea052cdd8dac9da913e270326f26ddd611e50cc21c0"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_日志与数据/assets/nav-mission.svg",
+    "url": "/assets/1e4c732a73efa208.svg",
+    "sha256": "1e4c732a73efa2082e0c92d32c792e6fca6a1437d5285e5b2429bb08159c55d1"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_日志与数据/assets/nav-logs.svg",
+    "url": "/assets/6ef4b6d0bcb29cff.svg",
+    "sha256": "6ef4b6d0bcb29cff47c380636d858430ac9024b91dbe88e2ac8b8c3c9c5ae9ee"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_日志与数据/assets/nav-settings-active.svg",
+    "url": "/assets/473587d47832e847.svg",
+    "sha256": "473587d47832e84743234cc6da1622fa8120570b0a0ddcc20c26b723b315dfc6"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_日志与数据/assets/system-shield.svg",
+    "url": "/assets/ff65c50e030dc7c9.svg",
+    "sha256": "ff65c50e030dc7c9d407bb7fe41747d036b86ecd0036f72a89b930e55ac1d50d"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_日志与数据/assets/search.svg",
+    "url": "/assets/cb6488ed1b666cef.svg",
+    "sha256": "cb6488ed1b666cefc7be71de774475bc7b3d084cccf15a5d3d9856e1a0ae8652"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_日志与数据/assets/bell.svg",
+    "url": "/assets/762f2dfc79012255.svg",
+    "sha256": "762f2dfc79012255cc204e9f7b2b8f13566b644621f6b97629830ead03ffdc77"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_日志与数据/assets/admin-avatar.svg",
+    "url": "/assets/29100c8294a0cc96.svg",
+    "sha256": "29100c8294a0cc96c00a966031bff9430a5464c77ed3634d0685c731ce3b544d"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_日志与数据/assets/database-orange.svg",
+    "url": "/assets/de1b3389f167d017.svg",
+    "sha256": "de1b3389f167d017ac0f791c66106573f7b1da247e34e68b729803231fa21adc"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_日志与数据/assets/bell-orange.svg",
+    "url": "/assets/4071070267b8a645.svg",
+    "sha256": "4071070267b8a645b0caf8e388c59632db426c66ad53ac5c5514568abbd94ac7"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_日志与数据/assets/tab-security.svg",
+    "url": "/assets/39420a1e8fa2edae.svg",
+    "sha256": "39420a1e8fa2edae690ad2fc35f04a0ac5e76f3a28a90b86fbae090cca287be4"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_日志与数据/assets/tab-data.svg",
+    "url": "/assets/e7a3778e29cd7977.svg",
+    "sha256": "e7a3778e29cd79771e977c0f1147556e70950e76612e1ab580f2f5875e946d04"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_日志与数据/assets/tab-status.svg",
+    "url": "/assets/526fd0399692bfe1.svg",
+    "sha256": "526fd0399692bfe17689679c4fc685ead87743bd0e9f98d1128c102b86742d5c"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_日志与数据/assets/database-blue.svg",
+    "url": "/assets/6864004d1eda8269.svg",
+    "sha256": "6864004d1eda826964e5a6b5a3dd4c27fd4111f9ad318f63a0ccde7a7f211d5c"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_日志与数据/assets/folder-blue.svg",
+    "url": "/assets/686be76180f5b2e0.svg",
+    "sha256": "686be76180f5b2e0862fe5e2b4d141c21214fc309fa1475b390e86ead41addfc"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_日志与数据/assets/file-blue.svg",
+    "url": "/assets/6dfd73e3952a5d9f.svg",
+    "sha256": "6dfd73e3952a5d9fd922620245fe43033abf668c232511b255350d087213f3ec"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_日志与数据/assets/photo-blue.svg",
+    "url": "/assets/19b60871f68930a5.svg",
+    "sha256": "19b60871f68930a59c41fe9a477009b1b74f6d20139a4ae20fd8a5426f2a15ac"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_日志与数据/assets/archive-blue.svg",
+    "url": "/assets/6e7ac72dfa868cde.svg",
+    "sha256": "6e7ac72dfa868cde0c402b78da509792f67d849a9c6075b26721df61867badba"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_日志与数据/assets/circle-check.svg",
+    "url": "/assets/69580f9125294fe4.svg",
+    "sha256": "69580f9125294fe42d6d2366da6965d756225cd12c1b47744a1ee4225b0a4cc5"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_日志与数据/assets/lock-red.svg",
+    "url": "/assets/6bf0276d0f4c3e0c.svg",
+    "sha256": "6bf0276d0f4c3e0c6055815418ecf448ddd8f6d4114b5308696a0a750b02912a"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_日志与数据/assets/info-fill.svg",
+    "url": "/assets/b39ddfeaabb9756f.svg",
+    "sha256": "b39ddfeaabb9756f3663b26d6ecb0fa369039d15fb9bfb63594d2213e834f208"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_日志与数据/assets/shield-navy.svg",
+    "url": "/assets/d394b4ecf62c54a1.svg",
+    "sha256": "d394b4ecf62c54a12f6db3a82db89937dc4778e579e6d0c86ca78988154d8716"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_日志与数据/assets/lock.svg",
+    "url": "/assets/5f9d2ac8a2ef77b9.svg",
+    "sha256": "5f9d2ac8a2ef77b9c474b5fed674083c5bf559fa749825c5a7444e8b9a0f0854"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_日志与数据/assets/warning.svg",
+    "url": "/assets/e4101c6ac543a6b9.svg",
+    "sha256": "e4101c6ac543a6b90164715d4ecd4ed6d5e78ecd41c0525c543162899e7abd9e"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_日志与数据/assets/right.svg",
+    "url": "/assets/899d43179034112e.svg",
+    "sha256": "899d43179034112e73f9117a58fd5a8daa19047946cbaa5502bea6d633f19b47"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_系统状态_统一布局版/assets/brand-mark.svg",
+    "url": "/assets/1fdc9c3f71a2db2b.svg",
+    "sha256": "1fdc9c3f71a2db2b573010d37d0a62b524ca949b382cd5f66ceb4cc8ae3d7336"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_系统状态_统一布局版/assets/brand-wordmark.svg",
+    "url": "/assets/de5c98663690cf07.svg",
+    "sha256": "de5c98663690cf071e56cbbbfbeb50e5e44a48be0332f67e330e8485ac7c2b6b"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_系统状态_统一布局版/assets/nav-home.svg",
+    "url": "/assets/2d3069eacdd7ec96.svg",
+    "sha256": "2d3069eacdd7ec963a1f258a9df82172a52e540b8ce42062613e9951d32443d6"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_系统状态_统一布局版/assets/nav-user.svg",
+    "url": "/assets/eceeac919e28487d.svg",
+    "sha256": "eceeac919e28487d25d8965bd931bf8a442693f77e0bc2f78011cac776c0eae2"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_系统状态_统一布局版/assets/nav-operator.svg",
+    "url": "/assets/84a3ab7c8ebb4e25.svg",
+    "sha256": "84a3ab7c8ebb4e2570b3083cfee96b5dba0431477f402ae07cef675684c2fcd3"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_系统状态_统一布局版/assets/nav-role.svg",
+    "url": "/assets/1a9da0cc54e86142.svg",
+    "sha256": "1a9da0cc54e861428677d86d8c815f15abc18b7a5c2580bb97c84bef777b475f"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_系统状态_统一布局版/assets/nav-drone.svg",
+    "url": "/assets/fa0fe569d0a1ddd5.svg",
+    "sha256": "fa0fe569d0a1ddd507a71ea92b25a3d93f4da4c88ed0be4bec756ac5ad469ac9"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_系统状态_统一布局版/assets/nav-agent.svg",
+    "url": "/assets/5ae5a8ccb2aa6d06.svg",
+    "sha256": "5ae5a8ccb2aa6d06ff9945bc28febc608cdbcb6aabbc842528adee308a258d17"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_系统状态_统一布局版/assets/nav-station.svg",
+    "url": "/assets/860e42f5ddb1effa.svg",
+    "sha256": "860e42f5ddb1effa4234ed1b92972caa77b03f6ef16c60ffad8be264caea12ae"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_系统状态_统一布局版/assets/nav-pin.svg",
+    "url": "/assets/69f52d2527b06ac5.svg",
+    "sha256": "69f52d2527b06ac51fbd7ea052cdd8dac9da913e270326f26ddd611e50cc21c0"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_系统状态_统一布局版/assets/nav-mission.svg",
+    "url": "/assets/1e4c732a73efa208.svg",
+    "sha256": "1e4c732a73efa2082e0c92d32c792e6fca6a1437d5285e5b2429bb08159c55d1"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_系统状态_统一布局版/assets/nav-logs.svg",
+    "url": "/assets/6ef4b6d0bcb29cff.svg",
+    "sha256": "6ef4b6d0bcb29cff47c380636d858430ac9024b91dbe88e2ac8b8c3c9c5ae9ee"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_系统状态_统一布局版/assets/nav-settings-active.svg",
+    "url": "/assets/473587d47832e847.svg",
+    "sha256": "473587d47832e84743234cc6da1622fa8120570b0a0ddcc20c26b723b315dfc6"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_系统状态_统一布局版/assets/system-shield.svg",
+    "url": "/assets/ff65c50e030dc7c9.svg",
+    "sha256": "ff65c50e030dc7c9d407bb7fe41747d036b86ecd0036f72a89b930e55ac1d50d"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_系统状态_统一布局版/assets/search.svg",
+    "url": "/assets/cb6488ed1b666cef.svg",
+    "sha256": "cb6488ed1b666cefc7be71de774475bc7b3d084cccf15a5d3d9856e1a0ae8652"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_系统状态_统一布局版/assets/bell.svg",
+    "url": "/assets/762f2dfc79012255.svg",
+    "sha256": "762f2dfc79012255cc204e9f7b2b8f13566b644621f6b97629830ead03ffdc77"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_系统状态_统一布局版/assets/admin-avatar.svg",
+    "url": "/assets/29100c8294a0cc96.svg",
+    "sha256": "29100c8294a0cc96c00a966031bff9430a5464c77ed3634d0685c731ce3b544d"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_系统状态_统一布局版/assets/bell-orange.svg",
+    "url": "/assets/4071070267b8a645.svg",
+    "sha256": "4071070267b8a645b0caf8e388c59632db426c66ad53ac5c5514568abbd94ac7"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_系统状态_统一布局版/assets/shield-confirm.svg",
+    "url": "/assets/a5d2dc4cde8b1777.svg",
+    "sha256": "a5d2dc4cde8b1777a9f3324c93de5aad5e14379c314d6fa99d29a75c518b07a9"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_系统状态_统一布局版/assets/tab-data.svg",
+    "url": "/assets/e7a3778e29cd7977.svg",
+    "sha256": "e7a3778e29cd79771e977c0f1147556e70950e76612e1ab580f2f5875e946d04"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_系统状态_统一布局版/assets/tab-status.svg",
+    "url": "/assets/526fd0399692bfe1.svg",
+    "sha256": "526fd0399692bfe17689679c4fc685ead87743bd0e9f98d1128c102b86742d5c"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_系统状态_统一布局版/assets/shield-check-outline.svg",
+    "url": "/assets/5d873812cf21a1bc.svg",
+    "sha256": "5d873812cf21a1bcef205044eb431a14d8055d3b3f90da453f191adb05ce1393"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_系统状态_统一布局版/assets/service-cube.svg",
+    "url": "/assets/9985fbdcc7e0024d.svg",
+    "sha256": "9985fbdcc7e0024d747c269ccf456a77ca3de9958c5624bb0946824724ec8af5"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_系统状态_统一布局版/assets/service-tasks.svg",
+    "url": "/assets/6c4df1b62529c2e5.svg",
+    "sha256": "6c4df1b62529c2e545df3e6c8310520a571a067466e7df17ca183da3b00c2e33"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_系统状态_统一布局版/assets/service-link.svg",
+    "url": "/assets/87d7ab799a0421aa.svg",
+    "sha256": "87d7ab799a0421aadfbb45ebb5a03f0ab5f5c61d35909afda0ea7d52ac3c7403"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_系统状态_统一布局版/assets/database-blue.svg",
+    "url": "/assets/6864004d1eda8269.svg",
+    "sha256": "6864004d1eda826964e5a6b5a3dd4c27fd4111f9ad318f63a0ccde7a7f211d5c"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_系统状态_统一布局版/assets/circle-check.svg",
+    "url": "/assets/69580f9125294fe4.svg",
+    "sha256": "69580f9125294fe42d6d2366da6965d756225cd12c1b47744a1ee4225b0a4cc5"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_系统状态_统一布局版/assets/chat-outline.svg",
+    "url": "/assets/b139999d7c0b0c01.svg",
+    "sha256": "b139999d7c0b0c013bf3d28b33e4c1ed942e81ebce9b0307d79a2fbd234d1cdf"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_系统状态_统一布局版/assets/shield-navy.svg",
+    "url": "/assets/d394b4ecf62c54a1.svg",
+    "sha256": "d394b4ecf62c54a12f6db3a82db89937dc4778e579e6d0c86ca78988154d8716"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_系统状态_统一布局版/assets/tab-security.svg",
+    "url": "/assets/39420a1e8fa2edae.svg",
+    "sha256": "39420a1e8fa2edae690ad2fc35f04a0ac5e76f3a28a90b86fbae090cca287be4"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_系统状态_统一布局版/assets/warning.svg",
+    "url": "/assets/e4101c6ac543a6b9.svg",
+    "sha256": "e4101c6ac543a6b90164715d4ecd4ed6d5e78ecd41c0525c543162899e7abd9e"
+  },
+  {
+    "source": "ui/成品/成品/管理员/管理员登录页面/assets/fonts/NotoSansSC-VF.ttf",
+    "url": "/assets/763146584cf07102.ttf",
+    "sha256": "763146584cf0710223441356b4395e279021b0806c196614377a7a0174ae074a"
+  },
+  {
+    "source": "ui/成品/成品/管理员/管理员登录页面/assets/captcha-noise.svg",
+    "url": "/assets/698ad752a8534009.svg",
+    "sha256": "698ad752a8534009eb752e9f9e4dfdf1562909f19c1716adb2d630db86c4e754"
+  },
+  {
+    "source": "ui/成品/成品/管理员/管理员登录页面/assets/brand-logo.svg",
+    "url": "/assets/4f5ec5a4b6f2ef70.svg",
+    "sha256": "4f5ec5a4b6f2ef7010e786ec13ec573e6b907c418b55a68302a1180f557b1b84"
+  },
+  {
+    "source": "ui/成品/成品/管理员/管理员登录页面/assets/login-background.png",
+    "url": "/assets/ca0a2341f102e051.png",
+    "sha256": "ca0a2341f102e05166c2007df389c15fa4c664b1209358d66896fd4d46d8b184"
+  },
+  {
+    "source": "ui/成品/成品/管理员/管理员登录页面/assets/feature-order.svg",
+    "url": "/assets/fef1313766a2f224.svg",
+    "sha256": "fef1313766a2f224c0b78204d986df60289e8847c01872d93b5652f8897c1693"
+  },
+  {
+    "source": "ui/成品/成品/管理员/管理员登录页面/assets/feature-tracking.svg",
+    "url": "/assets/7af26f04b64024c8.svg",
+    "sha256": "7af26f04b64024c847afe83330b60b5fae7a747de2f5a4e13cdae039f70ef66e"
+  },
+  {
+    "source": "ui/成品/成品/管理员/管理员登录页面/assets/feature-safety.svg",
+    "url": "/assets/be3a23e0ce3d6545.svg",
+    "sha256": "be3a23e0ce3d654536faa5a3e63df99053ec376e22e4ef41ed0ab3513bf77dd2"
+  },
+  {
+    "source": "ui/成品/成品/管理员/管理员登录页面/assets/input-admin.svg",
+    "url": "/assets/28618bb0336e52ce.svg",
+    "sha256": "28618bb0336e52cec4d946784d9089f100cce9ce8e3baac60f817f65beab52fa"
+  },
+  {
+    "source": "ui/成品/成品/管理员/管理员登录页面/assets/input-lock.svg",
+    "url": "/assets/3117ee778e8ea4e6.svg",
+    "sha256": "3117ee778e8ea4e6197e36e4317cadaed3ac4b60c5ebc9db6dc38e190f3a944b"
+  },
+  {
+    "source": "ui/成品/成品/管理员/管理员登录页面/assets/password-hidden.svg",
+    "url": "/assets/1f492828c2b22db6.svg",
+    "sha256": "1f492828c2b22db60f55364baaa7d0e5c3c275fcbe9c4e3eba9e5f5d1a4ae947"
+  },
+  {
+    "source": "ui/成品/成品/管理员/管理员登录页面/assets/input-shield.svg",
+    "url": "/assets/6e5672a4fddc1e30.svg",
+    "sha256": "6e5672a4fddc1e3051e553a83edf85e9f02a259a969572139b698c789d6e876a"
+  },
+  {
+    "source": "ui/成品/成品/管理员/普通用户管理/普通用户管理_新建用户弹窗/assets/close.svg",
+    "url": "/assets/ff29b70f0a037d6f.svg",
+    "sha256": "ff29b70f0a037d6f8cfbb4cabf45b0af2535caa4e5589f6f1e43ea52deadb6eb"
+  },
+  {
+    "source": "ui/成品/成品/管理员/普通用户管理/普通用户管理_新建用户弹窗/assets/check-outline.svg",
+    "url": "/assets/0743fccc20b818fc.svg",
+    "sha256": "0743fccc20b818fc3459b0a9157d85fb13e50bf0c22634bb368f4a1ecb8e6c0f"
+  },
+  {
+    "source": "ui/成品/成品/管理员/普通用户管理/普通用户管理_新建用户弹窗/assets/chevron-down.svg",
+    "url": "/assets/3e3dd2583ae9113e.svg",
+    "sha256": "3e3dd2583ae9113e2052375407774784d5f417a8ff6357367a217601d8b43b76"
+  },
+  {
+    "source": "ui/成品/成品/管理员/普通用户管理/普通用户管理_新建用户弹窗/assets/info-outline.svg",
+    "url": "/assets/2a6462589f108f4a.svg",
+    "sha256": "2a6462589f108f4ab9cb83b5db95e570f3ee2f6c23231505cd5bfeab222820c2"
+  },
+  {
+    "source": "ui/成品/成品/管理员/普通用户管理/普通用户管理_新建用户弹窗/assets/shield-orange.svg",
+    "url": "/assets/a68f48b1d34d2de9.svg",
+    "sha256": "a68f48b1d34d2de9f793ae1331598427d996531b401c5c4a2d12ce939705c395"
+  },
+  {
+    "source": "ui/成品/成品/管理员/普通用户管理/普通用户管理_账号创建成功弹窗/assets/success-tick.svg",
+    "url": "/assets/4d56d0724df20a86.svg",
+    "sha256": "4d56d0724df20a86868bb8e786692e58b0af755c80f11ca08d6569dd01a6d7f4"
+  },
+  {
+    "source": "ui/成品/成品/管理员/普通用户管理/普通用户管理_账号创建成功弹窗/assets/chat-green.svg",
+    "url": "/assets/9840218d3acad98b.svg",
+    "sha256": "9840218d3acad98beb4d2044daa6856d654fc440b97f72bfa737876dba85c47f"
+  },
+  {
+    "source": "ui/成品/成品/管理员/普通用户管理/普通用户管理_账号创建成功弹窗/assets/shield-orange.svg",
+    "url": "/assets/a68f48b1d34d2de9.svg",
+    "sha256": "a68f48b1d34d2de9f793ae1331598427d996531b401c5c4a2d12ce939705c395"
+  },
+  {
+    "source": "ui/成品/成品/管理员/普通用户管理/普通用户管理_账号创建成功弹窗/assets/info-outline.svg",
+    "url": "/assets/2a6462589f108f4a.svg",
+    "sha256": "2a6462589f108f4ab9cb83b5db95e570f3ee2f6c23231505cd5bfeab222820c2"
+  },
+  {
+    "source": "ui/成品/成品/管理员/普通用户管理/停用确认弹窗/assets/close.svg",
+    "url": "/assets/ff29b70f0a037d6f.svg",
+    "sha256": "ff29b70f0a037d6f8cfbb4cabf45b0af2535caa4e5589f6f1e43ea52deadb6eb"
+  },
+  {
+    "source": "ui/成品/成品/管理员/普通用户管理/停用确认弹窗/assets/warning-outline.svg",
+    "url": "/assets/16aa15551a437598.svg",
+    "sha256": "16aa15551a4375983e2a54571f26eaca608d09c736c0c77e0d2ae667ed25f48c"
+  },
+  {
+    "source": "ui/成品/成品/管理员/普通用户管理/停用确认弹窗/assets/shield-plus.svg",
+    "url": "/assets/1a711853718f314c.svg",
+    "sha256": "1a711853718f314cab724d3b25f14304506004b76e81a4f6cd129eab3339f75c"
+  },
+  {
+    "source": "ui/成品/成品/管理员/普通用户管理/停用确认弹窗/assets/check-square.svg",
+    "url": "/assets/e13e1fb4cee615d5.svg",
+    "sha256": "e13e1fb4cee615d5abc8b17354f5dee4f4f8a452bafd5ed15e10616635325694"
+  },
+  {
+    "source": "ui/成品/成品/管理员/普通用户管理/停用确认弹窗/assets/chevron-down.svg",
+    "url": "/assets/3e3dd2583ae9113e.svg",
+    "sha256": "3e3dd2583ae9113e2052375407774784d5f417a8ff6357367a217601d8b43b76"
+  },
+  {
+    "source": "ui/成品/成品/管理员/普通用户管理/停用确认弹窗/assets/calendar.svg",
+    "url": "/assets/4aabc4a722473cf2.svg",
+    "sha256": "4aabc4a722473cf2db7f61ba667c39975facd51ec2d87074ce447ca52bd7ed38"
+  },
+  {
+    "source": "ui/成品/成品/管理员/普通用户管理/普通用户管理_停用成功弹窗/assets/close.svg",
+    "url": "/assets/ff29b70f0a037d6f.svg",
+    "sha256": "ff29b70f0a037d6f8cfbb4cabf45b0af2535caa4e5589f6f1e43ea52deadb6eb"
+  },
+  {
+    "source": "ui/成品/成品/管理员/普通用户管理/普通用户管理_停用成功弹窗/assets/account-paused.svg",
+    "url": "/assets/8c0bd87104041a38.svg",
+    "sha256": "8c0bd87104041a3831bc729d057d92b49b894f032ded5f1297597cf0a73dff44"
+  },
+  {
+    "source": "ui/成品/成品/管理员/普通用户管理/普通用户管理_停用成功弹窗/assets/circle-pause.svg",
+    "url": "/assets/5e29d75c8a44b258.svg",
+    "sha256": "5e29d75c8a44b258616921bd3147790ff7e29f296196095c69e87af06f3f4849"
+  },
+  {
+    "source": "ui/成品/成品/管理员/普通用户管理/普通用户管理_停用成功弹窗/assets/circle-check.svg",
+    "url": "/assets/e7d67cbb1f6a4ec2.svg",
+    "sha256": "e7d67cbb1f6a4ec22fcf4a927952ba762c4647d60863b53d755759dfb608f93f"
+  },
+  {
+    "source": "ui/成品/成品/管理员/普通用户管理/普通用户管理_停用成功弹窗/assets/chat-outline.svg",
+    "url": "/assets/6b6f2eb2bf9d5420.svg",
+    "sha256": "6b6f2eb2bf9d5420623feb3fea1b944c46ed4b553055d8dadc020670325935b5"
+  },
+  {
+    "source": "ui/成品/成品/管理员/普通用户管理/普通用户管理_停用成功弹窗/assets/shield-amber.svg",
+    "url": "/assets/4d34d0046d383c81.svg",
+    "sha256": "4d34d0046d383c81fbb1f5fdd2d29747aff44963b64d1b63908fe3d17eda5702"
+  },
+  {
+    "source": "ui/成品/成品/管理员/普通用户管理/普通用户管理_重新启用确认弹窗/assets/close.svg",
+    "url": "/assets/ff29b70f0a037d6f.svg",
+    "sha256": "ff29b70f0a037d6f8cfbb4cabf45b0af2535caa4e5589f6f1e43ea52deadb6eb"
+  },
+  {
+    "source": "ui/成品/成品/管理员/普通用户管理/普通用户管理_重新启用确认弹窗/assets/account-restore.svg",
+    "url": "/assets/1fbea998abb61efe.svg",
+    "sha256": "1fbea998abb61efe3bef3ee06c3d4c5b14c5ff11a2b04e98e4f9e3fd6b66e9e3"
+  },
+  {
+    "source": "ui/成品/成品/管理员/普通用户管理/普通用户管理_重新启用确认弹窗/assets/circle-check.svg",
+    "url": "/assets/e7d67cbb1f6a4ec2.svg",
+    "sha256": "e7d67cbb1f6a4ec22fcf4a927952ba762c4647d60863b53d755759dfb608f93f"
+  },
+  {
+    "source": "ui/成品/成品/管理员/普通用户管理/普通用户管理_重新启用成功弹窗/assets/close.svg",
+    "url": "/assets/ff29b70f0a037d6f.svg",
+    "sha256": "ff29b70f0a037d6f8cfbb4cabf45b0af2535caa4e5589f6f1e43ea52deadb6eb"
+  },
+  {
+    "source": "ui/成品/成品/管理员/普通用户管理/普通用户管理_重新启用成功弹窗/assets/account-restored.svg",
+    "url": "/assets/a360c355ad35863b.svg",
+    "sha256": "a360c355ad35863b8c2737dc3f5086a71e319f27bdb06aaa769c2b431a56c6cf"
+  },
+  {
+    "source": "ui/成品/成品/管理员/普通用户管理/普通用户管理_重新启用成功弹窗/assets/circle-check.svg",
+    "url": "/assets/e7d67cbb1f6a4ec2.svg",
+    "sha256": "e7d67cbb1f6a4ec22fcf4a927952ba762c4647d60863b53d755759dfb608f93f"
+  },
+  {
+    "source": "ui/成品/成品/管理员/普通用户管理/普通用户管理_重新启用成功弹窗/assets/circle-info.svg",
+    "url": "/assets/7d000ef9e7ff1be5.svg",
+    "sha256": "7d000ef9e7ff1be5ffc93d90b41461740c63a380255edb637bfe583c6f531b06"
+  },
+  {
+    "source": "ui/成品/成品/管理员/普通用户管理/普通用户管理_重新启用成功弹窗/assets/chat-blue.svg",
+    "url": "/assets/83a20773839d1107.svg",
+    "sha256": "83a20773839d1107466e977a506cd8b75226ccba9c1ed25719a079a803b81784"
+  },
+  {
+    "source": "ui/成品/成品/管理员/普通用户管理/普通用户管理_重新启用成功弹窗/assets/shield-orange.svg",
+    "url": "/assets/a68f48b1d34d2de9.svg",
+    "sha256": "a68f48b1d34d2de9f793ae1331598427d996531b401c5c4a2d12ce939705c395"
+  },
+  {
+    "source": "ui/成品/成品/管理员/无人机设备管理/无人机设备管理_新增无人机弹窗/assets/close.svg",
+    "url": "/assets/2d4b60e563c3587c.svg",
+    "sha256": "2d4b60e563c3587c03f314b1cbf890f4d3a060f514b3130d1995faab54dd48b5"
+  },
+  {
+    "source": "ui/成品/成品/管理员/无人机设备管理/无人机设备管理_新增无人机弹窗/assets/info.svg",
+    "url": "/assets/ec7c66e3dfbf5190.svg",
+    "sha256": "ec7c66e3dfbf5190fb8127bffb49153951a001d91d120cd259f0f2c328e45b5d"
+  },
+  {
+    "source": "ui/成品/成品/管理员/无人机设备管理/无人机设备管理_新增无人机弹窗/assets/shield-orange.svg",
+    "url": "/assets/9d7495a6b6b417c9.svg",
+    "sha256": "9d7495a6b6b417c99ab22246cdf63920fbbb3ed47cd8b3319b6f3979238cf459"
+  },
+  {
+    "source": "ui/成品/成品/管理员/无人机设备管理/无人机设备管理_登记成功弹窗/assets/close.svg",
+    "url": "/assets/2d4b60e563c3587c.svg",
+    "sha256": "2d4b60e563c3587c03f314b1cbf890f4d3a060f514b3130d1995faab54dd48b5"
+  },
+  {
+    "source": "ui/成品/成品/管理员/无人机设备管理/无人机设备管理_登记成功弹窗/assets/success-register.svg",
+    "url": "/assets/bdac8879a3b588f0.svg",
+    "sha256": "bdac8879a3b588f0580dea4b2add7b56681cbf6c7406a492bb13c6fe957f79f8"
+  },
+  {
+    "source": "ui/成品/成品/管理员/无人机设备管理/无人机设备管理_登记成功弹窗/assets/info.svg",
+    "url": "/assets/ec7c66e3dfbf5190.svg",
+    "sha256": "ec7c66e3dfbf5190fb8127bffb49153951a001d91d120cd259f0f2c328e45b5d"
+  },
+  {
+    "source": "ui/成品/成品/管理员/无人机设备管理/无人机设备管理_登记成功弹窗/assets/shield-orange.svg",
+    "url": "/assets/9d7495a6b6b417c9.svg",
+    "sha256": "9d7495a6b6b417c99ab22246cdf63920fbbb3ed47cd8b3319b6f3979238cf459"
+  },
+  {
+    "source": "ui/成品/成品/管理员/无人机设备管理/无人机设备管理_停用确认弹窗/assets/close.svg",
+    "url": "/assets/2d4b60e563c3587c.svg",
+    "sha256": "2d4b60e563c3587c03f314b1cbf890f4d3a060f514b3130d1995faab54dd48b5"
+  },
+  {
+    "source": "ui/成品/成品/管理员/无人机设备管理/无人机设备管理_停用确认弹窗/assets/pause-confirm.svg",
+    "url": "/assets/197e3bdab0c24f1c.svg",
+    "sha256": "197e3bdab0c24f1caf07a4c7a21d05f4fb937920da24c4d334ffc116c9bf36e1"
+  },
+  {
+    "source": "ui/成品/成品/管理员/无人机设备管理/无人机设备管理_停用确认弹窗/assets/check.svg",
+    "url": "/assets/88a0e4f373847a13.svg",
+    "sha256": "88a0e4f373847a139dd54a3e0faa235d00ece2b329ea3d9723483335cf3bbef5"
+  },
+  {
+    "source": "ui/成品/成品/管理员/无人机设备管理/无人机设备管理_停用确认弹窗/assets/shield-orange.svg",
+    "url": "/assets/9d7495a6b6b417c9.svg",
+    "sha256": "9d7495a6b6b417c99ab22246cdf63920fbbb3ed47cd8b3319b6f3979238cf459"
+  },
+  {
+    "source": "ui/成品/成品/管理员/无人机设备管理/无人机设备管理_停用成功弹窗/assets/close.svg",
+    "url": "/assets/2d4b60e563c3587c.svg",
+    "sha256": "2d4b60e563c3587c03f314b1cbf890f4d3a060f514b3130d1995faab54dd48b5"
+  },
+  {
+    "source": "ui/成品/成品/管理员/无人机设备管理/无人机设备管理_停用成功弹窗/assets/drone-pause.svg",
+    "url": "/assets/69b9b399876f0f04.svg",
+    "sha256": "69b9b399876f0f04e69a05ebdd631c5ad69bbf904e78f5252b995fc2a43b6a81"
+  },
+  {
+    "source": "ui/成品/成品/管理员/无人机设备管理/无人机设备管理_停用成功弹窗/assets/warning.svg",
+    "url": "/assets/fff6179b284dc6b3.svg",
+    "sha256": "fff6179b284dc6b3e9b6ff8172d69239324f0a0b036f4daa023ada86778cbd28"
+  },
+  {
+    "source": "ui/成品/成品/管理员/无人机设备管理/无人机设备管理_停用成功弹窗/assets/check.svg",
+    "url": "/assets/88a0e4f373847a13.svg",
+    "sha256": "88a0e4f373847a139dd54a3e0faa235d00ece2b329ea3d9723483335cf3bbef5"
+  },
+  {
+    "source": "ui/成品/成品/管理员/无人机设备管理/无人机设备管理_停用成功弹窗/assets/shield-blue.svg",
+    "url": "/assets/3f60dbc0be76094a.svg",
+    "sha256": "3f60dbc0be76094ae1d78b50efb7606eab2a6915fb7819b535c76f8dd5eda708"
+  },
+  {
+    "source": "ui/成品/成品/管理员/无人机设备管理/无人机设备管理_停用成功弹窗/assets/shield-orange.svg",
+    "url": "/assets/9d7495a6b6b417c9.svg",
+    "sha256": "9d7495a6b6b417c99ab22246cdf63920fbbb3ed47cd8b3319b6f3979238cf459"
+  },
+  {
+    "source": "ui/成品/成品/管理员/无人机设备管理/无人机设备管理_重新启用确认弹窗/assets/close.svg",
+    "url": "/assets/2d4b60e563c3587c.svg",
+    "sha256": "2d4b60e563c3587c03f314b1cbf890f4d3a060f514b3130d1995faab54dd48b5"
+  },
+  {
+    "source": "ui/成品/成品/管理员/无人机设备管理/无人机设备管理_重新启用确认弹窗/assets/drone-resume-orange.svg",
+    "url": "/assets/a02830089d0f1f8f.svg",
+    "sha256": "a02830089d0f1f8f4b3e19bcaa3e4176bb874ca88904eddb103f3feebf6051ef"
+  },
+  {
+    "source": "ui/成品/成品/管理员/无人机设备管理/无人机设备管理_重新启用确认弹窗/assets/check.svg",
+    "url": "/assets/88a0e4f373847a13.svg",
+    "sha256": "88a0e4f373847a139dd54a3e0faa235d00ece2b329ea3d9723483335cf3bbef5"
+  },
+  {
+    "source": "ui/成品/成品/管理员/无人机设备管理/无人机设备管理_重新启用确认弹窗/assets/warning.svg",
+    "url": "/assets/fff6179b284dc6b3.svg",
+    "sha256": "fff6179b284dc6b3e9b6ff8172d69239324f0a0b036f4daa023ada86778cbd28"
+  },
+  {
+    "source": "ui/成品/成品/管理员/无人机设备管理/无人机设备管理_重新启用确认弹窗/assets/permission-lock.svg",
+    "url": "/assets/7f07d0433e46ea1f.svg",
+    "sha256": "7f07d0433e46ea1f54641e55f9be5786fb63708ecb318b34cdddc0e34ca6f80e"
+  },
+  {
+    "source": "ui/成品/成品/管理员/无人机设备管理/无人机设备管理_重新启用确认弹窗/assets/shield-orange.svg",
+    "url": "/assets/9d7495a6b6b417c9.svg",
+    "sha256": "9d7495a6b6b417c99ab22246cdf63920fbbb3ed47cd8b3319b6f3979238cf459"
+  },
+  {
+    "source": "ui/成品/成品/管理员/无人机设备管理/无人机设备管理_重新启用成功弹窗/assets/drone-resume.svg",
+    "url": "/assets/51053f9d4a1214ff.svg",
+    "sha256": "51053f9d4a1214ffb1f7f8b4e55a4d2c9a0313f1c423fa5e2539e3574bf88dba"
+  },
+  {
+    "source": "ui/成品/成品/管理员/无人机设备管理/无人机设备管理_重新启用成功弹窗/assets/info.svg",
+    "url": "/assets/ec7c66e3dfbf5190.svg",
+    "sha256": "ec7c66e3dfbf5190fb8127bffb49153951a001d91d120cd259f0f2c328e45b5d"
+  },
+  {
+    "source": "ui/成品/成品/管理员/无人机设备管理/无人机设备管理_重新启用成功弹窗/assets/check.svg",
+    "url": "/assets/88a0e4f373847a13.svg",
+    "sha256": "88a0e4f373847a139dd54a3e0faa235d00ece2b329ea3d9723483335cf3bbef5"
+  },
+  {
+    "source": "ui/成品/成品/管理员/无人机设备管理/无人机设备管理_重新启用成功弹窗/assets/warning.svg",
+    "url": "/assets/fff6179b284dc6b3.svg",
+    "sha256": "fff6179b284dc6b3e9b6ff8172d69239324f0a0b036f4daa023ada86778cbd28"
+  },
+  {
+    "source": "ui/成品/成品/管理员/无人机设备管理/无人机设备管理_重新启用成功弹窗/assets/shield-blue.svg",
+    "url": "/assets/3f60dbc0be76094a.svg",
+    "sha256": "3f60dbc0be76094ae1d78b50efb7606eab2a6915fb7819b535c76f8dd5eda708"
+  },
+  {
+    "source": "ui/成品/成品/管理员/无人机设备管理/无人机设备管理_重新启用成功弹窗/assets/shield-orange.svg",
+    "url": "/assets/9d7495a6b6b417c9.svg",
+    "sha256": "9d7495a6b6b417c99ab22246cdf63920fbbb3ed47cd8b3319b6f3979238cf459"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Agent管理/注册Agent弹窗/assets/close.svg",
+    "url": "/assets/7b9a3e85a3faa5b3.svg",
+    "sha256": "7b9a3e85a3faa5b30b91cfe7f907794e3696a03650516bcd2dc9e4fbee959098"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Agent管理/注册Agent弹窗/assets/chevron-down.svg",
+    "url": "/assets/cfeaaf40ef379b25.svg",
+    "sha256": "cfeaaf40ef379b25bda34348117607805b172c3c446618a7acffe07b35faa488"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Agent管理/注册Agent弹窗/assets/check-outline.svg",
+    "url": "/assets/e073b5dc56ea713b.svg",
+    "sha256": "e073b5dc56ea713b15034174089e91ce6d060093a97a214d3332a13fb6a5713e"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Agent管理/注册Agent弹窗/assets/shield-blue.svg",
+    "url": "/assets/7881700f5332d41b.svg",
+    "sha256": "7881700f5332d41b62b1b46c694b27a3cf01b53f7f55746cbf40a2db565922ec"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Agent管理/注册成功弹窗/assets/success.svg",
+    "url": "/assets/6732d144e8e73d0d.svg",
+    "sha256": "6732d144e8e73d0df1799871c48fae5a0bf47627fe3a76db26ccd52a8d2d2d20"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Agent管理/注册成功弹窗/assets/drone-binding.svg",
+    "url": "/assets/704b6110fd845c85.svg",
+    "sha256": "704b6110fd845c85afe32ae8605feec9482bf809c29dcb0f1516178dd90fbbc1"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Agent管理/注册成功弹窗/assets/link.svg",
+    "url": "/assets/86afe0fa70a45ed0.svg",
+    "sha256": "86afe0fa70a45ed0ad70d79ac3d361b072d17bf643fb36d7c860cf91049c3c9d"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Agent管理/注册成功弹窗/assets/chip.svg",
+    "url": "/assets/c62c1edb27844228.svg",
+    "sha256": "c62c1edb27844228a8e1e7d7b67bcd4135e65ef389aa11da5dd8e663ff060794"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Agent管理/注册成功弹窗/assets/info.svg",
+    "url": "/assets/d0541702a72b817f.svg",
+    "sha256": "d0541702a72b817f4434b34b225adedadcfa59f50eb1821f9f83131426395e2e"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Agent管理/注册成功弹窗/assets/shield-orange.svg",
+    "url": "/assets/2e07d9acfffc200a.svg",
+    "sha256": "2e07d9acfffc200ac839aa3ed4ca21b1e378bc1730c4926734c060f347be3819"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Agent管理/注册成功弹窗/assets/warning.svg",
+    "url": "/assets/0f2368c5b224110c.svg",
+    "sha256": "0f2368c5b224110c78e160ea3bdaa929dff79349d7be03e738f5768734c9f84e"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Agent管理/恢复业务可用弹窗/assets/restored-hero.svg",
+    "url": "/assets/7fdcc9f5c2237a3f.svg",
+    "sha256": "7fdcc9f5c2237a3f083dc18032a4622a324f3ea895a8feae8a6168a85ab6a446"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Agent管理/恢复业务可用弹窗/assets/arrows-green.svg",
+    "url": "/assets/49a75fa854b94844.svg",
+    "sha256": "49a75fa854b94844ea4b90a66af2225e82295049619295673af207a285c4e917"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Agent管理/恢复业务可用弹窗/assets/check.svg",
+    "url": "/assets/16a5e28470e4a1f2.svg",
+    "sha256": "16a5e28470e4a1f2fb46f4ee463841d9066de3d5912fc3c7ac219e5f34fa7c57"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Agent管理/恢复业务可用弹窗/assets/shield-orange.svg",
+    "url": "/assets/2e07d9acfffc200a.svg",
+    "sha256": "2e07d9acfffc200ac839aa3ed4ca21b1e378bc1730c4926734c060f347be3819"
+  },
+  {
+    "source": "ui/成品/成品/管理员/Agent管理/恢复业务可用弹窗/assets/lock-orange.svg",
+    "url": "/assets/64bde54f05b63156.svg",
+    "sha256": "64bde54f05b63156623c0c851fcc59898974a7ff392395c75c155256ed33120b"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/收货节点管理_新增收货节点弹窗/assets/close.svg",
+    "url": "/assets/2d4b60e563c3587c.svg",
+    "sha256": "2d4b60e563c3587c03f314b1cbf890f4d3a060f514b3130d1995faab54dd48b5"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/收货节点管理_新增收货节点弹窗/assets/map-base.svg",
+    "url": "/assets/4b2e2a046550adb1.svg",
+    "sha256": "4b2e2a046550adb15f6e2c94e77676899add1acddcc74effdb18ef9436242da6"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/收货节点管理_新增收货节点弹窗/assets/station.svg",
+    "url": "/assets/d2aca1e14547893b.svg",
+    "sha256": "d2aca1e14547893b2102d9bedf2de3ab5e7afb7fb744331ac9cfac3f0a46af36"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/收货节点管理_新增收货节点弹窗/assets/pin-blue.svg",
+    "url": "/assets/3cfba09c402a07cf.svg",
+    "sha256": "3cfba09c402a07cfc5a5e6d91a03b9e40532a6f70689ef05565bf6fa65536465"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/收货节点管理_新增收货节点弹窗/assets/search.svg",
+    "url": "/assets/cb6488ed1b666cef.svg",
+    "sha256": "cb6488ed1b666cefc7be71de774475bc7b3d084cccf15a5d3d9856e1a0ae8652"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/收货节点管理_新增收货节点弹窗/assets/nav-pin.svg",
+    "url": "/assets/69f52d2527b06ac5.svg",
+    "sha256": "69f52d2527b06ac51fbd7ea052cdd8dac9da913e270326f26ddd611e50cc21c0"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/收货节点管理_新增收货节点弹窗/assets/check.svg",
+    "url": "/assets/88a0e4f373847a13.svg",
+    "sha256": "88a0e4f373847a139dd54a3e0faa235d00ece2b329ea3d9723483335cf3bbef5"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/收货节点管理_新增收货节点弹窗/assets/tag-add.svg",
+    "url": "/assets/86ae7597b78601c8.svg",
+    "sha256": "86ae7597b78601c89880cc8685d964384bd69e295ee3182399efdebc65befc65"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/收货节点管理_新增收货节点弹窗/assets/info.svg",
+    "url": "/assets/ec7c66e3dfbf5190.svg",
+    "sha256": "ec7c66e3dfbf5190fb8127bffb49153951a001d91d120cd259f0f2c328e45b5d"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/收货节点管理_新增收货节点弹窗/assets/permission-lock.svg",
+    "url": "/assets/7f07d0433e46ea1f.svg",
+    "sha256": "7f07d0433e46ea1f54641e55f9be5786fb63708ecb318b34cdddc0e34ca6f80e"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/收货节点管理_新增收货节点弹窗/assets/shield-orange.svg",
+    "url": "/assets/9d7495a6b6b417c9.svg",
+    "sha256": "9d7495a6b6b417c99ab22246cdf63920fbbb3ed47cd8b3319b6f3979238cf459"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/收货节点管理_创建成功弹窗/assets/close.svg",
+    "url": "/assets/2d4b60e563c3587c.svg",
+    "sha256": "2d4b60e563c3587c03f314b1cbf890f4d3a060f514b3130d1995faab54dd48b5"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/收货节点管理_创建成功弹窗/assets/success-create.svg",
+    "url": "/assets/b791cb131c641f44.svg",
+    "sha256": "b791cb131c641f4483f7b8ace839ce42b9960e226cb6b5f7c50ba2b2a4a676d4"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/收货节点管理_创建成功弹窗/assets/tag-create.svg",
+    "url": "/assets/5e02c5319eca090b.svg",
+    "sha256": "5e02c5319eca090b6c9cbb994a7939462e7bcef814432f5fb9c7e5a99abaefa4"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/收货节点管理_创建成功弹窗/assets/check.svg",
+    "url": "/assets/88a0e4f373847a13.svg",
+    "sha256": "88a0e4f373847a139dd54a3e0faa235d00ece2b329ea3d9723483335cf3bbef5"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/收货节点管理_创建成功弹窗/assets/pending.svg",
+    "url": "/assets/0d72863355cb842a.svg",
+    "sha256": "0d72863355cb842ab5a23a5ab8f29f2ce3fb2bfac6de73f0909bd06eca1c2139"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/收货节点管理_创建成功弹窗/assets/empty.svg",
+    "url": "/assets/e1a1010dbaa8a9ca.svg",
+    "sha256": "e1a1010dbaa8a9cada72bb8c4e11f6ad62ce29166314ee094df9867b781eff87"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/收货节点管理_创建成功弹窗/assets/shield-orange.svg",
+    "url": "/assets/9d7495a6b6b417c9.svg",
+    "sha256": "9d7495a6b6b417c99ab22246cdf63920fbbb3ed47cd8b3319b6f3979238cf459"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/节点现场检查_启用成功弹窗/assets/close.svg",
+    "url": "/assets/2d4b60e563c3587c.svg",
+    "sha256": "2d4b60e563c3587c03f314b1cbf890f4d3a060f514b3130d1995faab54dd48b5"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/节点现场检查_启用成功弹窗/assets/success-enable.svg",
+    "url": "/assets/11a1411298464a01.svg",
+    "sha256": "11a1411298464a01e4930bd758bb40813fbddfe4bc46d7ca7f63d7244e1e8856"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/节点现场检查_启用成功弹窗/assets/check.svg",
+    "url": "/assets/88a0e4f373847a13.svg",
+    "sha256": "88a0e4f373847a139dd54a3e0faa235d00ece2b329ea3d9723483335cf3bbef5"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/节点现场检查_启用成功弹窗/assets/tag-enable.svg",
+    "url": "/assets/24bb991f5260462e.svg",
+    "sha256": "24bb991f5260462e3530df25c746d957348bfb3a453c0103a1fc469003110d74"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/节点现场检查_启用成功弹窗/assets/info.svg",
+    "url": "/assets/ec7c66e3dfbf5190.svg",
+    "sha256": "ec7c66e3dfbf5190fb8127bffb49153951a001d91d120cd259f0f2c328e45b5d"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/节点现场检查_启用成功弹窗/assets/shield-orange.svg",
+    "url": "/assets/9d7495a6b6b417c9.svg",
+    "sha256": "9d7495a6b6b417c99ab22246cdf63920fbbb3ed47cd8b3319b6f3979238cf459"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/节点现场检查_启用成功弹窗/assets/permission-lock.svg",
+    "url": "/assets/7f07d0433e46ea1f.svg",
+    "sha256": "7f07d0433e46ea1f54641e55f9be5786fb63708ecb318b34cdddc0e34ca6f80e"
+  },
+  {
+    "source": "ui/成品/成品/管理员/收货节点管理/节点现场检查_启用成功弹窗/assets/nav-home.svg",
+    "url": "/assets/2d3069eacdd7ec96.svg",
+    "sha256": "2d3069eacdd7ec963a1f258a9df82172a52e540b8ce42062613e9951d32443d6"
+  },
+  {
+    "source": "ui/成品/成品/管理员/调度运营/注册申请审核抽屉/assets/fonts/NotoSansSC-VF.ttf",
+    "url": "/assets/763146584cf07102.ttf",
+    "sha256": "763146584cf0710223441356b4395e279021b0806c196614377a7a0174ae074a"
+  },
+  {
+    "source": "ui/成品/成品/管理员/调度运营/注册申请审核抽屉/assets/close.svg",
+    "url": "/assets/1fe5e8d3225bba70.svg",
+    "sha256": "1fe5e8d3225bba70146d9c8a8f8df5f4832fd2d49d481e2e6770ebab74c2b849"
+  },
+  {
+    "source": "ui/成品/成品/管理员/调度运营/注册申请审核抽屉/assets/check-circle.svg",
+    "url": "/assets/5fbbcbe9a9f769a7.svg",
+    "sha256": "5fbbcbe9a9f769a779ebbc7f623c914f587d44e524ad8914d031128b3809b6e3"
+  },
+  {
+    "source": "ui/成品/成品/管理员/调度运营/注册申请审核抽屉/assets/warning.svg",
+    "url": "/assets/0f2368c5b224110c.svg",
+    "sha256": "0f2368c5b224110c78e160ea3bdaa929dff79349d7be03e738f5768734c9f84e"
+  },
+  {
+    "source": "ui/成品/成品/管理员/调度运营/注册申请审核抽屉/assets/shield-orange.svg",
+    "url": "/assets/2e07d9acfffc200a.svg",
+    "sha256": "2e07d9acfffc200ac839aa3ed4ca21b1e378bc1730c4926734c060f347be3819"
+  },
+  {
+    "source": "ui/成品/成品/管理员/调度运营/注册申请审核抽屉/assets/chevron-down.svg",
+    "url": "/assets/cfeaaf40ef379b25.svg",
+    "sha256": "cfeaaf40ef379b25bda34348117607805b172c3c446618a7acffe07b35faa488"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/配送业务规则_保存确认弹窗/assets/close.svg",
+    "url": "/assets/3de114cb06be9678.svg",
+    "sha256": "3de114cb06be96784a40b51e04d24518eadad03e2b576c7e4f99710979610570"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/配送业务规则_保存确认弹窗/assets/shield-confirm.svg",
+    "url": "/assets/a5d2dc4cde8b1777.svg",
+    "sha256": "a5d2dc4cde8b1777a9f3324c93de5aad5e14379c314d6fa99d29a75c518b07a9"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/配送业务规则_保存确认弹窗/assets/circle-check.svg",
+    "url": "/assets/69580f9125294fe4.svg",
+    "sha256": "69580f9125294fe42d6d2366da6965d756225cd12c1b47744a1ee4225b0a4cc5"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/配送业务规则_保存确认弹窗/assets/info-fill.svg",
+    "url": "/assets/b39ddfeaabb9756f.svg",
+    "sha256": "b39ddfeaabb9756f3663b26d6ecb0fa369039d15fb9bfb63594d2213e834f208"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/配送业务规则_保存确认弹窗/assets/shield-green.svg",
+    "url": "/assets/e0f065ae17a94701.svg",
+    "sha256": "e0f065ae17a947013150f7eb02cb9e0759ff90eefd3560f8754b0c6c76ece9a3"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/配送业务规则_保存确认弹窗/assets/lock.svg",
+    "url": "/assets/5f9d2ac8a2ef77b9.svg",
+    "sha256": "5f9d2ac8a2ef77b9c474b5fed674083c5bf559fa749825c5a7444e8b9a0f0854"
+  },
+  {
+    "source": "ui/成品/成品/管理员/配送业务规则_保存成功弹窗/assets/fonts/NotoSansSC-VF.ttf",
+    "url": "/assets/763146584cf07102.ttf",
+    "sha256": "763146584cf0710223441356b4395e279021b0806c196614377a7a0174ae074a"
+  },
+  {
+    "source": "ui/成品/成品/管理员/配送业务规则_保存成功弹窗/assets/close.svg",
+    "url": "/assets/3de114cb06be9678.svg",
+    "sha256": "3de114cb06be96784a40b51e04d24518eadad03e2b576c7e4f99710979610570"
+  },
+  {
+    "source": "ui/成品/成品/管理员/配送业务规则_保存成功弹窗/assets/success-shield.svg",
+    "url": "/assets/dd1c8061a9588896.svg",
+    "sha256": "dd1c8061a95888963156f36b5e9a29b53e0a9a9d95f2efbc307e512ba7986048"
+  },
+  {
+    "source": "ui/成品/成品/管理员/配送业务规则_保存成功弹窗/assets/shield-outline.svg",
+    "url": "/assets/d156eb55ef71bd7e.svg",
+    "sha256": "d156eb55ef71bd7efdc1280497eb72e939f2b53e05fcd63167439eed35fc4111"
+  },
+  {
+    "source": "ui/成品/成品/管理员/配送业务规则_保存成功弹窗/assets/shield-green.svg",
+    "url": "/assets/e0f065ae17a94701.svg",
+    "sha256": "e0f065ae17a947013150f7eb02cb9e0759ff90eefd3560f8754b0c6c76ece9a3"
+  },
+  {
+    "source": "ui/成品/成品/管理员/配送业务规则_保存成功弹窗/assets/shield-blue.svg",
+    "url": "/assets/a5eeb22c952cba5b.svg",
+    "sha256": "a5eeb22c952cba5b8b824c0cdee0ca50a84d4a1e684192cc9c52d60542953ec3"
+  },
+  {
+    "source": "ui/成品/成品/管理员/配送业务规则_保存成功弹窗/assets/shield-orange.svg",
+    "url": "/assets/a36ffbb823952094.svg",
+    "sha256": "a36ffbb82395209421ce487f8fd3dbbd6d5550b38de92d2437f5ce509f96cd54"
+  },
+  {
+    "source": "ui/成品/成品/管理员/配送业务规则_保存成功弹窗/assets/chevron-right.svg",
+    "url": "/assets/ce99436487a3f0be.svg",
+    "sha256": "ce99436487a3f0befb50c6c9ef59e499e9703e19d6c56c5e048196b66d868218"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/通知设置_保存确认弹窗/assets/close.svg",
+    "url": "/assets/3de114cb06be9678.svg",
+    "sha256": "3de114cb06be96784a40b51e04d24518eadad03e2b576c7e4f99710979610570"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/通知设置_保存确认弹窗/assets/bell-orange.svg",
+    "url": "/assets/4071070267b8a645.svg",
+    "sha256": "4071070267b8a645b0caf8e388c59632db426c66ad53ac5c5514568abbd94ac7"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/通知设置_保存确认弹窗/assets/circle-check.svg",
+    "url": "/assets/69580f9125294fe4.svg",
+    "sha256": "69580f9125294fe42d6d2366da6965d756225cd12c1b47744a1ee4225b0a4cc5"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/通知设置_保存确认弹窗/assets/info.svg",
+    "url": "/assets/1875d6924bff4f67.svg",
+    "sha256": "1875d6924bff4f67ee39aae3f1ebd871c0c5e2b1d7ea9e5226812009849c20db"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/通知设置_保存确认弹窗/assets/shield-confirm.svg",
+    "url": "/assets/a5d2dc4cde8b1777.svg",
+    "sha256": "a5d2dc4cde8b1777a9f3324c93de5aad5e14379c314d6fa99d29a75c518b07a9"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/通知设置_保存成功弹窗/assets/success-notify.svg",
+    "url": "/assets/418740daa7f3b8a1.svg",
+    "sha256": "418740daa7f3b8a13da18fc1e976309110ac04091815ab7fe1ecaa6cf5230327"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/通知设置_保存成功弹窗/assets/meta-id.svg",
+    "url": "/assets/587724834dcd6fce.svg",
+    "sha256": "587724834dcd6fce4dc5a500f73ff205b05cb129b116c1c4e588db1455252b0f"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/通知设置_保存成功弹窗/assets/meta-folder.svg",
+    "url": "/assets/bcc72eadccba428e.svg",
+    "sha256": "bcc72eadccba428e565b5c9c7ccf7154ce8f215ce0b9e4ea78eb0d846cbc1491"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/通知设置_保存成功弹窗/assets/meta-refresh.svg",
+    "url": "/assets/1b847e9e65eb0b3a.svg",
+    "sha256": "1b847e9e65eb0b3a9bc3e6f14073ca5fca181c56f3667c5b493d421e379efe92"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/通知设置_保存成功弹窗/assets/meta-clock.svg",
+    "url": "/assets/379f53233849981e.svg",
+    "sha256": "379f53233849981ef729b3aeec39b22a669a39b67d609b77c0c7253efc963214"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/通知设置_保存成功弹窗/assets/meta-user.svg",
+    "url": "/assets/5e23ecd948eafaa3.svg",
+    "sha256": "5e23ecd948eafaa3381d3d421c8a6bf1e2ed1fc4ee8af3370d6d25de381815d3"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/通知设置_保存成功弹窗/assets/info.svg",
+    "url": "/assets/1875d6924bff4f67.svg",
+    "sha256": "1875d6924bff4f67ee39aae3f1ebd871c0c5e2b1d7ea9e5226812009849c20db"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/通知设置_保存成功弹窗/assets/meta-log.svg",
+    "url": "/assets/71cf313069180cfb.svg",
+    "sha256": "71cf313069180cfbc6e2d9ed839c8f8d2b9a9a3877e4960e185bddbb64eece14"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/通知设置_保存成功弹窗/assets/ring-check.svg",
+    "url": "/assets/c7debd184a2df6f2.svg",
+    "sha256": "c7debd184a2df6f2ad90eb149caff09b976cdae634e9de4a5362c39f6c3ae613"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/通知设置_保存成功弹窗/assets/chat-green.svg",
+    "url": "/assets/d407d0fc7ba2ea7a.svg",
+    "sha256": "d407d0fc7ba2ea7a7441f0de6ea538dcac077b819d7f45d4683f732904b21283"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/通知设置_保存成功弹窗/assets/building-blue.svg",
+    "url": "/assets/5d37f9811a9a11cb.svg",
+    "sha256": "5d37f9811a9a11cbe73c8f2dff428a99af5fb701237a88e8ad7a1802012975ab"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/通知设置_保存成功弹窗/assets/circle-check.svg",
+    "url": "/assets/69580f9125294fe4.svg",
+    "sha256": "69580f9125294fe42d6d2366da6965d756225cd12c1b47744a1ee4225b0a4cc5"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/通知设置_保存成功弹窗/assets/shield-check-outline.svg",
+    "url": "/assets/5d873812cf21a1bc.svg",
+    "sha256": "5d873812cf21a1bcef205044eb431a14d8055d3b3f90da453f191adb05ce1393"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/通知设置_保存成功弹窗/assets/shield-green.svg",
+    "url": "/assets/e0f065ae17a94701.svg",
+    "sha256": "e0f065ae17a947013150f7eb02cb9e0759ff90eefd3560f8754b0c6c76ece9a3"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/通知设置_保存成功弹窗/assets/shield-confirm.svg",
+    "url": "/assets/a5d2dc4cde8b1777.svg",
+    "sha256": "a5d2dc4cde8b1777a9f3324c93de5aad5e14379c314d6fa99d29a75c518b07a9"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/账号安全_保存确认弹窗/assets/shield-confirm.svg",
+    "url": "/assets/a5d2dc4cde8b1777.svg",
+    "sha256": "a5d2dc4cde8b1777a9f3324c93de5aad5e14379c314d6fa99d29a75c518b07a9"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/账号安全_保存确认弹窗/assets/close.svg",
+    "url": "/assets/3de114cb06be9678.svg",
+    "sha256": "3de114cb06be96784a40b51e04d24518eadad03e2b576c7e4f99710979610570"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/账号安全_保存确认弹窗/assets/shield-green.svg",
+    "url": "/assets/e0f065ae17a94701.svg",
+    "sha256": "e0f065ae17a947013150f7eb02cb9e0759ff90eefd3560f8754b0c6c76ece9a3"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/账号安全_保存确认弹窗/assets/shield-orange.svg",
+    "url": "/assets/a36ffbb823952094.svg",
+    "sha256": "a36ffbb82395209421ce487f8fd3dbbd6d5550b38de92d2437f5ce509f96cd54"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/账号安全_保存确认弹窗/assets/info.svg",
+    "url": "/assets/1875d6924bff4f67.svg",
+    "sha256": "1875d6924bff4f67ee39aae3f1ebd871c0c5e2b1d7ea9e5226812009849c20db"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/账号安全_保存确认弹窗/assets/captcha-7k9p.svg",
+    "url": "/assets/847078c5406ecdc4.svg",
+    "sha256": "847078c5406ecdc4fcbb7645fcd0382c4634e58238b7d1055ff1009c3db7029c"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/账号安全_保存成功弹窗/assets/success-security.svg",
+    "url": "/assets/4f4bb1ff9db90fff.svg",
+    "sha256": "4f4bb1ff9db90fffe29e8613ff41bec99e21fcdf1308c54b4f477426fb4f687b"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/账号安全_保存成功弹窗/assets/meta-user.svg",
+    "url": "/assets/5e23ecd948eafaa3.svg",
+    "sha256": "5e23ecd948eafaa3381d3d421c8a6bf1e2ed1fc4ee8af3370d6d25de381815d3"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/账号安全_保存成功弹窗/assets/info.svg",
+    "url": "/assets/1875d6924bff4f67.svg",
+    "sha256": "1875d6924bff4f67ee39aae3f1ebd871c0c5e2b1d7ea9e5226812009849c20db"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/账号安全_保存成功弹窗/assets/tab-status.svg",
+    "url": "/assets/526fd0399692bfe1.svg",
+    "sha256": "526fd0399692bfe17689679c4fc685ead87743bd0e9f98d1128c102b86742d5c"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/账号安全_保存成功弹窗/assets/shield-green.svg",
+    "url": "/assets/e0f065ae17a94701.svg",
+    "sha256": "e0f065ae17a947013150f7eb02cb9e0759ff90eefd3560f8754b0c6c76ece9a3"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/账号安全_保存成功弹窗/assets/shield-blue.svg",
+    "url": "/assets/a5eeb22c952cba5b.svg",
+    "sha256": "a5eeb22c952cba5b8b824c0cdee0ca50a84d4a1e684192cc9c52d60542953ec3"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/账号安全_保存成功弹窗/assets/shield-confirm.svg",
+    "url": "/assets/a5d2dc4cde8b1777.svg",
+    "sha256": "a5d2dc4cde8b1777a9f3324c93de5aad5e14379c314d6fa99d29a75c518b07a9"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_日志与数据_保存确认弹窗/assets/close.svg",
+    "url": "/assets/3de114cb06be9678.svg",
+    "sha256": "3de114cb06be96784a40b51e04d24518eadad03e2b576c7e4f99710979610570"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_日志与数据_保存确认弹窗/assets/data-shield.svg",
+    "url": "/assets/2741c1804fb4896f.svg",
+    "sha256": "2741c1804fb4896faa765ccce81741a4d4e3f8f8f697d54556f9113925ba8c69"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_日志与数据_保存确认弹窗/assets/shield-green.svg",
+    "url": "/assets/e0f065ae17a94701.svg",
+    "sha256": "e0f065ae17a947013150f7eb02cb9e0759ff90eefd3560f8754b0c6c76ece9a3"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_日志与数据_保存确认弹窗/assets/warning.svg",
+    "url": "/assets/e4101c6ac543a6b9.svg",
+    "sha256": "e4101c6ac543a6b90164715d4ecd4ed6d5e78ecd41c0525c543162899e7abd9e"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_日志与数据_保存确认弹窗/assets/info.svg",
+    "url": "/assets/1875d6924bff4f67.svg",
+    "sha256": "1875d6924bff4f67ee39aae3f1ebd871c0c5e2b1d7ea9e5226812009849c20db"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_日志与数据_保存确认弹窗/assets/ring-check.svg",
+    "url": "/assets/c7debd184a2df6f2.svg",
+    "sha256": "c7debd184a2df6f2ad90eb149caff09b976cdae634e9de4a5362c39f6c3ae613"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_日志与数据_保存确认弹窗/assets/eye-off.svg",
+    "url": "/assets/9847ed0e39ff2fbd.svg",
+    "sha256": "9847ed0e39ff2fbd8332d6a5fd3ab4ddc7921694bd5c39179587933b21dadc1a"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_日志与数据_保存确认弹窗/assets/shield-confirm.svg",
+    "url": "/assets/a5d2dc4cde8b1777.svg",
+    "sha256": "a5d2dc4cde8b1777a9f3324c93de5aad5e14379c314d6fa99d29a75c518b07a9"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_日志与数据_保存成功弹窗/assets/close.svg",
+    "url": "/assets/3de114cb06be9678.svg",
+    "sha256": "3de114cb06be96784a40b51e04d24518eadad03e2b576c7e4f99710979610570"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_日志与数据_保存成功弹窗/assets/success-data.svg",
+    "url": "/assets/4e11abc4f7df5dd2.svg",
+    "sha256": "4e11abc4f7df5dd2cb49485fa6d15c05a68a27e5ec1ea51310d4ecc62bf159e6"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_日志与数据_保存成功弹窗/assets/ring-check.svg",
+    "url": "/assets/c7debd184a2df6f2.svg",
+    "sha256": "c7debd184a2df6f2ad90eb149caff09b976cdae634e9de4a5362c39f6c3ae613"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_日志与数据_保存成功弹窗/assets/circle-check.svg",
+    "url": "/assets/69580f9125294fe4.svg",
+    "sha256": "69580f9125294fe42d6d2366da6965d756225cd12c1b47744a1ee4225b0a4cc5"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_日志与数据_保存成功弹窗/assets/shield-blue.svg",
+    "url": "/assets/a5eeb22c952cba5b.svg",
+    "sha256": "a5eeb22c952cba5b8b824c0cdee0ca50a84d4a1e684192cc9c52d60542953ec3"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_日志与数据_保存成功弹窗/assets/tab-data.svg",
+    "url": "/assets/e7a3778e29cd7977.svg",
+    "sha256": "e7a3778e29cd79771e977c0f1147556e70950e76612e1ab580f2f5875e946d04"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_日志与数据_保存成功弹窗/assets/database-navy.svg",
+    "url": "/assets/b9436574fab08f8a.svg",
+    "sha256": "b9436574fab08f8a40b9322d9a655da1140068ff207d0e838c126ef74894d291"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_日志与数据_保存成功弹窗/assets/shield-check-outline.svg",
+    "url": "/assets/5d873812cf21a1bc.svg",
+    "sha256": "5d873812cf21a1bcef205044eb431a14d8055d3b3f90da453f191adb05ce1393"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_日志与数据_保存成功弹窗/assets/shield-green.svg",
+    "url": "/assets/e0f065ae17a94701.svg",
+    "sha256": "e0f065ae17a947013150f7eb02cb9e0759ff90eefd3560f8754b0c6c76ece9a3"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_日志与数据_保存成功弹窗/assets/chat-outline.svg",
+    "url": "/assets/b139999d7c0b0c01.svg",
+    "sha256": "b139999d7c0b0c013bf3d28b33e4c1ed942e81ebce9b0307d79a2fbd234d1cdf"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_日志与数据_保存成功弹窗/assets/info.svg",
+    "url": "/assets/1875d6924bff4f67.svg",
+    "sha256": "1875d6924bff4f67ee39aae3f1ebd871c0c5e2b1d7ea9e5226812009849c20db"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_日志与数据_保存成功弹窗/assets/shield-confirm.svg",
+    "url": "/assets/a5d2dc4cde8b1777.svg",
+    "sha256": "a5d2dc4cde8b1777a9f3324c93de5aad5e14379c314d6fa99d29a75c518b07a9"
+  },
+  {
+    "source": "ui/成品/成品/管理员/系统设置/系统设置_日志与数据_保存成功弹窗/assets/right.svg",
+    "url": "/assets/899d43179034112e.svg",
+    "sha256": "899d43179034112e73f9117a58fd5a8daa19047946cbaa5502bea6d633f19b47"
+  },
+  {
+    "source": "ui/成品/成品/管理员/配送站管理/配送站管理_创建成功弹窗/assets/close.svg",
+    "url": "/assets/aaef6f23f44f188f.svg",
+    "sha256": "aaef6f23f44f188f3486b72cbdd9438324f961922cca9b5299ad26afa6a5f312"
+  },
+  {
+    "source": "ui/成品/成品/管理员/配送站管理/配送站管理_创建成功弹窗/assets/success-mark.svg",
+    "url": "/assets/b12c10ec9a40d632.svg",
+    "sha256": "b12c10ec9a40d632da5e2d933122024681b99eb24e412768dc485927ffda5e16"
+  },
+  {
+    "source": "ui/成品/成品/管理员/配送站管理/配送站管理_创建成功弹窗/assets/location-map.png",
+    "url": "/assets/f15a3a6c3aac4c9b.png",
+    "sha256": "f15a3a6c3aac4c9b3b8df7dd5c8ee0ef102999b47f6bfdaca5070642ebef1c2d"
+  },
+  {
+    "source": "ui/成品/成品/管理员/配送站管理/配送站管理_创建成功弹窗/assets/map-station.svg",
+    "url": "/assets/a5f95a08bf152f10.svg",
+    "sha256": "a5f95a08bf152f10437d37724f50b9de20adef606ea71653b56176cdae72d2a2"
+  },
+  {
+    "source": "ui/成品/成品/管理员/配送站管理/配送站管理_创建成功弹窗/assets/check-circle.svg",
+    "url": "/assets/34b255ca2e554cfd.svg",
+    "sha256": "34b255ca2e554cfd3743679d66ab3a8321bb94394257cba280284fc721ae0e4a"
+  },
+  {
+    "source": "ui/成品/成品/管理员/配送站管理/配送站管理_创建成功弹窗/assets/resource-drone.svg",
+    "url": "/assets/a89993aaaa37de76.svg",
+    "sha256": "a89993aaaa37de769e542bded314dce620b9567e0db9d2a79dbee9b8fec0bf50"
+  },
+  {
+    "source": "ui/成品/成品/管理员/配送站管理/配送站管理_创建成功弹窗/assets/resource-agent.svg",
+    "url": "/assets/31909674508f0110.svg",
+    "sha256": "31909674508f0110f02d7ceb619f310a505be14c4f310263ac19dc3318d6c8c9"
+  },
+  {
+    "source": "ui/成品/成品/管理员/配送站管理/配送站管理_创建成功弹窗/assets/resource-user.svg",
+    "url": "/assets/7e48caaa4af12d8b.svg",
+    "sha256": "7e48caaa4af12d8b499a7037b352ac79a0057ca709b5985bcd952bf25b4cb544"
+  },
+  {
+    "source": "ui/成品/成品/管理员/配送站管理/配送站管理_创建成功弹窗/assets/notice-info.svg",
+    "url": "/assets/b0b197d7d6dda2be.svg",
+    "sha256": "b0b197d7d6dda2bed7dc06fd2a4692f6481f968238f49054a33aa54d8a7a4304"
+  },
+  {
+    "source": "ui/成品/成品/管理员/配送站管理/配送站管理_创建成功弹窗/assets/warning-circle.svg",
+    "url": "/assets/658939b05011bc8c.svg",
+    "sha256": "658939b05011bc8ca60d0f72e850f7241d8f8a694cad6dc8ddb86c3c9691c468"
+  }
+]

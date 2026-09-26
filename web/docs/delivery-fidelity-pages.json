@@ -1,0 +1,205 @@
+[
+  {
+    "id": "home-send-login",
+    "source": "首页/未登录弹窗/index.html",
+    "path": "/?dialog=send-login",
+    "role": "PUBLIC",
+    "implementation": "src/modules/delivery/views/fidelity/HomeSendLogin.vue"
+  },
+  {
+    "id": "home-order-login",
+    "source": "首页/查看配送订单登录弹窗/index.html",
+    "path": "/?dialog=order-login",
+    "role": "PUBLIC",
+    "implementation": "src/modules/delivery/views/fidelity/HomeOrderLogin.vue"
+  },
+  {
+    "id": "user-notifications",
+    "source": "用户/个人中心_消息通知/index.html",
+    "path": "/user/profile?section=notifications",
+    "role": "USER",
+    "implementation": "src/modules/delivery/views/fidelity/UserNotifications.vue"
+  },
+  {
+    "id": "user-success",
+    "source": "用户/交成功页_导航统一/交成功页_导航统一.html",
+    "path": "/user/orders/CYXD20260902008/success",
+    "role": "USER",
+    "implementation": "src/modules/delivery/views/fidelity/UserSuccess.vue"
+  },
+  {
+    "id": "about",
+    "source": "用户/关于我们页/index.html",
+    "path": "/about",
+    "role": "PUBLIC",
+    "implementation": "src/modules/delivery/views/fidelity/About.vue"
+  },
+  {
+    "id": "user-error",
+    "source": "用户/校验错误页/index.html",
+    "path": "/user/send?state=error",
+    "role": "USER",
+    "implementation": "src/modules/delivery/views/fidelity/UserError.vue"
+  },
+  {
+    "id": "user-profile",
+    "source": "用户/用户个人中心/index.html",
+    "path": "/user/profile",
+    "role": "USER",
+    "implementation": "src/modules/delivery/views/fidelity/UserProfile.vue"
+  },
+  {
+    "id": "user-stations",
+    "source": "用户/用户服务站点页/index.html",
+    "path": "/user/stations",
+    "role": "USER",
+    "implementation": "src/modules/delivery/views/fidelity/UserStations.vue"
+  },
+  {
+    "id": "user-node",
+    "source": "用户/用户节点详情抽屉/用户节点详情抽屉.html",
+    "path": "/user/stations?node=NODE-001",
+    "role": "USER",
+    "implementation": "src/modules/delivery/views/fidelity/UserNode.vue"
+  },
+  {
+    "id": "user-detail",
+    "source": "用户/用户订单详情实时追踪抽屉/用户订单详情实时追踪抽屉.html",
+    "path": "/user/orders?order=CYXD20260902001",
+    "role": "USER",
+    "implementation": "src/modules/delivery/views/fidelity/UserDetail.vue"
+  },
+  {
+    "id": "user-orders",
+    "source": "用户/登录用户配送追踪/index.html",
+    "path": "/user/orders",
+    "role": "USER",
+    "implementation": "src/modules/delivery/views/fidelity/UserOrders.vue"
+  },
+  {
+    "id": "user-logout",
+    "source": "用户/退出登录确认弹窗/退出登录确认弹窗.html",
+    "path": "/user/orders?dialog=logout",
+    "role": "USER",
+    "implementation": "src/modules/delivery/views/fidelity/UserLogout.vue"
+  },
+  {
+    "id": "ops-mission-full",
+    "source": "运营/Mission实时监控完整页/index.html",
+    "path": "/ops/missions?variant=full",
+    "role": "OPERATOR",
+    "implementation": "src/modules/delivery/views/fidelity/OpsMissionFull.vue"
+  },
+  {
+    "id": "ops-mission",
+    "source": "运营/任务监控_导航统一/index.html",
+    "path": "/ops/missions",
+    "role": "OPERATOR",
+    "implementation": "src/modules/delivery/views/fidelity/OpsMission.vue"
+  },
+  {
+    "id": "ops-exception-confirm",
+    "source": "运营/异常处置中心_完整版/index.html",
+    "path": "/ops/exceptions?dialog=handle",
+    "role": "OPERATOR",
+    "implementation": "src/modules/delivery/views/fidelity/OpsExceptionConfirm.vue"
+  },
+  {
+    "id": "ops-exceptions",
+    "source": "运营/异常处置中心_无弹窗完整页/index.html",
+    "path": "/ops/exceptions",
+    "role": "OPERATOR",
+    "implementation": "src/modules/delivery/views/fidelity/OpsExceptions.vue"
+  },
+  {
+    "id": "ops-order-confirm",
+    "source": "运营/订单调度_Logo黑字/订单调度_Logo黑字.html",
+    "path": "/ops/orders?dialog=create-mission",
+    "role": "OPERATOR",
+    "implementation": "src/modules/delivery/views/fidelity/OpsOrderConfirm.vue"
+  },
+  {
+    "id": "ops-orders",
+    "source": "运营/订单调度_无弹窗完整页/订单调度_无弹窗完整页.html",
+    "path": "/ops/orders",
+    "role": "OPERATOR",
+    "implementation": "src/modules/delivery/views/fidelity/OpsOrders.vue"
+  },
+  {
+    "id": "ops-login",
+    "source": "运营/调度运营登录页面/index.html",
+    "path": "/ops/login",
+    "role": "PUBLIC",
+    "implementation": "src/modules/delivery/views/fidelity/OpsLogin.vue"
+  },
+  {
+    "id": "ops-home",
+    "source": "运营/调度运营端首页/index.html",
+    "path": "/ops",
+    "role": "OPERATOR",
+    "implementation": "src/modules/delivery/views/fidelity/OpsHome.vue"
+  },
+  {
+    "id": "ops-workbench",
+    "source": "运营/运营工作台_导航统一/index.html",
+    "path": "/ops/workbench",
+    "role": "OPERATOR",
+    "implementation": "src/modules/delivery/views/fidelity/OpsWorkbench.vue"
+  },
+  {
+    "id": "ops-notifications",
+    "source": "运营/运营工作台_消息通知抽屉/运营工作台_消息通知抽屉.html",
+    "path": "/ops/workbench?drawer=notifications",
+    "role": "OPERATOR",
+    "implementation": "src/modules/delivery/views/fidelity/OpsNotifications.vue"
+  },
+  {
+    "id": "home",
+    "source": "首页/首页/index.html",
+    "path": "/",
+    "role": "PUBLIC",
+    "retained": true
+  },
+  {
+    "id": "user-send",
+    "source": "用户/我要寄件页/index.html",
+    "path": "/user/send",
+    "role": "USER",
+    "retained": true
+  },
+  {
+    "id": "password-success",
+    "source": "用户/普通用户密码重置成功/普通用户密码重置成功.html",
+    "path": "/password-reset-success",
+    "role": "PUBLIC",
+    "retained": true
+  },
+  {
+    "id": "password-reset",
+    "source": "用户/普通用户找回密码/普通用户找回密码.html",
+    "path": "/forgot-password",
+    "role": "PUBLIC",
+    "retained": true
+  },
+  {
+    "id": "password-verify",
+    "source": "用户/普通用户找回密码身份验证/普通用户找回密码身份验证.html",
+    "path": "/forgot-password/verify",
+    "role": "PUBLIC",
+    "retained": true
+  },
+  {
+    "id": "register",
+    "source": "用户/普通用户注册页面/index.html",
+    "path": "/register",
+    "role": "PUBLIC",
+    "retained": true
+  },
+  {
+    "id": "user-login",
+    "source": "用户/普通用户登录页面/index.html",
+    "path": "/login",
+    "role": "PUBLIC",
+    "retained": true
+  }
+]

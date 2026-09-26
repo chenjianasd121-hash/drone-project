@@ -1,0 +1,446 @@
+{
+  "page": "任务监控_导航统一",
+  "assets": [
+    {
+      "file": "brand-navigation.svg",
+      "source": "成品/运营/Mission实时监控完整页/assets/brand-navigation.svg",
+      "method": "复用同一监控场景的本地素材，原样复制",
+      "sha256": "5813c9277a34a76f5fe57424783251ae431a291de61e32a053ead2612b3a6268",
+      "note": "公共 Logo 与监控图标复用；不修改来源文件。"
+    },
+    {
+      "file": "brand-navigation.png",
+      "source": "成品/运营/Mission实时监控完整页/assets/brand-navigation.png",
+      "method": "复用同一监控场景的本地素材，原样复制",
+      "sha256": "5936ddded3454f5bc20fbbb5ace6a7db9b31a949ba08c173da67cd44431d956d",
+      "note": "公共 Logo 与监控图标复用；不修改来源文件。"
+    },
+    {
+      "file": "brand-mark.svg",
+      "source": "成品/运营/Mission实时监控完整页/assets/brand-mark.svg",
+      "method": "复用同一监控场景的本地素材，原样复制",
+      "sha256": "1fdc9c3f71a2db2b573010d37d0a62b524ca949b382cd5f66ceb4cc8ae3d7336",
+      "note": "公共 Logo 与监控图标复用；不修改来源文件。"
+    },
+    {
+      "file": "brand-mark.png",
+      "source": "成品/运营/Mission实时监控完整页/assets/brand-mark.png",
+      "method": "复用同一监控场景的本地素材，原样复制",
+      "sha256": "f3b0f16f17dd578a7fd37ba618ed892af80f8a1a0cc905a912f5c6ed412069f0",
+      "note": "公共 Logo 与监控图标复用；不修改来源文件。"
+    },
+    {
+      "file": "notification-bell.svg",
+      "source": "成品/运营/Mission实时监控完整页/assets/notification-bell.svg",
+      "method": "复用同一监控场景的本地素材，原样复制",
+      "sha256": "d55aecc6de95411e93597affabeb0c0b0a0fe64b2928da943ce641d95cc5ed6d",
+      "note": "公共 Logo 与监控图标复用；不修改来源文件。"
+    },
+    {
+      "file": "notification-bell.png",
+      "source": "成品/运营/Mission实时监控完整页/assets/notification-bell.png",
+      "method": "复用同一监控场景的本地素材，原样复制",
+      "sha256": "acbcc3a1e3dbd30ac2a8e955f14f2a8efe81cdf60ecf39e101538541e720c210",
+      "note": "公共 Logo 与监控图标复用；不修改来源文件。"
+    },
+    {
+      "file": "altitude.svg",
+      "source": "成品/运营/Mission实时监控完整页/assets/altitude.svg",
+      "method": "复用同一监控场景的本地素材，原样复制",
+      "sha256": "d62ff3b30c4468c4b4cb4311984eaf4168b7afbd2820b204b88d600ad24c5892",
+      "note": "公共 Logo 与监控图标复用；不修改来源文件。"
+    },
+    {
+      "file": "altitude.png",
+      "source": "成品/运营/Mission实时监控完整页/assets/altitude.png",
+      "method": "复用同一监控场景的本地素材，原样复制",
+      "sha256": "545ba8566d3b76baa67ff3d2888f50e578fd34d4acd17ff6cf6e0ad742215a1d",
+      "note": "公共 Logo 与监控图标复用；不修改来源文件。"
+    },
+    {
+      "file": "speed.svg",
+      "source": "成品/运营/Mission实时监控完整页/assets/speed.svg",
+      "method": "复用同一监控场景的本地素材，原样复制",
+      "sha256": "9d5f4cc4dab2bb7f38032de470f931182dc574729b07f106ef0677cf556cbf81",
+      "note": "公共 Logo 与监控图标复用；不修改来源文件。"
+    },
+    {
+      "file": "speed.png",
+      "source": "成品/运营/Mission实时监控完整页/assets/speed.png",
+      "method": "复用同一监控场景的本地素材，原样复制",
+      "sha256": "30f9b3e6179ac590663107bac1367ae6bf5d6d84d621daee2d4aaf831063c8ac",
+      "note": "公共 Logo 与监控图标复用；不修改来源文件。"
+    },
+    {
+      "file": "battery.svg",
+      "source": "成品/运营/Mission实时监控完整页/assets/battery.svg",
+      "method": "复用同一监控场景的本地素材，原样复制",
+      "sha256": "785f9b077c7af22071434340b4a0302e8cdfe189b4d96b69d6c270877f45cfb1",
+      "note": "公共 Logo 与监控图标复用；不修改来源文件。"
+    },
+    {
+      "file": "battery.png",
+      "source": "成品/运营/Mission实时监控完整页/assets/battery.png",
+      "method": "复用同一监控场景的本地素材，原样复制",
+      "sha256": "d900f6cf5fe769d6eb5cc001e7a5efa83fb4dad6bd78de422f19dac4749f71be",
+      "note": "公共 Logo 与监控图标复用；不修改来源文件。"
+    },
+    {
+      "file": "satellite.svg",
+      "source": "成品/运营/Mission实时监控完整页/assets/satellite.svg",
+      "method": "复用同一监控场景的本地素材，原样复制",
+      "sha256": "1a3501c4bdf2fac59b5f5f1e726d04903a0dac5d75797dfaf2a7e61defe02550",
+      "note": "公共 Logo 与监控图标复用；不修改来源文件。"
+    },
+    {
+      "file": "satellite.png",
+      "source": "成品/运营/Mission实时监控完整页/assets/satellite.png",
+      "method": "复用同一监控场景的本地素材，原样复制",
+      "sha256": "838d561e3d7d3764788fa21093440783cb5e8401f55b6bbd2917daae48fca425",
+      "note": "公共 Logo 与监控图标复用；不修改来源文件。"
+    },
+    {
+      "file": "freshness.svg",
+      "source": "成品/运营/Mission实时监控完整页/assets/freshness.svg",
+      "method": "复用同一监控场景的本地素材，原样复制",
+      "sha256": "cd7e4e6bc919969b89bb7e1bf27d1066179bf530b7b877e5e26e24fc58f4d028",
+      "note": "公共 Logo 与监控图标复用；不修改来源文件。"
+    },
+    {
+      "file": "freshness.png",
+      "source": "成品/运营/Mission实时监控完整页/assets/freshness.png",
+      "method": "复用同一监控场景的本地素材，原样复制",
+      "sha256": "67191ee3e6da4127ab6796ad91476898915a175a8e0d308301333100dfac5293",
+      "note": "公共 Logo 与监控图标复用；不修改来源文件。"
+    },
+    {
+      "file": "camera.svg",
+      "source": "成品/运营/Mission实时监控完整页/assets/camera.svg",
+      "method": "复用同一监控场景的本地素材，原样复制",
+      "sha256": "b27ee25393e7b103a1bb048e4916f3c16235abaae715e51b949e9065f316f94d",
+      "note": "公共 Logo 与监控图标复用；不修改来源文件。"
+    },
+    {
+      "file": "camera.png",
+      "source": "成品/运营/Mission实时监控完整页/assets/camera.png",
+      "method": "复用同一监控场景的本地素材，原样复制",
+      "sha256": "5d961b8af08f3b219f24cbdb0ff2acdd62c4c6b2b12df43617f40b3402897451",
+      "note": "公共 Logo 与监控图标复用；不修改来源文件。"
+    },
+    {
+      "file": "fullscreen.svg",
+      "source": "成品/运营/Mission实时监控完整页/assets/fullscreen.svg",
+      "method": "复用同一监控场景的本地素材，原样复制",
+      "sha256": "bf3487c12b0cc194b1bab54986c8f3891125477afc8ebeb4b72b3c9ba5c68668",
+      "note": "公共 Logo 与监控图标复用；不修改来源文件。"
+    },
+    {
+      "file": "fullscreen.png",
+      "source": "成品/运营/Mission实时监控完整页/assets/fullscreen.png",
+      "method": "复用同一监控场景的本地素材，原样复制",
+      "sha256": "fb1bf0fc03cfede00f825d022adad2e073f3d95206fa5f32b00dedd3a006cf4e",
+      "note": "公共 Logo 与监控图标复用；不修改来源文件。"
+    },
+    {
+      "file": "check-circle.svg",
+      "source": "成品/运营/Mission实时监控完整页/assets/check-circle.svg",
+      "method": "复用同一监控场景的本地素材，原样复制",
+      "sha256": "8f01105a982e8786b8f0132b36384ac3c9c1dd7600cd4bdba816f00ddf62dfb1",
+      "note": "公共 Logo 与监控图标复用；不修改来源文件。"
+    },
+    {
+      "file": "check-circle.png",
+      "source": "成品/运营/Mission实时监控完整页/assets/check-circle.png",
+      "method": "复用同一监控场景的本地素材，原样复制",
+      "sha256": "54036fc633af3012384498e7515544463fd63c3c12fe57145021b5e654cad8ef",
+      "note": "公共 Logo 与监控图标复用；不修改来源文件。"
+    },
+    {
+      "file": "chevron-right.svg",
+      "source": "成品/运营/Mission实时监控完整页/assets/chevron-right.svg",
+      "method": "复用同一监控场景的本地素材，原样复制",
+      "sha256": "35bcb4fe185b55d8da6607c59f3b8295d3d6d54c7de1cd4d955ec482c3bf3e28",
+      "note": "公共 Logo 与监控图标复用；不修改来源文件。"
+    },
+    {
+      "file": "chevron-right.png",
+      "source": "成品/运营/Mission实时监控完整页/assets/chevron-right.png",
+      "method": "复用同一监控场景的本地素材，原样复制",
+      "sha256": "d2e618dd34eea69d550071a4936c830c786ecd934b9094f8ce96a52cefde3aab",
+      "note": "公共 Logo 与监控图标复用；不修改来源文件。"
+    },
+    {
+      "file": "event-dot.svg",
+      "source": "成品/运营/Mission实时监控完整页/assets/event-dot.svg",
+      "method": "复用同一监控场景的本地素材，原样复制",
+      "sha256": "0ab9ab193bc481e9a4e344315ba60ec00ea9acb105fb206d6eff600e0f51c9cc",
+      "note": "公共 Logo 与监控图标复用；不修改来源文件。"
+    },
+    {
+      "file": "event-dot.png",
+      "source": "成品/运营/Mission实时监控完整页/assets/event-dot.png",
+      "method": "复用同一监控场景的本地素材，原样复制",
+      "sha256": "4d28d9afa4b1460d608ade3971b01d5e53ce66efff150795570080567f2b0079",
+      "note": "公共 Logo 与监控图标复用；不修改来源文件。"
+    },
+    {
+      "file": "flight-paths.svg",
+      "source": "成品/运营/Mission实时监控完整页/assets/flight-paths.svg",
+      "method": "复用同一监控场景的本地素材，原样复制",
+      "sha256": "c8970dbdd106df5696f517d06773493244f8c35d4f6755cf1f0271a575d7acb9",
+      "note": "公共 Logo 与监控图标复用；不修改来源文件。"
+    },
+    {
+      "file": "flight-paths.png",
+      "source": "成品/运营/Mission实时监控完整页/assets/flight-paths.png",
+      "method": "复用同一监控场景的本地素材，原样复制",
+      "sha256": "fe7bbb84ee9708c2ec917ee8df96e3f952cc701178b6c969b3dcad813bf55656",
+      "note": "公共 Logo 与监控图标复用；不修改来源文件。"
+    },
+    {
+      "file": "heading-arrow.svg",
+      "source": "成品/运营/Mission实时监控完整页/assets/heading-arrow.svg",
+      "method": "复用同一监控场景的本地素材，原样复制",
+      "sha256": "3d7589f3606a69f17aa7cd01d8741b1990a57da5b1ed43701c6d8ae2349c26cd",
+      "note": "公共 Logo 与监控图标复用；不修改来源文件。"
+    },
+    {
+      "file": "heading-arrow.png",
+      "source": "成品/运营/Mission实时监控完整页/assets/heading-arrow.png",
+      "method": "复用同一监控场景的本地素材，原样复制",
+      "sha256": "cd5c1bda2369181a02e3c3a2e36b66b0fd0b908bfca9e58fe559118d3c6e3d7c",
+      "note": "公共 Logo 与监控图标复用；不修改来源文件。"
+    },
+    {
+      "file": "info.svg",
+      "source": "成品/运营/Mission实时监控完整页/assets/info.svg",
+      "method": "复用同一监控场景的本地素材，原样复制",
+      "sha256": "b588e10e565bedc4b3ec736c47c0fbf42371c298b8303fe1d9871029eb712294",
+      "note": "公共 Logo 与监控图标复用；不修改来源文件。"
+    },
+    {
+      "file": "info.png",
+      "source": "成品/运营/Mission实时监控完整页/assets/info.png",
+      "method": "复用同一监控场景的本地素材，原样复制",
+      "sha256": "0e310042f3f25e34cf6dc24a67aced9ccf7f0cbe206c83b8c3997074893ee9eb",
+      "note": "公共 Logo 与监控图标复用；不修改来源文件。"
+    },
+    {
+      "file": "info-blue.svg",
+      "source": "成品/运营/Mission实时监控完整页/assets/info-blue.svg",
+      "method": "复用同一监控场景的本地素材，原样复制",
+      "sha256": "a48552f243e4560704239ad212f3068a1c6ee407834533d9fc79b81ae17a5ea8",
+      "note": "公共 Logo 与监控图标复用；不修改来源文件。"
+    },
+    {
+      "file": "info-blue.png",
+      "source": "成品/运营/Mission实时监控完整页/assets/info-blue.png",
+      "method": "复用同一监控场景的本地素材，原样复制",
+      "sha256": "ee9ee99ce93240661178fd54f99a5a7f1485ded42a46812d621b698d05d1665b",
+      "note": "公共 Logo 与监控图标复用；不修改来源文件。"
+    },
+    {
+      "file": "legend-blue.svg",
+      "source": "成品/运营/Mission实时监控完整页/assets/legend-blue.svg",
+      "method": "复用同一监控场景的本地素材，原样复制",
+      "sha256": "d7ee9ca490914cdb2c9fddef7cb25f24d5f041dcf4ff253a29815a24cc27a080",
+      "note": "公共 Logo 与监控图标复用；不修改来源文件。"
+    },
+    {
+      "file": "legend-blue.png",
+      "source": "成品/运营/Mission实时监控完整页/assets/legend-blue.png",
+      "method": "复用同一监控场景的本地素材，原样复制",
+      "sha256": "6f1a7b3f881721c4684fdb696cb4ecec5601d66813e6bcfcb057f69060592897",
+      "note": "公共 Logo 与监控图标复用；不修改来源文件。"
+    },
+    {
+      "file": "legend-orange.svg",
+      "source": "成品/运营/Mission实时监控完整页/assets/legend-orange.svg",
+      "method": "复用同一监控场景的本地素材，原样复制",
+      "sha256": "9dd3b1723897397dbe86cb8955d7b00ea4b9293e0af1d726894e13bb5e9abfdd",
+      "note": "公共 Logo 与监控图标复用；不修改来源文件。"
+    },
+    {
+      "file": "legend-orange.png",
+      "source": "成品/运营/Mission实时监控完整页/assets/legend-orange.png",
+      "method": "复用同一监控场景的本地素材，原样复制",
+      "sha256": "e1e4970ddb25b019e44fb09237a13ddd6553d986a7dd3ebf5be767658bf37e59",
+      "note": "公共 Logo 与监控图标复用；不修改来源文件。"
+    },
+    {
+      "file": "log-document.svg",
+      "source": "成品/运营/Mission实时监控完整页/assets/log-document.svg",
+      "method": "复用同一监控场景的本地素材，原样复制",
+      "sha256": "0a954848354c0231b334c7132424d67b4cfad299cfbeea7f1cde42b288e74d6c",
+      "note": "公共 Logo 与监控图标复用；不修改来源文件。"
+    },
+    {
+      "file": "log-document.png",
+      "source": "成品/运营/Mission实时监控完整页/assets/log-document.png",
+      "method": "复用同一监控场景的本地素材，原样复制",
+      "sha256": "dd9dca4afb73a4ac5adae35d52ae209c91d4f15b4ce88bcbefd83ccfd6d4c535",
+      "note": "公共 Logo 与监控图标复用；不修改来源文件。"
+    },
+    {
+      "file": "map-center.svg",
+      "source": "成品/运营/Mission实时监控完整页/assets/map-center.svg",
+      "method": "复用同一监控场景的本地素材，原样复制",
+      "sha256": "8b9278d84daa01c3cc4c2cf4256fdba99021ee031522867b392c707d6a6df66e",
+      "note": "公共 Logo 与监控图标复用；不修改来源文件。"
+    },
+    {
+      "file": "map-center.png",
+      "source": "成品/运营/Mission实时监控完整页/assets/map-center.png",
+      "method": "复用同一监控场景的本地素材，原样复制",
+      "sha256": "9a2248fbd6161ffc59f8860b228f7d50681ff3255af945f57605a155f7375463",
+      "note": "公共 Logo 与监控图标复用；不修改来源文件。"
+    },
+    {
+      "file": "map-node.svg",
+      "source": "成品/运营/Mission实时监控完整页/assets/map-node.svg",
+      "method": "复用同一监控场景的本地素材，原样复制",
+      "sha256": "ca3199ffb26e291d1ea78b6ed029e12084c60da80e753a632a76da630d8edc61",
+      "note": "公共 Logo 与监控图标复用；不修改来源文件。"
+    },
+    {
+      "file": "map-node.png",
+      "source": "成品/运营/Mission实时监控完整页/assets/map-node.png",
+      "method": "复用同一监控场景的本地素材，原样复制",
+      "sha256": "bf3f7bf037f65839d9e0046f09f10ff045e9f65f2582f479d238af5c98659e25",
+      "note": "公共 Logo 与监控图标复用；不修改来源文件。"
+    },
+    {
+      "file": "mission-drone.svg",
+      "source": "成品/运营/Mission实时监控完整页/assets/mission-drone.svg",
+      "method": "复用同一监控场景的本地素材，原样复制",
+      "sha256": "3b61c772bf9b341322e0605b17fe857adb02570a4f632803e0a1f4bfd09e9462",
+      "note": "公共 Logo 与监控图标复用；不修改来源文件。"
+    },
+    {
+      "file": "mission-drone.png",
+      "source": "成品/运营/Mission实时监控完整页/assets/mission-drone.png",
+      "method": "复用同一监控场景的本地素材，原样复制",
+      "sha256": "e0621e9f065bef19418be02568a281c0371ea06097e0323d92fae59745c0a545",
+      "note": "公共 Logo 与监控图标复用；不修改来源文件。"
+    },
+    {
+      "file": "pending-step.svg",
+      "source": "成品/运营/Mission实时监控完整页/assets/pending-step.svg",
+      "method": "复用同一监控场景的本地素材，原样复制",
+      "sha256": "08047fffa0aac18b0750301f3d48052e7731be34d7092c972cae6454ea6658cd",
+      "note": "公共 Logo 与监控图标复用；不修改来源文件。"
+    },
+    {
+      "file": "pending-step.png",
+      "source": "成品/运营/Mission实时监控完整页/assets/pending-step.png",
+      "method": "复用同一监控场景的本地素材，原样复制",
+      "sha256": "6662fab9c1aebbdbf80e77c32e43a2ff85ec9a58e0cf4f47b8e57e5be4c5bea2",
+      "note": "公共 Logo 与监控图标复用；不修改来源文件。"
+    },
+    {
+      "file": "tag-pattern.svg",
+      "source": "成品/运营/Mission实时监控完整页/assets/tag-pattern.svg",
+      "method": "复用同一监控场景的本地素材，原样复制",
+      "sha256": "50d8fe3465ec10e5fa892faa1857008b664971a631228fff4013b01e11598bed",
+      "note": "公共 Logo 与监控图标复用；不修改来源文件。"
+    },
+    {
+      "file": "tag-pattern.png",
+      "source": "成品/运营/Mission实时监控完整页/assets/tag-pattern.png",
+      "method": "复用同一监控场景的本地素材，原样复制",
+      "sha256": "5d03e014ea7c7d8d7ad918599bbb97c495bf166c382236cb879b846466ecac71",
+      "note": "公共 Logo 与监控图标复用；不修改来源文件。"
+    },
+    {
+      "file": "warning.svg",
+      "source": "成品/运营/Mission实时监控完整页/assets/warning.svg",
+      "method": "复用同一监控场景的本地素材，原样复制",
+      "sha256": "bb05f5429a4b6c8543325930fa5c0fd08a22d81264ac1cdeb3f62254e8660080",
+      "note": "公共 Logo 与监控图标复用；不修改来源文件。"
+    },
+    {
+      "file": "warning.png",
+      "source": "成品/运营/Mission实时监控完整页/assets/warning.png",
+      "method": "复用同一监控场景的本地素材，原样复制",
+      "sha256": "df4867b936be7ab8e2106f5a9e02d115a988e5baca2438cd46b2f13a997818b2",
+      "note": "公共 Logo 与监控图标复用；不修改来源文件。"
+    },
+    {
+      "file": "fonts/NotoSansSC-VF.ttf",
+      "source": "成品/运营/Mission实时监控完整页/assets/fonts/NotoSansSC-VF.ttf",
+      "method": "复用同一监控场景的本地素材，原样复制",
+      "sha256": "763146584cf0710223441356b4395e279021b0806c196614377a7a0174ae074a",
+      "note": "同一 Mission 监控参考场景的已重建本地素材；细节存在重建差异。"
+    },
+    {
+      "file": "fonts/OFL.txt",
+      "source": "成品/运营/Mission实时监控完整页/assets/fonts/OFL.txt",
+      "method": "复用同一监控场景的本地素材，原样复制",
+      "sha256": "760eb2367844e6c3f700cc04ebf39ceb9a1a9678d8dd4633cb72184d1926ef19",
+      "note": "同一 Mission 监控参考场景的已重建本地素材；细节存在重建差异。"
+    },
+    {
+      "file": "map-background-rebuilt.png",
+      "source": "成品/运营/Mission实时监控完整页/assets/map-background-rebuilt.png",
+      "method": "复用同一监控场景的本地素材，原样复制",
+      "sha256": "3272d119931263a6c5d6b63a6cdfb618ac540084ff0ef488072db250399590b5",
+      "note": "同一 Mission 监控参考场景的已重建本地素材；细节存在重建差异。"
+    },
+    {
+      "file": "camera-frame-rebuilt.png",
+      "source": "成品/运营/Mission实时监控完整页/assets/camera-frame-rebuilt.png",
+      "method": "复用同一监控场景的本地素材，原样复制",
+      "sha256": "23363dcb707ebf97cc30ee22e2ab17164c43ba551176e10945b60b8498602637",
+      "note": "同一 Mission 监控参考场景的已重建本地素材；细节存在重建差异。"
+    },
+    {
+      "file": "map-background-rebuilt-prompt.txt",
+      "source": "成品/运营/Mission实时监控完整页/assets/map-background-rebuilt-prompt.txt",
+      "method": "复用同一监控场景的本地素材，原样复制",
+      "sha256": "1e2821087d299c9c76bf110426719b04070a951a735d33c5a8cdd9942ed28e55",
+      "note": "同一 Mission 监控参考场景的已重建本地素材；细节存在重建差异。"
+    },
+    {
+      "file": "camera-frame-rebuilt-prompt.txt",
+      "source": "成品/运营/Mission实时监控完整页/assets/camera-frame-rebuilt-prompt.txt",
+      "method": "复用同一监控场景的本地素材，原样复制",
+      "sha256": "0e8ebec1ccc13dd56624cdad2135cf6985c0799cd896e7c8bf84fc90febe5e8e",
+      "note": "同一 Mission 监控参考场景的已重建本地素材；细节存在重建差异。"
+    },
+    {
+      "file": "operator-avatar-rebuilt-prompt.txt",
+      "source": "成品/运营/Mission实时监控完整页/assets/operator-avatar-rebuilt-prompt.txt",
+      "method": "复用同一监控场景的本地素材，原样复制",
+      "sha256": "096a2c1ea867c896c91b569b62f92b8268f9fc720b629f970e883893f7a3df0c",
+      "note": "同一 Mission 监控参考场景的已重建本地素材；细节存在重建差异。"
+    },
+    {
+      "file": "图片重建记录.json",
+      "source": "成品/运营/Mission实时监控完整页/assets/图片重建记录.json",
+      "method": "复用同一监控场景的本地素材，原样复制",
+      "sha256": "f348e59e638d0ad0bbff8e9b4dbaf6ccb6d8997f82f480a70c61a953b13e288a",
+      "note": "同一 Mission 监控参考场景的已重建本地素材；细节存在重建差异。"
+    },
+    {
+      "file": "operator-avatar.png",
+      "source": "成品/运营/Mission实时监控完整页/assets/operator-avatar-rebuilt.png",
+      "method": "复用已重建写实头像，几何圆形裁切后导出真实 Alpha，去除圆外生成底纹",
+      "note": "512×512；面部并非原始高清母版。"
+    },
+    {
+      "file": "close.svg",
+      "png": "close.png",
+      "method": "按参考轮廓绘制真实矢量路径，4 倍尺寸透明 PNG"
+    },
+    {
+      "file": "warning-orange.svg",
+      "png": "warning-orange.png",
+      "method": "按参考轮廓绘制真实矢量路径，4 倍尺寸透明 PNG"
+    },
+    {
+      "file": "finish-flag.svg",
+      "png": "finish-flag.png",
+      "method": "按参考轮廓绘制真实矢量路径，4 倍尺寸透明 PNG"
+    }
+  ]
+}

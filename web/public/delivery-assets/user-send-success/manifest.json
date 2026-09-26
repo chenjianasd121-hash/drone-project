@@ -1,0 +1,86 @@
+{
+  "reference": "export/用户/云翼乡递_提交成功页_导航统一.png",
+  "reused": [
+    {
+      "name": "brand-logo.svg",
+      "source": "..\\..\\首页\\首页\\assets\\brand-logo.svg",
+      "sha256": "4f5ec5a4b6f2ef7010e786ec13ec573e6b907c418b55a68302a1180f557b1b84"
+    },
+    {
+      "name": "brand-logo.png",
+      "source": "..\\..\\首页\\首页\\assets\\brand-logo.png",
+      "sha256": "2f81ba2538e33cf84291d36e34d78f1595161490b19a3860c606aff95bf07da6"
+    },
+    {
+      "name": "brand-mark.svg",
+      "source": "..\\..\\首页\\首页\\assets\\brand-mark.svg",
+      "sha256": "1fdc9c3f71a2db2b573010d37d0a62b524ca949b382cd5f66ceb4cc8ae3d7336"
+    },
+    {
+      "name": "brand-mark.png",
+      "source": "..\\..\\首页\\首页\\assets\\brand-mark.png",
+      "sha256": "f3b0f16f17dd578a7fd37ba618ed892af80f8a1a0cc905a912f5c6ed412069f0"
+    },
+    {
+      "name": "fonts/NotoSansSC-VF.ttf",
+      "source": "..\\..\\首页\\首页\\assets\\fonts\\NotoSansSC-VF.ttf",
+      "sha256": "763146584cf0710223441356b4395e279021b0806c196614377a7a0174ae074a"
+    },
+    {
+      "name": "fonts/OFL.txt",
+      "source": "..\\..\\首页\\首页\\assets\\fonts\\OFL.txt",
+      "sha256": "760eb2367844e6c3f700cc04ebf39ceb9a1a9678d8dd4633cb72184d1926ef19"
+    },
+    {
+      "name": "logout.svg",
+      "source": "..\\用户订单详情实时追踪抽屉\\assets\\logout.svg",
+      "sha256": "1d82278688f6c79ff56f3113659d6cb97a2b40652a985f1fb05326bfdcda7aeb"
+    },
+    {
+      "name": "logout.png",
+      "source": "..\\用户订单详情实时追踪抽屉\\assets\\logout.png",
+      "sha256": "9cc879e113c7caa88128957e76ae0fd71ee56439f4c77059fded94c6f49d1697"
+    },
+    {
+      "name": "chevron-down.svg",
+      "source": "..\\用户订单详情实时追踪抽屉\\assets\\chevron-down.svg",
+      "sha256": "1f9427e6ea268fe14eddab9279de8d9f6af4d4e16619ed81bd2d53181cae3f2d"
+    },
+    {
+      "name": "chevron-down.png",
+      "source": "..\\用户订单详情实时追踪抽屉\\assets\\chevron-down.png",
+      "sha256": "ffc1f41b46200c98dddd49bc9838d2031fb24fca87b7769d547979ea2c2d7772"
+    }
+  ],
+  "redrawn": [
+    "success-badge",
+    "order-number",
+    "delivery-route",
+    "distance",
+    "parcel",
+    "operator",
+    "next-arrow",
+    "mini-drone",
+    "origin-station",
+    "destination-pad",
+    "map-drone",
+    "flight-route",
+    "legend-origin",
+    "legend-node",
+    "legend-route"
+  ],
+  "generated": [
+    {
+      "file": "map-background-rebuilt.png",
+      "tool": "内置 image_gen",
+      "prompt": "map-background-rebuilt-prompt.txt",
+      "note": "按指定参考图重建地图底图；细小地形和建筑不能视为原始母版。"
+    },
+    {
+      "file": "avatar-user.png",
+      "tool": "内置 image_gen",
+      "prompt": "avatar-rebuilt-prompt.txt",
+      "note": "根据约 53 像素参考头像重建；轮廓施加真实 alpha，面部细节无法精确恢复。"
+    }
+  ]
+}

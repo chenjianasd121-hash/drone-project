@@ -1,0 +1,10 @@
+{
+  "commands": [
+    { "name": "format", "command": "npm run format:check" },
+    { "name": "lint", "command": "npm run lint" },
+    { "name": "contract", "command": "npm run test:contract" },
+    { "name": "unit-tests", "command": "npm run test:unit" },
+    { "name": "build", "command": "npm run build" }
+  ],
+  "manual_commands": [{ "name": "browser-tests", "command": "npm run test:e2e" }]
+}

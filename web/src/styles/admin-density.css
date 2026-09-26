@@ -1,0 +1,274 @@
+/* Shared desktop density, measured from the original /admin/users implementation. */
+@media (max-width: 1500px) {
+  .admin-layout .prototype-page[data-page='settings-notifications'] .notify-top-grid .panel-description,
+  .admin-layout .prototype-page[data-page='settings-notifications'] .sms-description {
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+}
+.admin-layout .admin-content > .prototype-page[data-page] {
+  --u: 0.9375px !important;
+  --d: 0.9375px !important;
+  --prototype-rem: 13.125px !important;
+  --sidebar: 0px;
+  --side: 0px;
+  width: 100%;
+  min-width: 0;
+  min-height: calc(100vh - var(--admin-header-height));
+  font-family: 'User Admin', 'Microsoft YaHei', sans-serif;
+  font-size: var(--admin-body-size);
+  line-height: 1.5;
+}
+.admin-layout .admin-content > .prototype-page:is([data-page='agents'], [data-page='agent-health']) {
+  --u: 1.25px !important;
+}
+.admin-layout .admin-content .prototype-page[data-page] .admin-page-frame {
+  --u: inherit;
+  display: block;
+  position: static;
+  width: 100%;
+  max-width: none;
+  min-width: 0;
+  min-height: 0;
+  height: auto;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  transform: none;
+}
+.admin-layout .admin-content .prototype-page[data-page] .admin-page-main {
+  position: static;
+  width: 100%;
+  max-width: none;
+  min-width: 0;
+  margin: 0;
+  padding: 0 var(--admin-page-padding) 37.5px;
+  font-size: var(--admin-body-size);
+  line-height: 1.5;
+}
+.admin-layout .admin-content .prototype-page[data-page] .page-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  min-height: 83.4375px;
+  height: auto;
+  padding: 12.65625px 7.5px;
+  margin: 0;
+  gap: 18.75px;
+}
+.admin-layout .admin-content .prototype-page[data-page] h1 {
+  margin: 0;
+  font-size: var(--admin-title-size);
+  line-height: 36.5625px;
+  font-weight: 500;
+}
+.admin-layout .admin-content .prototype-page[data-page] .page-heading p {
+  margin: 0;
+  font-size: var(--admin-caption-size);
+  line-height: 21.5625px;
+}
+.admin-layout .admin-content .prototype-page[data-page] h2 {
+  font-size: var(--admin-section-size);
+  line-height: 24.375px;
+}
+.admin-layout .admin-content .prototype-page[data-page] h3 {
+  font-size: 14.0625px;
+  line-height: 22px;
+}
+.admin-layout .admin-content .prototype-page[data-page] :is(.heading-actions, .page-actions) {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  min-width: 0;
+}
+.admin-layout .admin-content .prototype-page[data-page] button {
+  font-size: var(--admin-body-size);
+}
+.admin-layout .admin-content .prototype-page[data-page] :is(.heading-actions, .page-actions) > button,
+.admin-layout
+  .admin-content
+  .prototype-page[data-page]
+  :is(.filters, .filter-bar, .filter-grid, .list-filters)
+  > button,
+.admin-layout
+  .admin-content
+  .prototype-page[data-page]
+  .button:not(.text-button, .text-link, .icon-button, .more, .page-button) {
+  min-height: var(--admin-control-height);
+  height: auto;
+  padding: 7px 15px;
+  font-size: var(--admin-body-size);
+  line-height: 21.5px;
+}
+.admin-layout .admin-content .prototype-page[data-page] :is(.stats, .statistics) {
+  gap: 15px;
+  margin-bottom: 15px;
+}
+.admin-layout .admin-content .prototype-page[data-page] .stat-card {
+  display: flex;
+  align-items: center;
+  gap: 22.5px;
+  min-width: 0;
+  min-height: 114.1px;
+  height: auto;
+  padding: 15.9375px 18.75px;
+}
+.admin-layout .admin-content .prototype-page[data-page] .stat-card :is(.stat-icon, .stat-symbol) {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  width: 68.4375px;
+  height: 68.4375px;
+}
+.admin-layout .admin-content .prototype-page[data-page] .stat-card :is(.stat-icon, .stat-symbol) > img {
+  width: 43.125px;
+  height: 43.125px;
+  object-fit: contain;
+}
+.admin-layout .admin-content .prototype-page[data-page] .stat-card h2 {
+  margin: 0;
+  font-size: 14.0625px;
+  font-weight: 400;
+  line-height: 21.5625px;
+}
+.admin-layout .admin-content .prototype-page[data-page] .stat-card strong {
+  display: block;
+  margin: 0;
+  font-size: 30px;
+  font-weight: 600;
+  line-height: 37.5px;
+}
+.admin-layout .admin-content .prototype-page[data-page] .stat-card p {
+  margin: 0;
+  font-size: 11.25px;
+  line-height: 21.5625px;
+}
+.admin-layout
+  .admin-content
+  .prototype-page[data-page]
+  :is(.filters, .filter-bar, .filter-grid, .list-filters) {
+  min-height: 75px;
+  height: auto;
+  padding: 14.0625px 15px;
+  margin-bottom: 15px;
+  column-gap: 20.625px;
+  row-gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+  font-size: var(--admin-body-size);
+}
+.admin-layout
+  .admin-content
+  .prototype-page[data-page]
+  :is(.filters, .filter-bar, .filter-grid, .list-filters)
+  > * {
+  min-width: 0;
+}
+.admin-layout .admin-content .prototype-page[data-page] :is(.search-field, .select-field, .date-field) {
+  min-height: var(--admin-control-height);
+  height: auto;
+}
+.admin-layout .admin-content .prototype-page[data-page] .prototype-control {
+  --el-input-height: var(--admin-control-height);
+  --el-component-size: var(--admin-control-height);
+  min-height: var(--admin-control-height);
+  height: var(--admin-control-height);
+  font-size: var(--admin-body-size);
+  line-height: 21.5625px;
+}
+.admin-layout .admin-content .prototype-page[data-page] .prototype-control.el-textarea {
+  min-height: 84px;
+  height: auto;
+}
+.admin-layout .admin-content .prototype-page[data-page] .prototype-control.el-textarea .el-textarea__inner {
+  min-height: 84px !important;
+}
+.admin-layout
+  .admin-content
+  .prototype-page[data-page]
+  :is(.el-table, .el-table .cell, .el-table td.el-table__cell, .el-table th.el-table__cell) {
+  font-size: var(--admin-body-size);
+  line-height: 20.625px;
+}
+.admin-layout .admin-content .prototype-page[data-page] .el-table small {
+  font-size: 11.25px;
+}
+.admin-layout .admin-content .prototype-page[data-page] .tag {
+  font-size: 11.25px;
+  line-height: 18px;
+}
+.admin-layout .admin-content .prototype-page[data-page] .admin-page-frame > footer {
+  position: sticky;
+  inset: auto 0 0;
+  width: 100%;
+  margin: 0;
+  padding: 15px var(--admin-page-padding);
+  min-height: 64px;
+  font-size: var(--admin-caption-size);
+}
+.admin-layout
+  .admin-content
+  .prototype-page[data-page]
+  :is(.overall-status, .inspection-summary, .test-bottom) {
+  flex-wrap: wrap;
+  gap: 16px;
+  min-width: 0;
+  height: auto;
+}
+.admin-layout .admin-content .prototype-page[data-page] .overall-status > dl {
+  flex: 1 1 580px;
+  min-width: 0;
+  flex-wrap: wrap;
+  row-gap: 16px;
+}
+.admin-layout .admin-content .prototype-page[data-page] .overall-status > dl > div {
+  flex: 1 1 auto;
+}
+.admin-layout .admin-content .prototype-page[data-page] .overall-copy {
+  flex: 1 1 320px;
+  min-width: 0;
+}
+.admin-layout .admin-content .prototype-page[data-page] .test-bottom .note {
+  flex: 1 1 260px;
+  min-width: 0;
+  white-space: normal;
+}
+.admin-layout .admin-content .prototype-page[data-page] .test-bottom .button {
+  margin: 0;
+}
+.admin-layout .admin-content .prototype-page[data-page] .inspection-summary > * {
+  max-width: 100%;
+  min-width: 0;
+}
+.admin-layout .admin-content .prototype-page[data-page] .inspection-summary .inspection-progress {
+  margin-left: auto;
+}
+.admin-layout .admin-content .prototype-page[data-page] :is(.status-task-list, .status-security-list) {
+  padding: 12px;
+  gap: 12px 20px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.admin-layout
+  .admin-content
+  .prototype-page[data-page]
+  :is(.status-task-list, .status-security-list)
+  > div
+  > span:last-child {
+  flex: none;
+  white-space: nowrap;
+}
+@container admin-content (max-width: 1250px) {
+  .admin-layout .admin-content .prototype-page[data-page] .brand-settings {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+  .admin-layout .admin-content .prototype-page[data-page] .status-row-services {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .admin-layout .admin-content .prototype-page[data-page] .status-row-services .agent-status-panel {
+    grid-column: 1 / -1;
+  }
+}

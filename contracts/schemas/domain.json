@@ -1,0 +1,415 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cloudwing.local/contracts/schemas/domain.json",
+  "title": "CloudWing shared domain contract",
+  "type": "object",
+  "$defs": {
+    "RoleCode": {
+      "type": "string",
+      "enum": ["USER", "OPERATOR", "ADMIN"]
+    },
+    "OrderStatus": {
+      "type": "string",
+      "enum": [
+        "CREATED",
+        "CONFIRMED",
+        "DISPATCHING",
+        "DELIVERING",
+        "DELIVERED",
+        "COMPLETED",
+        "CANCELLED",
+        "FAILED"
+      ]
+    },
+    "MissionStatus": {
+      "type": "string",
+      "enum": [
+        "CREATED",
+        "ASSIGNED",
+        "PREPARING",
+        "TAKEOFF",
+        "EN_ROUTE",
+        "TARGET_APPROACH",
+        "VISION_SEARCH",
+        "VISION_ALIGN",
+        "HOVER",
+        "DROP",
+        "DELIVERED",
+        "RETURN_HOME",
+        "COMPLETED",
+        "FAILED",
+        "ABORTED"
+      ]
+    },
+    "CommandStatus": {
+      "type": "string",
+      "enum": [
+        "CREATED",
+        "SENT",
+        "RECEIVED",
+        "ACKNOWLEDGED",
+        "EXECUTING",
+        "SUCCEEDED",
+        "REJECTED",
+        "FAILED",
+        "TIMED_OUT"
+      ]
+    },
+    "DroneStatus": {
+      "type": "string",
+      "enum": [
+        "OFFLINE",
+        "AVAILABLE",
+        "ASSIGNED",
+        "EXECUTING",
+        "MAINTENANCE",
+        "DISABLED"
+      ]
+    },
+    "AgentStatus": {
+      "type": "string",
+      "enum": ["OFFLINE", "ONLINE", "BUSY", "DISABLED"]
+    },
+    "MediaStreamStatus": {
+      "type": "string",
+      "enum": ["OFFLINE", "STARTING", "LIVE", "INTERRUPTED"]
+    },
+    "ErrorResponse": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["error_code", "message", "request_id", "occurred_at"],
+      "properties": {
+        "error_code": {"type": "string"},
+        "message": {"type": "string"},
+        "request_id": {"type": "string"},
+        "occurred_at": {"type": "string", "format": "date-time"},
+        "details": {"type": ["object", "null"]}
+      }
+    },
+    "LoginRequest": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["username", "password"],
+      "properties": {
+        "username": {"type": "string", "minLength": 1, "maxLength": 100, "description": "登录账号或已绑定的中国大陆 11 位手机号。字段名保留 username，服务端去除首尾空白；有歧义的账号/手机号匹配拒绝登录。"},
+        "password": {"type": "string", "minLength": 1, "maxLength": 72},
+        "sms_code": {"type": "string", "maxLength": 4, "description": "仅 USER 本地开发登录使用固定 1234；服务端需显式启用开发配置，不发送短信。"},
+        "captcha_id": {"type": "string", "maxLength": 64},
+        "captcha_code": {"type": "string", "maxLength": 4, "description": "图片验证码，不区分大小写。OPERATOR/ADMIN 必填，单次使用，120 秒过期。"}
+      }
+    },
+    "LoginResponse": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["access_token", "expires_at", "user_id", "display_name", "roles"],
+      "properties": {
+        "access_token": {"type": "string"},
+        "expires_at": {"type": "string", "format": "date-time"},
+        "user_id": {"type": "string"},
+        "display_name": {"type": "string"},
+        "roles": {
+          "type": "array",
+          "items": {"$ref": "#/$defs/RoleCode"},
+          "uniqueItems": true
+        }
+      }
+    },
+    "OrderCreateRequest": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "station_id",
+        "node_id",
+        "recipient_name",
+        "recipient_phone",
+        "package_name",
+        "package_type",
+        "package_quantity",
+        "package_weight_kg"
+      ],
+      "properties": {
+        "station_id": {"type": "string"},
+        "node_id": {"type": "string"},
+        "recipient_name": {"type": "string"},
+        "recipient_phone": {"type": "string"},
+        "package_name": {"type": "string"},
+        "package_type": {"type": "string"},
+        "package_quantity": {"type": "integer", "minimum": 1},
+        "package_weight_kg": {"type": "number", "exclusiveMinimum": 0},
+        "remark": {"type": ["string", "null"]}
+      }
+    },
+    "OrderSummary": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "order_id",
+        "order_no",
+        "user_id",
+        "station_id",
+        "node_id",
+        "status",
+        "version",
+        "created_at",
+        "updated_at"
+      ],
+      "properties": {
+        "order_id": {"type": "string"},
+        "order_no": {"type": "string"},
+        "user_id": {"type": "string"},
+        "station_id": {"type": "string"},
+        "node_id": {"type": "string"},
+        "status": {"$ref": "#/$defs/OrderStatus"},
+        "active_mission_id": {"type": ["string", "null"]},
+        "version": {"type": "integer", "minimum": 0, "description": "Order version; use expected_version for writes."},
+        "created_at": {"type": "string", "format": "date-time"},
+        "updated_at": {"type": "string", "format": "date-time"}
+      }
+    },
+    "OrderActionRequest": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["reason", "expected_version"],
+      "properties": {
+        "reason": {"type": "string"},
+        "expected_version": {"type": "integer", "minimum": 0}
+      }
+    },
+    "MissionCreateRequest": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["order_id", "drone_id", "agent_id", "expected_order_version"],
+      "properties": {
+        "order_id": {"type": "string"},
+        "drone_id": {"type": "string"},
+        "agent_id": {"type": "string"},
+        "expected_order_version": {"type": "integer", "minimum": 0}
+      }
+    },
+    "MissionActionRequest": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["reason", "expected_version"],
+      "properties": {
+        "reason": {"type": "string"},
+        "expected_version": {"type": "integer", "minimum": 0}
+      }
+    },
+    "MissionSummary": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "mission_id",
+        "order_id",
+        "drone_id",
+        "agent_id",
+        "status",
+        "target_latitude_deg",
+        "target_longitude_deg",
+        "target_april_tag_id",
+        "config_version",
+        "last_event_sequence",
+        "version",
+        "created_at",
+        "updated_at"
+      ],
+      "properties": {
+        "mission_id": {"type": "string"},
+        "order_id": {"type": "string"},
+        "drone_id": {"type": "string"},
+        "agent_id": {"type": "string"},
+        "status": {"$ref": "#/$defs/MissionStatus"},
+        "target_latitude_deg": {"type": "number", "minimum": -90, "maximum": 90},
+        "target_longitude_deg": {"type": "number", "minimum": -180, "maximum": 180},
+        "target_april_tag_id": {"type": "integer", "minimum": 0},
+        "config_version": {"type": "string"},
+        "last_event_sequence": {"type": "integer", "minimum": 0},
+        "version": {"type": "integer", "minimum": 0},
+        "created_at": {"type": "string", "format": "date-time"},
+        "updated_at": {"type": "string", "format": "date-time"}
+      }
+    },
+    "MissionEvent": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "event_id",
+        "mission_id",
+        "sequence",
+        "event_type",
+        "occurred_at",
+        "source",
+        "is_simulated"
+      ],
+      "properties": {
+        "event_id": {"type": "string"},
+        "mission_id": {"type": "string"},
+        "sequence": {"type": "integer", "minimum": 1},
+        "event_type": {"type": "string"},
+        "from_state": {"type": ["string", "null"]},
+        "to_state": {"type": ["string", "null"]},
+        "reason": {"type": ["string", "null"]},
+        "occurred_at": {"type": "string", "format": "date-time"},
+        "source": {"type": "string"},
+        "is_simulated": {"type": "boolean"}
+      }
+    },
+    "TrackPoint": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "track_point_id",
+        "mission_id",
+        "drone_id",
+        "latitude_deg",
+        "longitude_deg",
+        "captured_at",
+        "is_simulated"
+      ],
+      "properties": {
+        "track_point_id": {"type": "string"},
+        "mission_id": {"type": "string"},
+        "drone_id": {"type": "string"},
+        "latitude_deg": {"type": "number", "minimum": -90, "maximum": 90},
+        "longitude_deg": {"type": "number", "minimum": -180, "maximum": 180},
+        "relative_altitude_m": {"type": ["number", "null"]},
+        "heading_deg": {"type": ["number", "null"]},
+        "captured_at": {"type": "string", "format": "date-time"},
+        "is_simulated": {"type": "boolean"}
+      }
+    },
+    "DroneSummary": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["drone_id", "drone_name", "status"],
+      "properties": {
+        "drone_id": {"type": "string"},
+        "drone_name": {"type": "string"},
+        "model": {"type": ["string", "null"]},
+        "flight_controller_type": {"type": "string"},
+        "status": {"$ref": "#/$defs/DroneStatus"},
+        "agent_id": {"type": ["string", "null"]},
+        "active_mission_id": {"type": ["string", "null"]},
+        "is_online": {"type": "boolean"},
+        "is_busy": {"type": "boolean"},
+        "is_reconciliation_required": {"type": "boolean"},
+        "can_assign": {"type": "boolean"}
+      }
+    },
+    "AgentSummary": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["agent_id", "drone_id", "agent_version", "status"],
+      "properties": {
+        "agent_id": {"type": "string"},
+        "drone_id": {"type": ["string", "null"]},
+        "agent_version": {"type": "string"},
+        "status": {"$ref": "#/$defs/AgentStatus"},
+        "last_heartbeat_at": {"type": ["string", "null"], "format": "date-time"},
+        "config_version": {"type": "string"},
+        "active_mission_id": {"type": ["string", "null"]},
+        "is_online": {"type": "boolean"},
+        "is_busy": {"type": "boolean"},
+        "is_reconciliation_required": {"type": "boolean"},
+        "can_assign": {"type": "boolean"}
+      }
+    },
+    "DeliveryStation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["station_id", "station_name", "latitude_deg", "longitude_deg", "status"],
+      "properties": {
+        "station_id": {"type": "string"},
+        "station_name": {"type": "string"},
+        "latitude_deg": {"type": "number", "minimum": -90, "maximum": 90},
+        "longitude_deg": {"type": "number", "minimum": -180, "maximum": 180},
+        "status": {"type": "string", "enum": ["ENABLED", "DISABLED"]}
+      }
+    },
+    "DeliveryNode": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "node_id",
+        "node_name",
+        "latitude_deg",
+        "longitude_deg",
+        "april_tag_id",
+        "status"
+      ],
+      "properties": {
+        "node_id": {"type": "string"},
+        "node_name": {"type": "string"},
+        "station_id": {"type": ["string", "null"]},
+        "latitude_deg": {"type": "number", "minimum": -90, "maximum": 90},
+        "longitude_deg": {"type": "number", "minimum": -180, "maximum": 180},
+        "april_tag_id": {"type": "integer", "minimum": 0},
+        "status": {"type": "string", "enum": ["ENABLED", "DISABLED"]}
+      }
+    },
+    "TelemetryPayload": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["captured_at", "is_simulated"],
+      "properties": {
+        "captured_at": {"type": "string", "format": "date-time"},
+        "latitude_deg": {"type": ["number", "null"], "minimum": -90, "maximum": 90},
+        "longitude_deg": {"type": ["number", "null"], "minimum": -180, "maximum": 180},
+        "relative_altitude_m": {"type": ["number", "null"]},
+        "absolute_altitude_m": {"type": ["number", "null"]},
+        "ground_speed_m_s": {"type": ["number", "null"]},
+        "vertical_speed_m_s": {"type": ["number", "null"]},
+        "heading_deg": {"type": ["number", "null"]},
+        "roll_deg": {"type": ["number", "null"]},
+        "pitch_deg": {"type": ["number", "null"]},
+        "yaw_deg": {"type": ["number", "null"]},
+        "battery_voltage_v": {"type": ["number", "null"]},
+        "battery_current_a": {"type": ["number", "null"]},
+        "battery_remaining_pct": {"type": ["number", "null"], "minimum": 0, "maximum": 100},
+        "flight_mode": {"type": ["string", "null"]},
+        "is_armed": {"type": ["boolean", "null"]},
+        "gps_fix_type": {"type": ["integer", "null"]},
+        "satellite_count": {"type": ["integer", "null"]},
+        "rtk_status": {"type": ["string", "null"]},
+        "optical_flow_status": {"type": ["string", "null"]},
+        "is_simulated": {"type": "boolean"}
+      }
+    },
+    "VisionStatusPayload": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "captured_at",
+        "target_april_tag_id",
+        "is_target_detected",
+        "valid_until",
+        "is_aligned"
+      ],
+      "properties": {
+        "captured_at": {"type": "string", "format": "date-time"},
+        "target_april_tag_id": {"type": "integer", "minimum": 0},
+        "detected_april_tag_id": {"type": ["integer", "null"], "minimum": 0},
+        "is_target_detected": {"type": "boolean"},
+        "offset_x_m": {"type": ["number", "null"]},
+        "offset_y_m": {"type": ["number", "null"]},
+        "yaw_error_deg": {"type": ["number", "null"]},
+        "confidence": {"type": ["number", "null"], "minimum": 0, "maximum": 1},
+        "valid_until": {"type": "string", "format": "date-time"},
+        "is_aligned": {"type": "boolean"}
+      }
+    },
+    "MediaPlaybackResponse": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["stream_id", "drone_id", "status"],
+      "properties": {
+        "stream_id": {"type": "string"},
+        "drone_id": {"type": "string"},
+        "status": {"$ref": "#/$defs/MediaStreamStatus"},
+        "playback_url": {"type": ["string", "null"]},
+        "token_expires_at": {"type": ["string", "null"], "format": "date-time"},
+        "last_seen_at": {"type": ["string", "null"], "format": "date-time"}
+      }
+    }
+  }
+}

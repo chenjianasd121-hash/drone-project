@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "https://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.cloudwing.server.device.mapper.NodeMapper">
+  <select id="lock" resultType="com.cloudwing.server.device.entity.NodeEntity">
+    SELECT node_id, station_id, node_name, location_description, node_type, latitude_deg, longitude_deg,
+      april_tag_id, area_length_mm, area_width_mm, max_payload_kg, safety_radius_m, status, remark,
+      created_at, updated_at, version
+    FROM delivery_node
+    WHERE node_id=#{id}
+    FOR UPDATE
+  </select>
+  <update id="updateStatus">
+    UPDATE delivery_node
+    SET status=#{status}, version=version+1, updated_at=#{updatedAt}
+    WHERE node_id=#{id} AND version=#{expected}
+  </update>
+  <select id="countActive" resultType="long">
+    SELECT COUNT(*)
+    FROM mission m
+    INNER JOIN delivery_order o ON o.order_id=m.order_id
+    WHERE o.node_id=#{id} AND m.active_order_key IS NOT NULL
+  </select>
+</mapper>

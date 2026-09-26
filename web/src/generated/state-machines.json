@@ -1,0 +1,82 @@
+{
+  "schema_version": "1.0.0",
+  "machines": {
+    "OrderStatus": {
+      "initial": "CREATED",
+      "terminal": ["COMPLETED", "CANCELLED", "FAILED"],
+      "transitions": [
+        ["CREATED", "CONFIRMED"],
+        ["CREATED", "CANCELLED"],
+        ["CONFIRMED", "DISPATCHING"],
+        ["CONFIRMED", "CANCELLED"],
+        ["DISPATCHING", "DELIVERING"],
+        ["DISPATCHING", "CANCELLED"],
+        ["DISPATCHING", "FAILED"],
+        ["DELIVERING", "DELIVERED"],
+        ["DELIVERING", "FAILED"],
+        ["DELIVERING", "CANCELLED"],
+        ["DELIVERED", "COMPLETED"],
+        ["DELIVERED", "FAILED"]
+      ]
+    },
+    "MissionStatus": {
+      "initial": "CREATED",
+      "terminal": ["COMPLETED", "FAILED", "ABORTED"],
+      "transitions": [
+        ["CREATED", "ASSIGNED"],
+        ["CREATED", "FAILED"],
+        ["ASSIGNED", "PREPARING"],
+        ["ASSIGNED", "ABORTED"],
+        ["ASSIGNED", "FAILED"],
+        ["PREPARING", "TAKEOFF"],
+        ["PREPARING", "ABORTED"],
+        ["PREPARING", "FAILED"],
+        ["TAKEOFF", "EN_ROUTE"],
+        ["TAKEOFF", "ABORTED"],
+        ["TAKEOFF", "FAILED"],
+        ["EN_ROUTE", "TARGET_APPROACH"],
+        ["EN_ROUTE", "ABORTED"],
+        ["EN_ROUTE", "FAILED"],
+        ["TARGET_APPROACH", "VISION_SEARCH"],
+        ["TARGET_APPROACH", "ABORTED"],
+        ["TARGET_APPROACH", "FAILED"],
+        ["VISION_SEARCH", "VISION_ALIGN"],
+        ["VISION_SEARCH", "ABORTED"],
+        ["VISION_SEARCH", "FAILED"],
+        ["VISION_ALIGN", "VISION_SEARCH"],
+        ["VISION_ALIGN", "HOVER"],
+        ["VISION_ALIGN", "ABORTED"],
+        ["VISION_ALIGN", "FAILED"],
+        ["HOVER", "VISION_ALIGN"],
+        ["HOVER", "DROP"],
+        ["HOVER", "ABORTED"],
+        ["HOVER", "FAILED"],
+        ["DROP", "DELIVERED"],
+        ["DROP", "ABORTED"],
+        ["DROP", "FAILED"],
+        ["DELIVERED", "RETURN_HOME"],
+        ["DELIVERED", "FAILED"],
+        ["RETURN_HOME", "COMPLETED"],
+        ["RETURN_HOME", "FAILED"]
+      ]
+    },
+    "CommandStatus": {
+      "initial": "CREATED",
+      "terminal": ["SUCCEEDED", "REJECTED", "FAILED", "TIMED_OUT"],
+      "transitions": [
+        ["CREATED", "SENT"],
+        ["SENT", "RECEIVED"],
+        ["SENT", "TIMED_OUT"],
+        ["RECEIVED", "ACKNOWLEDGED"],
+        ["RECEIVED", "REJECTED"],
+        ["RECEIVED", "TIMED_OUT"],
+        ["ACKNOWLEDGED", "EXECUTING"],
+        ["ACKNOWLEDGED", "FAILED"],
+        ["ACKNOWLEDGED", "TIMED_OUT"],
+        ["EXECUTING", "SUCCEEDED"],
+        ["EXECUTING", "FAILED"],
+        ["EXECUTING", "TIMED_OUT"]
+      ]
+    }
+  }
+}

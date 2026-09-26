@@ -1,0 +1,18 @@
+[
+  {
+    "asset": "registration-background-user.png",
+    "source": "云翼乡递统一注册页.png",
+    "native_size": [1440, 827],
+    "header_removed_px": 85,
+    "center_color_fill_x": [380, 1070],
+    "note": "可见背景取自参考图原始像素；表单遮挡带仅延续浅蓝底色，无法恢复其地图细节。"
+  },
+  {
+    "asset": "registration-background-operator.png",
+    "source": "统一注册页_调度运营选中态.png",
+    "native_size": [2048, 1174],
+    "header_removed_px": 106,
+    "center_color_fill_x": [550, 1487],
+    "note": "可见背景取自参考图原始像素；表单遮挡带仅延续浅蓝底色，无法恢复其地图细节。"
+  }
+]

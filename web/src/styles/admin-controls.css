@@ -1,0 +1,163 @@
+/* Prototype frames own the border; Element Plus inner inputs never draw another one. */
+.prototype-page {
+  --admin-focus: #ff5014;
+  --el-color-primary: #ff5014;
+  --el-input-focus-border-color: #ff5014;
+  --el-select-input-focus-border-color: #ff5014;
+}
+.prototype-page .prototype-control:is(.el-input, .el-select, .el-textarea) {
+  border: 1px solid #d9e1ee;
+  border-radius: 4px;
+  background: #fff;
+  outline: none;
+  box-shadow: none;
+}
+.prototype-page .prototype-control:is(.el-input, .el-select) {
+  padding-inline: 12px !important;
+}
+.prototype-page .prototype-control.el-textarea {
+  padding: 10px 12px;
+}
+.prototype-page .prototype-control:focus-within {
+  border-color: var(--admin-focus) !important;
+  outline: none !important;
+}
+.prototype-page
+  :is(.search-field, .select-field, .date-field, .search-box, .date-range):has(> .prototype-control) {
+  border: 1px solid #d9e1ee;
+  border-radius: 4px;
+  background: #fff;
+  outline: none;
+  box-shadow: none;
+}
+.prototype-page
+  :is(.search-field, .select-field, .date-field, .search-box, .date-range):has(
+    > .prototype-control
+  ):focus-within {
+  border-color: var(--admin-focus) !important;
+}
+.prototype-page
+  :is(.search-field, .select-field, .date-field, .search-box, .date-range)
+  > .prototype-control {
+  border: 0 !important;
+  padding: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  outline: none !important;
+}
+.prototype-page :is(.el-input__inner, .el-select__input, .el-textarea__inner),
+.prototype-page :is(.el-input__inner, .el-select__input, .el-textarea__inner):focus-visible {
+  border: 0 !important;
+  border-radius: 0 !important;
+  outline: none !important;
+  box-shadow: none !important;
+  background: transparent !important;
+  padding: 0 !important;
+  min-height: 0;
+}
+.prototype-page .el-select__input {
+  height: auto !important;
+  line-height: inherit;
+}
+.prototype-page .prototype-control :is(.el-input__wrapper, .el-select__wrapper) {
+  border: 0 !important;
+  box-shadow: none !important;
+  outline: none !important;
+  padding: 0 !important;
+}
+.prototype-page .prototype-select .el-select__suffix {
+  display: flex;
+}
+.prototype-page :is(.select-field, .select-wrap):has(.el-select) > img {
+  display: none;
+}
+.prototype-page .prototype-control:has(input:disabled, textarea:disabled),
+.prototype-page .prototype-control.el-select:has(.is-disabled) {
+  background: #f5f7fa;
+  border-color: #e2e7ef;
+  cursor: not-allowed;
+}
+.prototype-page
+  :is(input, textarea, select):not(
+    .el-input__inner,
+    .el-select__input,
+    .el-textarea__inner,
+    [type='checkbox'],
+    [type='radio']
+  ):focus-visible {
+  outline: 1px solid var(--admin-focus);
+  outline-offset: 0;
+}
+.prototype-page .admin-map-summary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 24px;
+  margin: 0;
+  padding: 14px 8px;
+}
+.prototype-page .admin-map-summary > div {
+  flex: 1 1 120px;
+  min-width: 0;
+}
+.prototype-page .admin-map-summary dt {
+  font-size: 12px;
+  line-height: 20px;
+  color: #788292;
+}
+.prototype-page .admin-map-summary dd {
+  margin: 3px 0 0;
+  font-size: 13px;
+  line-height: 22px;
+  overflow-wrap: anywhere;
+  color: #253146;
+}
+.prototype-page .admin-map-resource h2 {
+  overflow-wrap: anywhere;
+}
+.prototype-page .admin-resource-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.prototype-page .admin-resource-list li {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px 18px;
+  padding: 12px 4px;
+  border-top: 1px solid #e6ebf1;
+  line-height: 22px;
+}
+.prototype-page .admin-resource-list li > :first-child {
+  flex: 1 1 180px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.prototype-page .admin-resource-list button {
+  border: 0;
+  background: none;
+  padding: 0;
+  cursor: pointer;
+  text-align: left;
+  color: #ff5014;
+}
+.prototype-page .admin-map-empty {
+  padding: 20px 8px;
+  color: #788292;
+}
+.admin-layout .prototype-page[data-page='agents'] .list-filters .filter-field {
+  flex: 1 1 140px;
+  min-width: 140px;
+}
+.prototype-page .el-pagination .el-select {
+  width: 118px;
+}
+@container admin-content (max-width: 1000px) {
+  .prototype-page[data-page='overview'] .activity-layout,
+  .prototype-page[data-page='stations'] .bottom-layout,
+  .prototype-page[data-page='nodes'] .list-bottom {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

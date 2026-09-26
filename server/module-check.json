@@ -1,0 +1,5 @@
+{
+  "commands": [
+    {"name":"format-static-contract-architecture-tests-build", "command":"..\\agent\\.venv\\Scripts\\python.exe -B scripts\\module_check.py"}
+  ]
+}

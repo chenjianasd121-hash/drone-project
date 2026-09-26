@@ -1,0 +1,140 @@
+import type { RouteRecordRaw } from 'vue-router'
+import RoleLayout from '@/modules/delivery/layouts/RoleLayout.vue'
+export const deliveryRoutes: RouteRecordRaw[] = [
+  {
+    path: '/',
+    name: 'home',
+    component: () => import('@/modules/delivery/views/public/HomeView.vue'),
+    meta: { title: '首页', public: true, layout: 'public' },
+  },
+  {
+    path: '/about',
+    name: 'about',
+    component: () => import('@/modules/delivery/views/fidelity/About.vue'),
+    meta: { title: '关于我们', public: true, layout: 'public' },
+  },
+  {
+    path: '/login',
+    name: 'user-login',
+    component: () => import('@/modules/delivery/views/auth/LoginView.vue'),
+    meta: { title: '用户登录', public: true, layout: 'auth' },
+    props: { role: 'USER' },
+  },
+  {
+    path: '/ops/login',
+    name: 'ops-login',
+    component: () => import('@/modules/delivery/views/fidelity/OpsLogin.vue'),
+    meta: { title: '调度运营登录', public: true, layout: 'auth' },
+  },
+  {
+    path: '/register',
+    name: 'register',
+    component: () => import('@/modules/delivery/views/auth/RegisterView.vue'),
+    meta: { title: '注册', public: true, layout: 'auth' },
+  },
+  {
+    path: '/forgot-password',
+    alias: '/user/forgot-password',
+    name: 'forgot-password',
+    component: () => import('@/modules/delivery/views/auth/ForgotPasswordView.vue'),
+    meta: { title: '找回密码', public: true, layout: 'auth' },
+  },
+  {
+    path: '/forgot-password/verify',
+    alias: '/user/forgot-password/verify',
+    name: 'forgot-password-verify',
+    component: () => import('@/modules/delivery/views/auth/ForgotPasswordVerifyView.vue'),
+    meta: { title: '找回密码身份验证', public: true, layout: 'auth' },
+  },
+  {
+    path: '/password-reset-success',
+    alias: '/user/password-reset-success',
+    name: 'password-reset-success',
+    component: () => import('@/modules/delivery/views/auth/PasswordResetSuccessView.vue'),
+    meta: { title: '密码重置成功', public: true, layout: 'auth' },
+  },
+  {
+    path: '/user',
+    component: RoleLayout,
+    props: { role: 'USER' },
+    meta: { title: '用户工作区', roles: ['USER'], layout: 'user' },
+    children: [
+      { path: '', redirect: '/user/orders' },
+      {
+        path: 'send',
+        name: 'user-send',
+        component: () => import('@/modules/delivery/views/fidelity/WorkspaceView.vue'),
+        meta: { title: '我要寄件', roles: ['USER'], layout: 'user', standalone: true },
+      },
+      {
+        path: 'orders',
+        name: 'user-orders',
+        component: () => import('@/modules/delivery/views/fidelity/WorkspaceView.vue'),
+        meta: { title: '配送追踪', roles: ['USER'], layout: 'user' },
+      },
+      {
+        path: 'orders/:orderId/success',
+        name: 'order-success',
+        component: () => import('@/modules/delivery/views/fidelity/WorkspaceView.vue'),
+        meta: { title: '订单提交成功', roles: ['USER'], layout: 'user' },
+      },
+      {
+        path: 'profile',
+        name: 'user-profile',
+        component: () => import('@/modules/delivery/views/fidelity/WorkspaceView.vue'),
+        meta: { title: '个人中心', roles: ['USER'], layout: 'user' },
+      },
+      {
+        path: 'stations',
+        name: 'user-stations',
+        component: () => import('@/modules/delivery/views/fidelity/WorkspaceView.vue'),
+        meta: { title: '服务站点', roles: ['USER'], layout: 'user' },
+      },
+    ],
+  },
+  {
+    path: '/ops',
+    component: RoleLayout,
+    props: { role: 'OPERATOR' },
+    meta: { title: '运营工作区', roles: ['OPERATOR'], layout: 'ops' },
+    children: [
+      {
+        path: '',
+        name: 'ops-home',
+        component: () => import('@/modules/delivery/views/fidelity/WorkspaceView.vue'),
+        meta: { title: '运营首页', roles: ['OPERATOR'], layout: 'ops' },
+      },
+      {
+        path: 'workbench',
+        name: 'ops-workbench',
+        component: () => import('@/modules/delivery/views/fidelity/WorkspaceView.vue'),
+        meta: { title: '运营工作台', roles: ['OPERATOR'], layout: 'ops' },
+      },
+      {
+        path: 'orders/:orderId?',
+        name: 'ops-orders',
+        component: () => import('@/modules/delivery/views/fidelity/WorkspaceView.vue'),
+        meta: { title: '订单调度', roles: ['OPERATOR'], layout: 'ops' },
+      },
+      {
+        path: 'missions/:missionId?',
+        name: 'ops-missions',
+        component: () => import('@/modules/delivery/views/fidelity/WorkspaceView.vue'),
+        meta: { title: '任务监控', roles: ['OPERATOR'], layout: 'ops' },
+      },
+      {
+        path: 'exceptions',
+        name: 'ops-exceptions',
+        component: () => import('@/modules/delivery/views/fidelity/WorkspaceView.vue'),
+        meta: { title: '异常处理', roles: ['OPERATOR'], layout: 'ops' },
+      },
+    ],
+  },
+  {
+    path: '/403',
+    name: 'forbidden',
+    component: () => import('@/modules/delivery/views/system/StateView.vue'),
+    meta: { title: '权限不足', public: true },
+    props: { code: '403', title: '权限不足', message: '当前账号没有访问此工作区的权限。' },
+  },
+]

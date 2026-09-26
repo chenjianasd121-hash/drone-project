@@ -1,0 +1,216 @@
+[
+  {
+    "file": "brand-logo.svg",
+    "source": "成品/用户/普通用户登录页面/assets/brand-logo.svg",
+    "reusedUnchanged": true,
+    "sha256": "4f5ec5a4b6f2ef7010e786ec13ec573e6b907c418b55a68302a1180f557b1b84"
+  },
+  {
+    "file": "brand-logo.png",
+    "source": "成品/用户/普通用户登录页面/assets/brand-logo.png",
+    "reusedUnchanged": true,
+    "sha256": "2f81ba2538e33cf84291d36e34d78f1595161490b19a3860c606aff95bf07da6"
+  },
+  {
+    "file": "brand-mark.svg",
+    "source": "成品/用户/普通用户登录页面/assets/brand-mark.svg",
+    "reusedUnchanged": true,
+    "sha256": "1fdc9c3f71a2db2b573010d37d0a62b524ca949b382cd5f66ceb4cc8ae3d7336"
+  },
+  {
+    "file": "brand-mark.png",
+    "source": "成品/用户/普通用户登录页面/assets/brand-mark.png",
+    "reusedUnchanged": true,
+    "sha256": "f3b0f16f17dd578a7fd37ba618ed892af80f8a1a0cc905a912f5c6ed412069f0"
+  },
+  {
+    "file": "fonts/NotoSansSC-VF.ttf",
+    "source": "成品/用户/普通用户登录页面/assets/fonts/NotoSansSC-VF.ttf",
+    "reusedUnchanged": true,
+    "sha256": "763146584cf0710223441356b4395e279021b0806c196614377a7a0174ae074a"
+  },
+  {
+    "file": "fonts/OFL.txt",
+    "source": "成品/用户/普通用户登录页面/assets/fonts/OFL.txt",
+    "reusedUnchanged": true,
+    "sha256": "760eb2367844e6c3f700cc04ebf39ceb9a1a9678d8dd4633cb72184d1926ef19"
+  },
+  {
+    "id": "person-orange",
+    "label": "个人资料（橙色实心）",
+    "svg": "person-orange.svg",
+    "png": "person-orange.png",
+    "svgSize": [32, 32],
+    "pngSize": [256, 256],
+    "transparent": true,
+    "source": "按本次个人中心参考图的轮廓、颜色及线宽重绘；无嵌入位图"
+  },
+  {
+    "id": "person-outline",
+    "label": "个人资料（橙色轮廓）",
+    "svg": "person-outline.svg",
+    "png": "person-outline.png",
+    "svgSize": [32, 32],
+    "pngSize": [256, 256],
+    "transparent": true,
+    "source": "按本次个人中心参考图的轮廓、颜色及线宽重绘；无嵌入位图"
+  },
+  {
+    "id": "person-blue",
+    "label": "普通用户",
+    "svg": "person-blue.svg",
+    "png": "person-blue.png",
+    "svgSize": [32, 32],
+    "pngSize": [256, 256],
+    "transparent": true,
+    "source": "按本次个人中心参考图的轮廓、颜色及线宽重绘；无嵌入位图"
+  },
+  {
+    "id": "pin-outline",
+    "label": "常用收货节点（灰色轮廓）",
+    "svg": "pin-outline.svg",
+    "png": "pin-outline.png",
+    "svgSize": [32, 32],
+    "pngSize": [256, 256],
+    "transparent": true,
+    "source": "按本次个人中心参考图的轮廓、颜色及线宽重绘；无嵌入位图"
+  },
+  {
+    "id": "pin-orange",
+    "label": "常用收货节点（橙色实心）",
+    "svg": "pin-orange.svg",
+    "png": "pin-orange.png",
+    "svgSize": [32, 32],
+    "pngSize": [256, 256],
+    "transparent": true,
+    "source": "按本次个人中心参考图的轮廓、颜色及线宽重绘；无嵌入位图"
+  },
+  {
+    "id": "bell-outline",
+    "label": "消息通知（灰色轮廓）",
+    "svg": "bell-outline.svg",
+    "png": "bell-outline.png",
+    "svgSize": [32, 32],
+    "pngSize": [256, 256],
+    "transparent": true,
+    "source": "按本次个人中心参考图的轮廓、颜色及线宽重绘；无嵌入位图"
+  },
+  {
+    "id": "bell-orange",
+    "label": "消息通知（橙色实心）",
+    "svg": "bell-orange.svg",
+    "png": "bell-orange.png",
+    "svgSize": [32, 32],
+    "pngSize": [256, 256],
+    "transparent": true,
+    "source": "按本次个人中心参考图的轮廓、颜色及线宽重绘；无嵌入位图"
+  },
+  {
+    "id": "shield-outline",
+    "label": "账号安全（灰色轮廓）",
+    "svg": "shield-outline.svg",
+    "png": "shield-outline.png",
+    "svgSize": [32, 32],
+    "pngSize": [256, 256],
+    "transparent": true,
+    "source": "按本次个人中心参考图的轮廓、颜色及线宽重绘；无嵌入位图"
+  },
+  {
+    "id": "shield-orange",
+    "label": "账号安全（橙色盾牌）",
+    "svg": "shield-orange.svg",
+    "png": "shield-orange.png",
+    "svgSize": [32, 32],
+    "pngSize": [256, 256],
+    "transparent": true,
+    "source": "按本次个人中心参考图的轮廓、颜色及线宽重绘；无嵌入位图"
+  },
+  {
+    "id": "verified",
+    "label": "已绑定、已验证",
+    "svg": "verified.svg",
+    "png": "verified.png",
+    "svgSize": [32, 32],
+    "pngSize": [256, 256],
+    "transparent": true,
+    "source": "按本次个人中心参考图的轮廓、颜色及线宽重绘；无嵌入位图"
+  },
+  {
+    "id": "star-orange",
+    "label": "常用节点星标",
+    "svg": "star-orange.svg",
+    "png": "star-orange.png",
+    "svgSize": [32, 32],
+    "pngSize": [256, 256],
+    "transparent": true,
+    "source": "按本次个人中心参考图的轮廓、颜色及线宽重绘；无嵌入位图"
+  },
+  {
+    "id": "node-selected",
+    "label": "已选收货节点",
+    "svg": "node-selected.svg",
+    "png": "node-selected.png",
+    "svgSize": [32, 32],
+    "pngSize": [256, 256],
+    "transparent": true,
+    "source": "按本次个人中心参考图的轮廓、颜色及线宽重绘；无嵌入位图"
+  },
+  {
+    "id": "desktop",
+    "label": "电脑登录",
+    "svg": "desktop.svg",
+    "png": "desktop.png",
+    "svgSize": [32, 32],
+    "pngSize": [256, 256],
+    "transparent": true,
+    "source": "按本次个人中心参考图的轮廓、颜色及线宽重绘；无嵌入位图"
+  },
+  {
+    "id": "mobile",
+    "label": "手机登录",
+    "svg": "mobile.svg",
+    "png": "mobile.png",
+    "svgSize": [32, 32],
+    "pngSize": [256, 256],
+    "transparent": true,
+    "source": "按本次个人中心参考图的轮廓、颜色及线宽重绘；无嵌入位图"
+  },
+  {
+    "id": "logout",
+    "label": "退出登录",
+    "svg": "logout.svg",
+    "png": "logout.png",
+    "svgSize": [32, 32],
+    "pngSize": [256, 256],
+    "transparent": true,
+    "source": "按本次个人中心参考图的轮廓、颜色及线宽重绘；无嵌入位图"
+  },
+  {
+    "id": "chevron-down",
+    "label": "向下箭头",
+    "svg": "chevron-down.svg",
+    "png": "chevron-down.png",
+    "svgSize": [32, 32],
+    "pngSize": [256, 256],
+    "transparent": true,
+    "source": "按本次个人中心参考图的轮廓、颜色及线宽重绘；无嵌入位图"
+  },
+  {
+    "id": "chevron-right",
+    "label": "向右箭头",
+    "svg": "chevron-right.svg",
+    "png": "chevron-right.png",
+    "svgSize": [32, 32],
+    "pngSize": [256, 256],
+    "transparent": true,
+    "source": "按本次个人中心参考图的轮廓、颜色及线宽重绘；无嵌入位图"
+  },
+  {
+    "id": "avatar-user",
+    "file": "avatar-user.png",
+    "size": [133, 133],
+    "transparent": true,
+    "source": "export/用户/云翼乡递_个人中心_导航统一.png：原始头像区域，133 × 133；圆外透明",
+    "note": "没有独立高清头像。图片工具两次未返回图像或保存路径，未接入 API 替代。保留原始像素，仅作圆形透明蒙版，不放大，不宣称高清重建。页面侧栏显示 132 × 132，顶部 62 × 62。"
+  }
+]

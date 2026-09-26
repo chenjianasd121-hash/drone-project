@@ -1,0 +1,1454 @@
+{
+  "home-send-login": {
+    "id": "home-send-login",
+    "source": "首页/未登录弹窗/index.html",
+    "path": "/?dialog=send-login",
+    "role": "PUBLIC",
+    "form": {
+      "order-number": ""
+    },
+    "fields": [
+      {
+        "key": "order-number",
+        "mode": "text",
+        "label": "订单号或运单号",
+        "disabled": false,
+        "readonly": false,
+        "initial": ""
+      }
+    ],
+    "groups": []
+  },
+  "home-order-login": {
+    "id": "home-order-login",
+    "source": "首页/查看配送订单登录弹窗/index.html",
+    "path": "/?dialog=order-login",
+    "role": "PUBLIC",
+    "form": {
+      "order-number": ""
+    },
+    "fields": [
+      {
+        "key": "order-number",
+        "mode": "text",
+        "label": "订单号或运单号",
+        "disabled": false,
+        "readonly": false,
+        "initial": ""
+      }
+    ],
+    "groups": []
+  },
+  "user-notifications": {
+    "id": "user-notifications",
+    "source": "用户/个人中心_消息通知/index.html",
+    "path": "/user/profile?section=notifications",
+    "role": "USER",
+    "form": {},
+    "fields": [],
+    "groups": [
+      {
+        "key": "g0",
+        "className": "unread-list",
+        "records": [
+          {
+            "key": "g0-0",
+            "variant": 0,
+            "texts": [
+              "无人机已起飞，正在前往收货节点",
+              "配送中",
+              "您的订单CYXD202609030001已开始配送，当前正由UAV-01前往NODE-001宿舍区智能收货垫。",
+              "订单CYXD202609030001",
+              "刚刚",
+              "查看配送进度"
+            ],
+            "className": "unread-message",
+            "search": "无人机已起飞，正在前往收货节点配送中您的订单CYXD202609030001已开始配送，当前正由UAV-01前往NODE-001宿舍区智能收货垫。订单CYXD202609030001 刚刚查看配送进度"
+          },
+          {
+            "key": "g0-1",
+            "variant": 1,
+            "texts": [
+              "您的配送订单已确认",
+              "已确认",
+              "调度运营人员已确认订单CYXD202609030008，并正在为您分配可用无人机。",
+              "订单CYXD202609030008",
+              "5分钟前",
+              "查看订单"
+            ],
+            "className": "unread-message",
+            "search": "您的配送订单已确认已确认调度运营人员已确认订单CYXD202609030008，并正在为您分配可用无人机。订单CYXD202609030008 5分钟前查看订单"
+          },
+          {
+            "key": "g0-2",
+            "variant": 2,
+            "texts": [
+              "学校配送服务站今日正常运行",
+              "服务公告",
+              "今日08:00—18:00可正常接收配送订单，请选择已启用的固定收货节点。",
+              "今天 08:00",
+              "查看服务站点"
+            ],
+            "className": "unread-message announcement",
+            "search": "学校配送服务站今日正常运行服务公告今日08:00—18:00可正常接收配送订单，请选择已启用的固定收货节点。 今天 08:00查看服务站点"
+          }
+        ]
+      },
+      {
+        "key": "g1",
+        "className": "earlier-list",
+        "records": [
+          {
+            "key": "g1-0",
+            "variant": 0,
+            "texts": [
+              "订单已完成配送",
+              "已完成",
+              "订单CYXD202609020008已完成投件，无人机已安全返航。",
+              "昨天 16:28",
+              "查看详情"
+            ],
+            "className": "earlier-message",
+            "search": "订单已完成配送已完成订单CYXD202609020008已完成投件，无人机已安全返航。昨天 16:28查看详情"
+          },
+          {
+            "key": "g1-1",
+            "variant": 1,
+            "texts": [
+              "包裹已送达指定收货节点",
+              "您的包裹已于2026-09-02 15:46投放至NODE-002教学楼智能收货点。",
+              "昨天 15:46",
+              "查看详情"
+            ],
+            "className": "earlier-message",
+            "search": "包裹已送达指定收货节点您的包裹已于2026-09-02 15:46投放至NODE-002教学楼智能收货点。昨天 15:46查看详情"
+          },
+          {
+            "key": "g1-2",
+            "variant": 2,
+            "texts": [
+              "订单取消申请已通过",
+              "已取消",
+              "订单CYXD202609020003尚未创建Mission，取消申请已完成处理。",
+              "昨天 10:18",
+              "查看详情"
+            ],
+            "className": "earlier-message",
+            "search": "订单取消申请已通过已取消订单CYXD202609020003尚未创建Mission，取消申请已完成处理。昨天 10:18查看详情"
+          },
+          {
+            "key": "g1-3",
+            "variant": 3,
+            "texts": [
+              "配送时间可能延迟",
+              "配送提醒",
+              "受临时天气影响，订单CYXD202609010012预计延迟约15分钟，请耐心等待。",
+              "2026-09-01 14:20",
+              "查看详情"
+            ],
+            "className": "earlier-message",
+            "search": "配送时间可能延迟配送提醒受临时天气影响，订单CYXD202609010012预计延迟约15分钟，请耐心等待。2026-09-01 14:20查看详情"
+          }
+        ]
+      }
+    ]
+  },
+  "user-success": {
+    "id": "user-success",
+    "source": "用户/交成功页_导航统一/交成功页_导航统一.html",
+    "path": "/user/orders/CYXD20260902008/success",
+    "role": "USER",
+    "form": {},
+    "fields": [],
+    "groups": []
+  },
+  "about": {
+    "id": "about",
+    "source": "用户/关于我们页/index.html",
+    "path": "/about",
+    "role": "PUBLIC",
+    "form": {},
+    "fields": [],
+    "groups": []
+  },
+  "user-error": {
+    "id": "user-error",
+    "source": "用户/校验错误页/index.html",
+    "path": "/user/send?state=error",
+    "role": "USER",
+    "form": {
+      "recipient": "",
+      "phone": "",
+      "parcel": "",
+      "quantity": "1",
+      "weight": "3.8",
+      "notes": "",
+      "agreement": false
+    },
+    "fields": [
+      {
+        "key": "recipient",
+        "mode": "text",
+        "label": "请输入收件人姓名",
+        "disabled": false,
+        "readonly": false,
+        "initial": ""
+      },
+      {
+        "key": "phone",
+        "mode": "tel",
+        "label": "请输入联系电话",
+        "disabled": false,
+        "readonly": false,
+        "initial": ""
+      },
+      {
+        "key": "parcel",
+        "mode": "text",
+        "label": "请输入包裹名称或类型",
+        "disabled": false,
+        "readonly": false,
+        "initial": ""
+      },
+      {
+        "key": "quantity",
+        "mode": "text",
+        "label": "数量",
+        "disabled": false,
+        "readonly": true,
+        "initial": "1"
+      },
+      {
+        "key": "weight",
+        "mode": "text",
+        "label": "kg",
+        "disabled": false,
+        "readonly": false,
+        "initial": "3.8"
+      },
+      {
+        "key": "notes",
+        "mode": "textarea",
+        "label": "选填，如有特殊说明请填写",
+        "disabled": false,
+        "readonly": false,
+        "initial": ""
+      },
+      {
+        "key": "agreement",
+        "mode": "checkbox",
+        "label": "我已阅读并同意 《安全配送服务协议》，保证所寄物品符合安全寄递要求。",
+        "disabled": false,
+        "readonly": false,
+        "initial": false
+      }
+    ],
+    "groups": []
+  },
+  "user-profile": {
+    "id": "user-profile",
+    "source": "用户/用户个人中心/index.html",
+    "path": "/user/profile",
+    "role": "USER",
+    "form": {
+      "nickname": "张同学",
+      "phone-number": "138****6688",
+      "default-node": "NODE-001 宿舍区智能收货垫"
+    },
+    "fields": [
+      {
+        "key": "nickname",
+        "mode": "text",
+        "label": "姓名 / 称呼",
+        "disabled": false,
+        "readonly": false,
+        "initial": "张同学"
+      },
+      {
+        "key": "phone-number",
+        "mode": "text",
+        "label": "已绑定",
+        "disabled": false,
+        "readonly": true,
+        "initial": "138****6688"
+      },
+      {
+        "key": "default-node",
+        "mode": "select",
+        "label": "NODE-001 宿舍区智能收货垫",
+        "disabled": false,
+        "readonly": false,
+        "initial": "NODE-001 宿舍区智能收货垫"
+      }
+    ],
+    "groups": []
+  },
+  "user-stations": {
+    "id": "user-stations",
+    "source": "用户/用户服务站点页/index.html",
+    "path": "/user/stations",
+    "role": "USER",
+    "form": {
+      "station-search": ""
+    },
+    "fields": [
+      {
+        "key": "station-search",
+        "mode": "search",
+        "label": "搜索站点名称",
+        "disabled": false,
+        "readonly": false,
+        "initial": ""
+      }
+    ],
+    "groups": [
+      {
+        "key": "g0",
+        "className": "station-details",
+        "records": [
+          {
+            "key": "NODE-001",
+            "variant": 0,
+            "texts": [
+              "学校配送服务站",
+              "已启用",
+              "服务描述",
+              "轻小件无人机配送起点",
+              "可服务的收货节点 ",
+              "（3）",
+              "NODE-001",
+              "宿舍区智能收货垫",
+              "已启用",
+              "NODE-002",
+              "图书馆智能收货垫",
+              "已启用",
+              "NODE-003",
+              "教职工之家收货垫",
+              "已启用"
+            ],
+            "className": "station-card",
+            "search": "学校配送服务站已启用服务描述轻小件无人机配送起点 可服务的收货节点 （3） NODE-001宿舍区智能收货垫已启用 NODE-002图书馆智能收货垫已启用 NODE-003教职工之家收货垫已启用"
+          },
+          {
+            "key": "NODE-001",
+            "variant": 1,
+            "texts": [
+              "NODE-001",
+              " 宿舍区智能收货垫",
+              "已启用",
+              "标识类型",
+              "AprilTag",
+              "受控投放区域",
+              "覆盖范围",
+              "半径约 3 米",
+              "可投放尺寸",
+              "60cm × 60cm × 40cm",
+              "宿舍区广场西侧小花园内"
+            ],
+            "className": "node-card",
+            "search": "NODE-001 宿舍区智能收货垫已启用 标识类型AprilTag受控投放区域 覆盖范围半径约 3 米可投放尺寸60cm × 60cm × 40cm 宿舍区广场西侧小花园内"
+          }
+        ]
+      }
+    ]
+  },
+  "user-node": {
+    "id": "user-node",
+    "source": "用户/用户节点详情抽屉/用户节点详情抽屉.html",
+    "path": "/user/stations?node=NODE-001",
+    "role": "USER",
+    "form": {
+      "field-0": "",
+      "status": "已启用"
+    },
+    "fields": [
+      {
+        "key": "field-0",
+        "mode": "search",
+        "label": "搜索站点名称",
+        "disabled": false,
+        "readonly": false,
+        "initial": ""
+      },
+      {
+        "key": "status",
+        "mode": "select",
+        "label": "状态筛选",
+        "disabled": false,
+        "readonly": false,
+        "initial": "已启用"
+      }
+    ],
+    "groups": []
+  },
+  "user-detail": {
+    "id": "user-detail",
+    "source": "用户/用户订单详情实时追踪抽屉/用户订单详情实时追踪抽屉.html",
+    "path": "/user/orders?order=CYXD20260902001",
+    "role": "USER",
+    "form": {},
+    "fields": [],
+    "groups": [
+      {
+        "key": "g0",
+        "className": "tbody",
+        "records": [
+          {
+            "key": "g0-0",
+            "variant": 0,
+            "texts": [
+              "2026-09-02 09:15:22",
+              "订单创建",
+              "用户提交配送订单，等待运营确认。",
+              "成功",
+              "ORDER_CREATED"
+            ],
+            "className": "",
+            "search": "2026-09-02 09:15:22订单创建用户提交配送订单，等待运营确认。成功ORDER_CREATED"
+          },
+          {
+            "key": "g0-1",
+            "variant": 1,
+            "texts": [
+              "2026-09-02 09:17:45",
+              "运营确认",
+              "运营人员核对订单信息并确认受理。",
+              "成功",
+              "ORDER_CONFIRMED"
+            ],
+            "className": "",
+            "search": "2026-09-02 09:17:45运营确认运营人员核对订单信息并确认受理。成功ORDER_CONFIRMED"
+          },
+          {
+            "key": "g0-2",
+            "variant": 2,
+            "texts": [
+              "2026-09-02 09:18:05",
+              "任务下发",
+              "任务已分配，无人机与航线已准备就绪。",
+              "成功",
+              "MISSION_CREATED"
+            ],
+            "className": "",
+            "search": "2026-09-02 09:18:05任务下发任务已分配，无人机与航线已准备就绪。成功MISSION_CREATED"
+          },
+          {
+            "key": "g0-3",
+            "variant": 3,
+            "texts": [
+              "2026-09-02 09:19:03",
+              "无人机起飞",
+              "无人机从学校配送服务站起飞，开始执行任务。",
+              "成功",
+              "TAKEOFF"
+            ],
+            "className": "",
+            "search": "2026-09-02 09:19:03无人机起飞无人机从学校配送服务站起飞，开始执行任务。成功TAKEOFF"
+          },
+          {
+            "key": "g0-4",
+            "variant": 4,
+            "texts": [
+              "2026-09-02 10:28:36",
+              "实时位置更新",
+              "无人机正在飞往收货节点，飞行状态正常。",
+              "正常",
+              "TRACKING_UPDATE"
+            ],
+            "className": "",
+            "search": "2026-09-02 10:28:36实时位置更新无人机正在飞往收货节点，飞行状态正常。正常TRACKING_UPDATE"
+          },
+          {
+            "key": "g0-5",
+            "variant": 5,
+            "texts": [
+              "待发生",
+              "投件完成",
+              "无人机完成投件，包裹已投放至智能收货垫。",
+              "待发生",
+              "DELIVERED"
+            ],
+            "className": "pending",
+            "search": "待发生投件完成无人机完成投件，包裹已投放至智能收货垫。待发生DELIVERED"
+          },
+          {
+            "key": "g0-6",
+            "variant": 6,
+            "texts": ["待发生", "返航完成", "无人机安全返航并降落，任务完成。", "待发生", "COMPLETED"],
+            "className": "pending",
+            "search": "待发生返航完成无人机安全返航并降落，任务完成。待发生COMPLETED"
+          }
+        ]
+      }
+    ]
+  },
+  "user-orders": {
+    "id": "user-orders",
+    "source": "用户/登录用户配送追踪/index.html",
+    "path": "/user/orders",
+    "role": "USER",
+    "form": {
+      "field-0": "",
+      "field-1": "",
+      "field-2": ""
+    },
+    "fields": [
+      {
+        "key": "field-0",
+        "mode": "text",
+        "label": "搜索订单号或收货节点",
+        "disabled": false,
+        "readonly": false,
+        "initial": ""
+      },
+      {
+        "key": "field-1",
+        "mode": "text",
+        "label": "开始日期",
+        "disabled": false,
+        "readonly": false,
+        "initial": ""
+      },
+      {
+        "key": "field-2",
+        "mode": "text",
+        "label": "结束日期",
+        "disabled": false,
+        "readonly": false,
+        "initial": ""
+      }
+    ],
+    "groups": [
+      {
+        "key": "g0",
+        "className": "orders",
+        "records": [
+          {
+            "key": "CYXD20260902001",
+            "variant": 0,
+            "texts": [
+              "订单号",
+              "CYXD20260902001",
+              "创建时间： ",
+              "2026-09-02 09:15:22",
+              "配送路线",
+              "学校配送服务站 ",
+              "→",
+              " NODE-001 宿舍区智能收货垫",
+              "包裹名称： 书籍资料",
+              "重量： 1.20 kg",
+              "当前阶段",
+              "正在前往收货节点",
+              "最后更新时间： ",
+              "10:28:36",
+              "订单创建",
+              "运营确认",
+              "无人机起飞",
+              "前往节点",
+              "视觉对准",
+              "投件",
+              "返航完成",
+              "配送中",
+              "查看配送详情"
+            ],
+            "className": "order-card delivery",
+            "search": "订单号CYXD20260902001创建时间： 2026-09-02 09:15:22 配送路线学校配送服务站 → NODE-001 宿舍区智能收货垫包裹名称： 书籍资料重量： 1.20 kg 当前阶段正在前往收货节点最后更新时间： 10:28:36 订单创建运营确认无人机起飞前往节点视觉对准投件返航完成 配送中查看配送详情"
+          },
+          {
+            "key": "CYXD20260831012",
+            "variant": 1,
+            "texts": [
+              "订单号",
+              "CYXD20260831012",
+              "创建时间： ",
+              "2026-08-31 14:03:45",
+              "配送路线",
+              "学校配送服务站 ",
+              "→",
+              " NODE-002 图书馆智能收货柜",
+              "包裹名称： 电子设备配件",
+              "重量： 0.80 kg",
+              "当前阶段",
+              "已安全投件",
+              "最后更新时间： ",
+              "2026-08-31 17:42:18",
+              "订单创建",
+              "运营确认",
+              "无人机起飞",
+              "前往节点",
+              "视觉对准",
+              "投件",
+              "返航完成",
+              "已完成",
+              "查看配送详情"
+            ],
+            "className": "order-card complete",
+            "search": "订单号CYXD20260831012创建时间： 2026-08-31 14:03:45 配送路线学校配送服务站 → NODE-002 图书馆智能收货柜包裹名称： 电子设备配件重量： 0.80 kg 当前阶段已安全投件最后更新时间： 2026-08-31 17:42:18 订单创建运营确认无人机起飞前往节点视觉对准投件返航完成 已完成查看配送详情"
+          },
+          {
+            "key": "CYXD20260902002",
+            "variant": 2,
+            "texts": [
+              "订单号",
+              "CYXD20260902002",
+              "创建时间： ",
+              "2026-09-02 11:02:07",
+              "配送路线",
+              "学校配送服务站 ",
+              "→",
+              " NODE-003 西区驿站智能柜",
+              "包裹名称： 日用品",
+              "重量： 0.60 kg",
+              "当前阶段",
+              "待运营确认",
+              "最后更新时间： ",
+              "2026-09-02 11:02:07",
+              "订单创建",
+              "运营确认",
+              "无人机起飞",
+              "前往节点",
+              "视觉对准",
+              "投件",
+              "返航完成",
+              "待确认",
+              "查看配送详情"
+            ],
+            "className": "order-card pending",
+            "search": "订单号CYXD20260902002创建时间： 2026-09-02 11:02:07 配送路线学校配送服务站 → NODE-003 西区驿站智能柜包裹名称： 日用品重量： 0.60 kg 当前阶段待运营确认最后更新时间： 2026-09-02 11:02:07 订单创建运营确认无人机起飞前往节点视觉对准投件返航完成 待确认查看配送详情"
+          },
+          {
+            "key": "CYXD20260833008",
+            "variant": 3,
+            "texts": [
+              "订单号",
+              "CYXD20260833008",
+              "创建时间： ",
+              "2026-08-30 16:20:33",
+              "配送路线",
+              "学校配送服务站 ",
+              "→",
+              " NODE-004 山顶村智能收货墩",
+              "包裹名称： 农产品",
+              "重量： 2.30 kg",
+              "当前阶段",
+              "配送异常",
+              "最后更新时间： ",
+              "2026-08-31 09:18:05",
+              "因天气原因（雷雨），无人机临时返航，待重新调度。",
+              "订单创建",
+              "运营确认",
+              "无人机起飞",
+              "前往节点",
+              "视觉对准",
+              "投件",
+              "返航完成",
+              "异常 / 已取消",
+              "查看配送详情"
+            ],
+            "className": "order-card exception",
+            "search": "订单号CYXD20260833008创建时间： 2026-08-30 16:20:33 配送路线学校配送服务站 → NODE-004 山顶村智能收货墩包裹名称： 农产品重量： 2.30 kg 当前阶段配送异常最后更新时间： 2026-08-31 09:18:05 因天气原因（雷雨），无人机临时返航，待重新调度。 订单创建运营确认无人机起飞前往节点视觉对准投件返航完成 异常 / 已取消查看配送详情"
+          }
+        ]
+      }
+    ]
+  },
+  "user-logout": {
+    "id": "user-logout",
+    "source": "用户/退出登录确认弹窗/退出登录确认弹窗.html",
+    "path": "/user/orders?dialog=logout",
+    "role": "USER",
+    "form": {
+      "field-0": "",
+      "field-1": "",
+      "field-2": ""
+    },
+    "fields": [
+      {
+        "key": "field-0",
+        "mode": "text",
+        "label": "搜索订单号或收货节点",
+        "disabled": false,
+        "readonly": false,
+        "initial": ""
+      },
+      {
+        "key": "field-1",
+        "mode": "text",
+        "label": "开始日期",
+        "disabled": false,
+        "readonly": false,
+        "initial": ""
+      },
+      {
+        "key": "field-2",
+        "mode": "text",
+        "label": "结束日期",
+        "disabled": false,
+        "readonly": false,
+        "initial": ""
+      }
+    ],
+    "groups": [
+      {
+        "key": "g0",
+        "className": "orders",
+        "records": [
+          {
+            "key": "CYXD20260902001",
+            "variant": 0,
+            "texts": [
+              "订单号",
+              "CYXD20260902001",
+              "创建时间： ",
+              "2026-09-02 09:15:22",
+              "配送路线",
+              "学校配送服务站 ",
+              "→",
+              " NODE-001 宿舍区智能收货垫",
+              "包裹名称： 书籍资料",
+              "重量： 1.20 kg",
+              "当前阶段",
+              "正在前往收货节点",
+              "最后更新时间： ",
+              "10:28:36",
+              "订单创建",
+              "运营确认",
+              "无人机起飞",
+              "前往节点",
+              "视觉对准",
+              "投件",
+              "返航完成",
+              "配送中",
+              "查看配送详情"
+            ],
+            "className": "order-card delivery",
+            "search": "订单号CYXD20260902001创建时间： 2026-09-02 09:15:22 配送路线学校配送服务站 → NODE-001 宿舍区智能收货垫包裹名称： 书籍资料重量： 1.20 kg 当前阶段正在前往收货节点最后更新时间： 10:28:36 订单创建运营确认无人机起飞前往节点视觉对准投件返航完成 配送中查看配送详情"
+          },
+          {
+            "key": "CYXD20260831012",
+            "variant": 1,
+            "texts": [
+              "订单号",
+              "CYXD20260831012",
+              "创建时间： ",
+              "2026-08-31 14:03:45",
+              "配送路线",
+              "学校配送服务站 ",
+              "→",
+              " NODE-002 图书馆智能收货柜",
+              "包裹名称： 电子设备配件",
+              "重量： 0.80 kg",
+              "当前阶段",
+              "已安全投件",
+              "最后更新时间： ",
+              "2026-08-31 17:42:18",
+              "订单创建",
+              "运营确认",
+              "无人机起飞",
+              "前往节点",
+              "视觉对准",
+              "投件",
+              "返航完成",
+              "已完成",
+              "查看配送详情"
+            ],
+            "className": "order-card complete",
+            "search": "订单号CYXD20260831012创建时间： 2026-08-31 14:03:45 配送路线学校配送服务站 → NODE-002 图书馆智能收货柜包裹名称： 电子设备配件重量： 0.80 kg 当前阶段已安全投件最后更新时间： 2026-08-31 17:42:18 订单创建运营确认无人机起飞前往节点视觉对准投件返航完成 已完成查看配送详情"
+          },
+          {
+            "key": "CYXD20260902002",
+            "variant": 2,
+            "texts": [
+              "订单号",
+              "CYXD20260902002",
+              "创建时间： ",
+              "2026-09-02 11:02:07",
+              "配送路线",
+              "学校配送服务站 ",
+              "→",
+              " NODE-003 西区驿站智能柜",
+              "包裹名称： 日用品",
+              "重量： 0.60 kg",
+              "当前阶段",
+              "待运营确认",
+              "最后更新时间： ",
+              "2026-09-02 11:02:07",
+              "订单创建",
+              "运营确认",
+              "无人机起飞",
+              "前往节点",
+              "视觉对准",
+              "投件",
+              "返航完成",
+              "待确认",
+              "查看配送详情"
+            ],
+            "className": "order-card pending",
+            "search": "订单号CYXD20260902002创建时间： 2026-09-02 11:02:07 配送路线学校配送服务站 → NODE-003 西区驿站智能柜包裹名称： 日用品重量： 0.60 kg 当前阶段待运营确认最后更新时间： 2026-09-02 11:02:07 订单创建运营确认无人机起飞前往节点视觉对准投件返航完成 待确认查看配送详情"
+          },
+          {
+            "key": "CYXD20260833008",
+            "variant": 3,
+            "texts": [
+              "订单号",
+              "CYXD20260833008",
+              "创建时间： ",
+              "2026-08-30 16:20:33",
+              "配送路线",
+              "学校配送服务站 ",
+              "→",
+              " NODE-004 山顶村智能收货墩",
+              "包裹名称： 农产品",
+              "重量： 2.30 kg",
+              "当前阶段",
+              "配送异常",
+              "最后更新时间： ",
+              "2026-08-31 09:18:05",
+              "因天气原因（雷雨），无人机临时返航，待重新调度。",
+              "订单创建",
+              "运营确认",
+              "无人机起飞",
+              "前往节点",
+              "视觉对准",
+              "投件",
+              "返航完成",
+              "异常 / 已取消",
+              "查看配送详情"
+            ],
+            "className": "order-card exception",
+            "search": "订单号CYXD20260833008创建时间： 2026-08-30 16:20:33 配送路线学校配送服务站 → NODE-004 山顶村智能收货墩包裹名称： 农产品重量： 2.30 kg 当前阶段配送异常最后更新时间： 2026-08-31 09:18:05 因天气原因（雷雨），无人机临时返航，待重新调度。 订单创建运营确认无人机起飞前往节点视觉对准投件返航完成 异常 / 已取消查看配送详情"
+          }
+        ]
+      }
+    ]
+  },
+  "ops-mission-full": {
+    "id": "ops-mission-full",
+    "source": "运营/Mission实时监控完整页/index.html",
+    "path": "/ops/missions?variant=full",
+    "role": "OPERATOR",
+    "form": {},
+    "fields": [],
+    "groups": []
+  },
+  "ops-mission": {
+    "id": "ops-mission",
+    "source": "运营/任务监控_导航统一/index.html",
+    "path": "/ops/missions",
+    "role": "OPERATOR",
+    "form": {
+      "stop-reason": ""
+    },
+    "fields": [
+      {
+        "key": "stop-reason",
+        "mode": "textarea",
+        "label": "请输入中止原因（不少于5个字）",
+        "disabled": false,
+        "readonly": false,
+        "initial": ""
+      }
+    ],
+    "groups": []
+  },
+  "ops-exception-confirm": {
+    "id": "ops-exception-confirm",
+    "source": "运营/异常处置中心_完整版/index.html",
+    "path": "/ops/exceptions?dialog=handle",
+    "role": "OPERATOR",
+    "form": {
+      "disposal-description": "",
+      "operator": "李运营",
+      "record-confirm": false,
+      "termination-description": "",
+      "termination-confirm": false
+    },
+    "fields": [
+      {
+        "key": "disposal-description",
+        "mode": "textarea",
+        "label": "请填写判断依据、已采取的措施和后续观察要求……",
+        "disabled": false,
+        "readonly": false,
+        "initial": ""
+      },
+      {
+        "key": "operator",
+        "mode": "text",
+        "label": "处置人",
+        "disabled": false,
+        "readonly": true,
+        "initial": "李运营"
+      },
+      {
+        "key": "record-confirm",
+        "mode": "checkbox",
+        "label": "我已核对异常详情，并了解本次处置可能产生的影响。",
+        "disabled": false,
+        "readonly": false,
+        "initial": false
+      },
+      {
+        "key": "termination-description",
+        "mode": "textarea",
+        "label": "中止依据",
+        "disabled": false,
+        "readonly": false,
+        "initial": ""
+      },
+      {
+        "key": "termination-confirm",
+        "mode": "checkbox",
+        "label": "我已确认当前 Mission 状态及中止影响。",
+        "disabled": false,
+        "readonly": false,
+        "initial": false
+      }
+    ],
+    "groups": [
+      {
+        "key": "g0",
+        "className": "exception-items",
+        "records": [
+          {
+            "key": "g0-0",
+            "variant": 0,
+            "texts": ["UAV-01 电量偏低", "当前电量 28%，Mission 正在配送中", "10:24:18", "待处理"],
+            "className": "exception-item selected",
+            "search": "UAV-01 电量偏低当前电量 28%，Mission 正在配送中10:24:18待处理"
+          },
+          {
+            "key": "g0-1",
+            "variant": 1,
+            "texts": ["NODE-001 视觉识别超时", "连续 15 秒未识别目标 AprilTag", "10:18:42", "待处理"],
+            "className": "exception-item",
+            "search": "NODE-001 视觉识别超时连续 15 秒未识别目标 AprilTag10:18:42待处理"
+          },
+          {
+            "key": "g0-2",
+            "variant": 2,
+            "texts": ["AGENT-01 心跳超时", "最近一次心跳已超过安全阈值", "10:10:06", "处理中"],
+            "className": "exception-item",
+            "search": "AGENT-01 心跳超时最近一次心跳已超过安全阈值10:10:06处理中"
+          },
+          {
+            "key": "g0-3",
+            "variant": 3,
+            "texts": ["机载画面传输延迟", "当前视频延迟 1350ms", "09:56:31", "待处理"],
+            "className": "exception-item",
+            "search": "机载画面传输延迟当前视频延迟 1350ms09:56:31待处理"
+          },
+          {
+            "key": "g0-4",
+            "variant": 4,
+            "texts": ["UAV-01 摄像头连接恢复", "视频数据流已经恢复正常", "09:42:20", "已关闭"],
+            "className": "exception-item",
+            "search": "UAV-01 摄像头连接恢复视频数据流已经恢复正常09:42:20已关闭"
+          }
+        ]
+      }
+    ]
+  },
+  "ops-exceptions": {
+    "id": "ops-exceptions",
+    "source": "运营/异常处置中心_无弹窗完整页/index.html",
+    "path": "/ops/exceptions",
+    "role": "OPERATOR",
+    "form": {
+      "disposal-description": "",
+      "operator": "李运营",
+      "record-confirm": false
+    },
+    "fields": [
+      {
+        "key": "disposal-description",
+        "mode": "textarea",
+        "label": "请填写判断依据、处置过程与处置后状态...",
+        "disabled": false,
+        "readonly": false,
+        "initial": ""
+      },
+      {
+        "key": "operator",
+        "mode": "text",
+        "label": "处置人",
+        "disabled": false,
+        "readonly": true,
+        "initial": "李运营"
+      },
+      {
+        "key": "record-confirm",
+        "mode": "checkbox",
+        "label": "我已核对遥测数据、事件日志及现场情况，并对处置结果负责",
+        "disabled": false,
+        "readonly": false,
+        "initial": false
+      }
+    ],
+    "groups": [
+      {
+        "key": "g0",
+        "className": "exception-items",
+        "records": [
+          {
+            "key": "g0-0",
+            "variant": 0,
+            "texts": ["UAV-01 电量偏低", "当前电量 28%，Mission 正在前往中", "10:24:18", "待处理"],
+            "className": "exception-item selected",
+            "search": "UAV-01 电量偏低当前电量 28%，Mission 正在前往中10:24:18待处理"
+          },
+          {
+            "key": "g0-1",
+            "variant": 1,
+            "texts": ["NODE-001 视觉识别超时", "连续 90 秒未识别目标 AprilTag", "10:26:42", "待处理"],
+            "className": "exception-item",
+            "search": "NODE-001 视觉识别超时连续 90 秒未识别目标 AprilTag10:26:42待处理"
+          },
+          {
+            "key": "g0-2",
+            "variant": 2,
+            "texts": ["AGENT-01 心跳超时", "最近一次心跳已超过安全阈值", "10:18:05", "处理中"],
+            "className": "exception-item",
+            "search": "AGENT-01 心跳超时最近一次心跳已超过安全阈值10:18:05处理中"
+          },
+          {
+            "key": "g0-3",
+            "variant": 3,
+            "texts": ["机载画面传输延迟", "视频延迟超过 1200ms", "09:56:31", "待处理"],
+            "className": "exception-item",
+            "search": "机载画面传输延迟视频延迟超过 1200ms09:56:31待处理"
+          },
+          {
+            "key": "g0-4",
+            "variant": 4,
+            "texts": ["UAV-01 摄像头连接恢复", "视频链路已自动恢复正常", "09:42:30", "已关闭"],
+            "className": "exception-item",
+            "search": "UAV-01 摄像头连接恢复视频链路已自动恢复正常09:42:30已关闭"
+          }
+        ]
+      }
+    ]
+  },
+  "ops-order-confirm": {
+    "id": "ops-order-confirm",
+    "source": "运营/订单调度_Logo黑字/订单调度_Logo黑字.html",
+    "path": "/ops/orders?dialog=create-mission",
+    "role": "OPERATOR",
+    "form": {},
+    "fields": [],
+    "groups": []
+  },
+  "ops-orders": {
+    "id": "ops-orders",
+    "source": "运营/订单调度_无弹窗完整页/订单调度_无弹窗完整页.html",
+    "path": "/ops/orders",
+    "role": "OPERATOR",
+    "form": {},
+    "fields": [],
+    "groups": []
+  },
+  "ops-login": {
+    "id": "ops-login",
+    "source": "运营/调度运营登录页面/index.html",
+    "path": "/ops/login",
+    "role": "PUBLIC",
+    "form": {
+      "account": "",
+      "password": "",
+      "verification-code": ""
+    },
+    "fields": [
+      {
+        "key": "account",
+        "mode": "text",
+        "label": "运营账号",
+        "disabled": false,
+        "readonly": false,
+        "initial": ""
+      },
+      {
+        "key": "password",
+        "mode": "password",
+        "label": "登录密码",
+        "disabled": false,
+        "readonly": false,
+        "initial": ""
+      },
+      {
+        "key": "verification-code",
+        "mode": "text",
+        "label": "图形验证码",
+        "disabled": false,
+        "readonly": false,
+        "initial": ""
+      }
+    ],
+    "groups": []
+  },
+  "ops-home": {
+    "id": "ops-home",
+    "source": "运营/调度运营端首页/index.html",
+    "path": "/ops",
+    "role": "OPERATOR",
+    "form": {},
+    "fields": [],
+    "groups": []
+  },
+  "ops-workbench": {
+    "id": "ops-workbench",
+    "source": "运营/运营工作台_导航统一/index.html",
+    "path": "/ops/workbench",
+    "role": "OPERATOR",
+    "form": {},
+    "fields": [],
+    "groups": [
+      {
+        "key": "g0",
+        "className": "tbody",
+        "records": [
+          {
+            "key": "ORD-250520-0012",
+            "variant": 0,
+            "texts": [
+              "ORD-250520-0012",
+              "清远镇中心学校服务站",
+              "NODE-001 宿舍区智能收货垫",
+              "日用品",
+              "05-20 10:21",
+              "待确认",
+              "立即调度"
+            ],
+            "className": "",
+            "search": "ORD-250520-0012清远镇中心学校服务站NODE-001 宿舍区智能收货垫日用品05-20 10:21待确认立即调度"
+          },
+          {
+            "key": "ORD-250520-0011",
+            "variant": 1,
+            "texts": [
+              "ORD-250520-0011",
+              "清远镇中心学校服务站",
+              "NODE-004 教职工公寓收货垫",
+              "文件资料",
+              "05-20 10:15",
+              "待确认",
+              "立即调度"
+            ],
+            "className": "",
+            "search": "ORD-250520-0011清远镇中心学校服务站NODE-004 教职工公寓收货垫文件资料05-20 10:15待确认立即调度"
+          },
+          {
+            "key": "ORD-250520-0010",
+            "variant": 2,
+            "texts": [
+              "ORD-250520-0010",
+              "清远镇中心学校服务站",
+              "NODE-002 图书馆收货垫",
+              "图书教材",
+              "05-20 10:08",
+              "待确认",
+              "立即调度"
+            ],
+            "className": "",
+            "search": "ORD-250520-0010清远镇中心学校服务站NODE-002 图书馆收货垫图书教材05-20 10:08待确认立即调度"
+          },
+          {
+            "key": "ORD-250520-0009",
+            "variant": 3,
+            "texts": [
+              "ORD-250520-0009",
+              "清远镇中心学校服务站",
+              "NODE-005 实验楼收货垫",
+              "实验耗材",
+              "05-20 10:03",
+              "待确认",
+              "立即调度"
+            ],
+            "className": "",
+            "search": "ORD-250520-0009清远镇中心学校服务站NODE-005 实验楼收货垫实验耗材05-20 10:03待确认立即调度"
+          },
+          {
+            "key": "ORD-250520-0008",
+            "variant": 4,
+            "texts": [
+              "ORD-250520-0008",
+              "清远镇中心学校服务站",
+              "NODE-003 食堂后勤收货垫",
+              "食材",
+              "05-20 09:58",
+              "待确认",
+              "立即调度"
+            ],
+            "className": "",
+            "search": "ORD-250520-0008清远镇中心学校服务站NODE-003 食堂后勤收货垫食材05-20 09:58待确认立即调度"
+          }
+        ]
+      },
+      {
+        "key": "g1",
+        "className": "tbody",
+        "records": [
+          {
+            "key": "UAV-01",
+            "variant": 0,
+            "texts": [
+              "UAV-01",
+              "在线",
+              "ORD-250520-0007 ",
+              "配送中",
+              "清远镇中心学校服务站 ",
+              "→",
+              "NODE-001 宿舍区智能收货垫",
+              "76%",
+              "已连接",
+              "否"
+            ],
+            "className": "",
+            "search": "UAV-01在线ORD-250520-0007 配送中清远镇中心学校服务站 →NODE-001 宿舍区智能收货垫76%已连接否"
+          },
+          {
+            "key": "UAV-02",
+            "variant": 1,
+            "texts": [
+              "UAV-02",
+              "在线",
+              "ORD-250520-0008 ",
+              "配送中",
+              "清远镇中心学校服务站 ",
+              "→",
+              "NODE-003 食堂后勤收货垫",
+              "32%",
+              "已连接",
+              "否"
+            ],
+            "className": "",
+            "search": "UAV-02在线ORD-250520-0008 配送中清远镇中心学校服务站 →NODE-003 食堂后勤收货垫32%已连接否"
+          },
+          {
+            "key": "UAV-03",
+            "variant": 2,
+            "texts": ["UAV-03", "离线", "--", "空闲", "--", "离线", "是"],
+            "className": "",
+            "search": "UAV-03离线--空闲--离线是"
+          }
+        ]
+      }
+    ]
+  },
+  "ops-notifications": {
+    "id": "ops-notifications",
+    "source": "运营/运营工作台_消息通知抽屉/运营工作台_消息通知抽屉.html",
+    "path": "/ops/workbench?drawer=notifications",
+    "role": "OPERATOR",
+    "form": {},
+    "fields": [],
+    "groups": [
+      {
+        "key": "g0",
+        "className": "tbody",
+        "records": [
+          {
+            "key": "ORD-250520-0012",
+            "variant": 0,
+            "texts": [
+              "ORD-250520-0012",
+              "清远镇中心学校服务站",
+              "NODE-001 宿舍区智能收货垫",
+              "日用品",
+              "06-09 10:21",
+              "待确认",
+              "立即调度"
+            ],
+            "className": "",
+            "search": "ORD-250520-0012清远镇中心学校服务站NODE-001 宿舍区智能收货垫日用品06-09 10:21待确认立即调度"
+          },
+          {
+            "key": "ORD-250520-0011",
+            "variant": 1,
+            "texts": [
+              "ORD-250520-0011",
+              "清远镇中心学校服务站",
+              "NODE-004 教职工公寓收货垫",
+              "文件资料",
+              "06-09 10:15",
+              "待确认",
+              "立即调度"
+            ],
+            "className": "",
+            "search": "ORD-250520-0011清远镇中心学校服务站NODE-004 教职工公寓收货垫文件资料06-09 10:15待确认立即调度"
+          },
+          {
+            "key": "ORD-250520-0010",
+            "variant": 2,
+            "texts": [
+              "ORD-250520-0010",
+              "清远镇中心学校服务站",
+              "NODE-002 图书馆收货垫",
+              "图书教材",
+              "06-09 10:08",
+              "待确认",
+              "立即调度"
+            ],
+            "className": "",
+            "search": "ORD-250520-0010清远镇中心学校服务站NODE-002 图书馆收货垫图书教材06-09 10:08待确认立即调度"
+          },
+          {
+            "key": "ORD-250520-0009",
+            "variant": 3,
+            "texts": [
+              "ORD-250520-0009",
+              "清远镇中心学校服务站",
+              "NODE-005 实验楼收货垫",
+              "实验耗材",
+              "06-09 10:03",
+              "待确认",
+              "立即调度"
+            ],
+            "className": "",
+            "search": "ORD-250520-0009清远镇中心学校服务站NODE-005 实验楼收货垫实验耗材06-09 10:03待确认立即调度"
+          },
+          {
+            "key": "ORD-250520-0008",
+            "variant": 4,
+            "texts": [
+              "ORD-250520-0008",
+              "清远镇中心学校服务站",
+              "NODE-003 食堂后勤收货垫",
+              "食材",
+              "06-09 09:58",
+              "待确认",
+              "立即调度"
+            ],
+            "className": "",
+            "search": "ORD-250520-0008清远镇中心学校服务站NODE-003 食堂后勤收货垫食材06-09 09:58待确认立即调度"
+          }
+        ]
+      },
+      {
+        "key": "g1",
+        "className": "tbody",
+        "records": [
+          {
+            "key": "UAV-01",
+            "variant": 0,
+            "texts": [
+              "UAV-01",
+              "在线",
+              "ORD-250520-0007 ",
+              "配送中",
+              "清远镇中心学校服务站 →",
+              "NODE-001 宿舍区智能收货垫"
+            ],
+            "className": "",
+            "search": "UAV-01在线ORD-250520-0007 配送中清远镇中心学校服务站 →NODE-001 宿舍区智能收货垫"
+          },
+          {
+            "key": "UAV-02",
+            "variant": 1,
+            "texts": [
+              "UAV-02",
+              "在线",
+              "ORD-250520-0008 ",
+              "配送中",
+              "清远镇中心学校服务站 →",
+              "NODE-003 食堂后勤收货垫"
+            ],
+            "className": "",
+            "search": "UAV-02在线ORD-250520-0008 配送中清远镇中心学校服务站 →NODE-003 食堂后勤收货垫"
+          },
+          {
+            "key": "UAV-03",
+            "variant": 2,
+            "texts": ["UAV-03", "离线", "--", "空闲"],
+            "className": "",
+            "search": "UAV-03离线--空闲"
+          }
+        ]
+      },
+      {
+        "key": "g2",
+        "className": "unread-list",
+        "records": [
+          {
+            "key": "g2-0",
+            "variant": 0,
+            "texts": [
+              "UAV-01电量低于安全预警值",
+              "高优先级",
+              "当前电量28%，Mission MIS-20260903-008",
+              "正在配送中，请及时核对任务状态。",
+              "刚刚｜UAV-01｜MIS-20260903-008",
+              "查看异常"
+            ],
+            "className": "notice unread warning",
+            "search": "UAV-01电量低于安全预警值高优先级当前电量28%，Mission MIS-20260903-008正在配送中，请及时核对任务状态。刚刚｜UAV-01｜MIS-20260903-008查看异常"
+          },
+          {
+            "key": "g2-1",
+            "variant": 1,
+            "texts": [
+              "新的配送订单等待调度",
+              "待调度",
+              "订单CYXD202609030012已提交，配送路线为",
+              "学校配送服务站至NODE-002。",
+              "5分钟前",
+              "前往调度"
+            ],
+            "className": "notice unread order",
+            "search": "新的配送订单等待调度待调度订单CYXD202609030012已提交，配送路线为学校配送服务站至NODE-002。5分钟前前往调度"
+          },
+          {
+            "key": "g2-2",
+            "variant": 2,
+            "texts": [
+              "Mission已进入目标区域",
+              "执行中",
+              "Mission MIS-20260903-006已接近NODE-001，",
+              "正在等待AprilTag识别结果。",
+              "8分钟前｜MIS-20260903-006",
+              "查看任务"
+            ],
+            "className": "notice unread mission",
+            "search": "Mission已进入目标区域执行中Mission MIS-20260903-006已接近NODE-001，正在等待AprilTag识别结果。8分钟前｜MIS-20260903-006查看任务"
+          }
+        ]
+      },
+      {
+        "key": "g3",
+        "className": "earlier-list",
+        "records": [
+          {
+            "key": "g3-0",
+            "variant": 0,
+            "texts": ["AGENT-01心跳恢复正常", "AGENT-01通信帧心跳状态已恢复。", "今天 10:05｜AGENT-01"],
+            "className": "notice earlier",
+            "search": "AGENT-01心跳恢复正常AGENT-01通信帧心跳状态已恢复。今天 10:05｜AGENT-01"
+          },
+          {
+            "key": "g3-1",
+            "variant": 1,
+            "texts": [
+              "订单已成功创建Mission",
+              "订单CYXD202609030008已创建",
+              "Mission MIS-20260903-008。",
+              "今天 09:48｜CYXD202609030008｜MIS-20260903-008"
+            ],
+            "className": "notice earlier",
+            "search": "订单已成功创建Mission订单CYXD202609030008已创建Mission MIS-20260903-008。今天 09:48｜CYXD202609030008｜MIS-20260903-008"
+          },
+          {
+            "key": "g3-2",
+            "variant": 2,
+            "texts": [
+              "配送任务已完成",
+              "Mission MIS-20260903-004已完成",
+              "投件并安全返航。",
+              "今天 09:20｜MIS-20260903-004"
+            ],
+            "className": "notice earlier",
+            "search": "配送任务已完成Mission MIS-20260903-004已完成投件并安全返航。今天 09:20｜MIS-20260903-004"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "https://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.cloudwing.server.exception.mapper.ObservationMapper">
+  <sql id="columns">
+    m.mission_id, m.order_id, m.drone_id, m.agent_id, m.status AS mission_status,
+    m.created_at AS mission_created_at, b.active_mission_id, o.order_no,
+    s.station_name, n.node_name, d.drone_name, d.flight_controller_type,
+    b.status AS agent_status, b.last_heartbeat_at, b.heartbeat_valid_until,
+    b.health_at, b.is_healthy, m.is_reconciliation_required AS mission_reconciliation,
+    b.is_reconciliation_required AS agent_reconciliation, m.has_event_gap,
+    t.captured_at, t.payload_json, t.message_id AS telemetry_message_id
+  </sql>
+  <sql id="joins">
+    FROM mission m
+    JOIN delivery_order o ON o.order_id=m.order_id
+    JOIN delivery_station s ON s.station_id=o.station_id
+    JOIN delivery_node n ON n.node_id=o.node_id
+    JOIN drone d ON d.drone_id=m.drone_id
+    JOIN drone_agent b ON b.agent_id=m.agent_id
+    LEFT JOIN ops_exception_telemetry t ON t.mission_id=m.mission_id AND t.drone_id=m.drone_id AND t.agent_id=m.agent_id
+  </sql>
+  <select id="active" resultType="com.cloudwing.server.exception.entity.ObservationEntity">
+    SELECT <include refid="columns"/> <include refid="joins"/>
+    WHERE m.active_order_key IS NOT NULL ORDER BY m.mission_id LIMIT 1001
+  </select>
+  <select id="mission" resultType="com.cloudwing.server.exception.entity.ObservationEntity">
+    SELECT <include refid="columns"/> <include refid="joins"/> WHERE m.mission_id=#{id}
+  </select>
+  <select id="failures" resultType="com.cloudwing.server.exception.entity.ObservationEntity">
+    SELECT <include refid="columns"/>, e.event_id, e.event_type, e.from_state, e.reason,
+           e.occurred_at, e.is_simulated AS event_simulated
+    <include refid="joins"/>
+    JOIN mission_event e ON e.mission_id=m.mission_id
+    WHERE e.to_state='FAILED'
+      AND NOT EXISTS (SELECT 1 FROM ops_exception x WHERE x.source_event_id=e.event_id)
+    ORDER BY e.occurred_at, e.event_id LIMIT 200
+  </select>
+  <update id="resolveFinished">
+    UPDATE ops_exception x JOIN mission m ON m.mission_id=x.mission_id
+    SET x.dedup_key=NULL, x.condition_resolved_at=#{now}
+    WHERE x.dedup_key IS NOT NULL AND m.active_order_key IS NULL
+  </update>
+</mapper>

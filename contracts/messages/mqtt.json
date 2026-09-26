@@ -1,0 +1,155 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "schema_version": "1.0.0",
+  "envelope": {
+    "required": [
+      "schema_version",
+      "message_id",
+      "message_type",
+      "occurred_at",
+      "producer",
+      "trace_id",
+      "payload"
+    ],
+    "properties": {
+      "schema_version": {"type": "string"},
+      "message_id": {"type": "string"},
+      "message_type": {"type": "string"},
+      "occurred_at": {"type": "string", "format": "date-time"},
+      "producer": {"type": "string", "enum": ["SERVER", "AGENT"]},
+      "correlation_id": {"type": ["string", "null"]},
+      "trace_id": {"type": "string"},
+      "agent_id": {"type": ["string", "null"]},
+      "drone_id": {"type": ["string", "null"]},
+      "mission_id": {"type": ["string", "null"]},
+      "payload": {"type": "object"}
+    }
+  },
+  "topics": [
+    {
+      "name": "cloudwing/agents/{agent_id}/commands",
+      "direction": "SERVER_TO_AGENT",
+      "qos": 1,
+      "retained": false,
+      "payload": "MissionCommand"
+    },
+    {
+      "name": "cloudwing/agents/{agent_id}/command-acks",
+      "direction": "AGENT_TO_SERVER",
+      "qos": 1,
+      "retained": false,
+      "payload": "CommandAck"
+    },
+    {
+      "name": "cloudwing/agents/{agent_id}/heartbeat",
+      "direction": "AGENT_TO_SERVER",
+      "qos": 1,
+      "retained": true,
+      "payload": "AgentHeartbeat"
+    },
+    {
+      "name": "cloudwing/drones/{drone_id}/telemetry",
+      "direction": "AGENT_TO_SERVER",
+      "qos": 0,
+      "retained": true,
+      "payload_ref": "../schemas/domain.json#/$defs/TelemetryPayload"
+    },
+    {
+      "name": "cloudwing/missions/{mission_id}/events",
+      "direction": "AGENT_TO_SERVER",
+      "qos": 1,
+      "retained": false,
+      "payload": "MissionEventPayload"
+    },
+    {
+      "name": "cloudwing/missions/{mission_id}/vision",
+      "direction": "AGENT_TO_SERVER",
+      "qos": 0,
+      "retained": false,
+      "payload_ref": "../schemas/domain.json#/$defs/VisionStatusPayload"
+    },
+    {
+      "name": "cloudwing/agents/{agent_id}/health",
+      "direction": "AGENT_TO_SERVER",
+      "qos": 1,
+      "retained": true,
+      "payload": "HealthPayload"
+    }
+  ],
+  "payloads": {
+    "MissionCommand": {
+      "required": [
+        "command_id",
+        "command_type",
+        "issued_at",
+        "expires_at",
+        "expected_mission_version",
+        "config_version"
+      ],
+      "properties": {
+        "command_id": {"type": "string"},
+        "command_type": {
+          "type": "string",
+          "enum": ["MISSION_START", "MISSION_ABORT", "STATE_QUERY"]
+        },
+        "issued_at": {"type": "string", "format": "date-time"},
+        "expires_at": {"type": "string", "format": "date-time"},
+        "expected_mission_version": {"type": "integer", "minimum": 0},
+        "config_version": {"type": "string"},
+        "mission": {"type": ["object", "null"]},
+        "reason": {"type": ["string", "null"]},
+        "simulation_origin": {
+          "type": ["object", "null"],
+          "description": "Frozen dispatch station used only to initialize the simulated flight controller for MISSION_START.",
+          "additionalProperties": false,
+          "required": ["station_id", "latitude_deg", "longitude_deg"],
+          "properties": {
+            "station_id": {"type": "string", "minLength": 1},
+            "latitude_deg": {"type": "number", "minimum": -90, "maximum": 90},
+            "longitude_deg": {"type": "number", "minimum": -180, "maximum": 180}
+          }
+        }
+      }
+    },
+    "CommandAck": {
+      "required": ["command_id", "status", "message", "acknowledged_at"],
+      "properties": {
+        "command_id": {"type": "string"},
+        "status": {"$ref": "../schemas/domain.json#/$defs/CommandStatus"},
+        "error_code": {"type": ["string", "null"]},
+        "message": {"type": "string"},
+        "acknowledged_at": {"type": "string", "format": "date-time"},
+        "flight_controller_ack": {"type": ["object", "null"]}
+      }
+    },
+    "AgentHeartbeat": {
+      "required": ["agent_version", "agent_status", "modules"],
+      "properties": {
+        "agent_version": {"type": "string"},
+        "agent_status": {"$ref": "../schemas/domain.json#/$defs/AgentStatus"},
+        "active_mission_id": {"type": ["string", "null"]},
+        "modules": {"type": "object"}
+      }
+    },
+    "MissionEventPayload": {
+      "required": ["event_id", "sequence", "event_type", "occurred_at"],
+      "properties": {
+        "event_id": {"type": "string"},
+        "sequence": {"type": "integer", "minimum": 1},
+        "event_type": {"type": "string"},
+        "from_state": {"type": ["string", "null"]},
+        "to_state": {"type": ["string", "null"]},
+        "reason": {"type": ["string", "null"]},
+        "occurred_at": {"type": "string", "format": "date-time"},
+        "is_simulated": {"type": "boolean"}
+      }
+    },
+    "HealthPayload": {
+      "required": ["modules", "is_simulated"],
+      "properties": {
+        "modules": {"type": "object"},
+        "is_simulated": {"type": "boolean"}
+      }
+    }
+  }
+}

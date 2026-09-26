@@ -1,0 +1,253 @@
+[
+  {
+    "file": "brand-logo.svg",
+    "source": "成品/首页/首页/assets/brand-logo.svg",
+    "reusedUnchanged": true,
+    "sha256": "4f5ec5a4b6f2ef7010e786ec13ec573e6b907c418b55a68302a1180f557b1b84"
+  },
+  {
+    "file": "brand-logo.png",
+    "source": "成品/首页/首页/assets/brand-logo.png",
+    "reusedUnchanged": true,
+    "sha256": "2f81ba2538e33cf84291d36e34d78f1595161490b19a3860c606aff95bf07da6"
+  },
+  {
+    "file": "brand-mark.svg",
+    "source": "成品/首页/首页/assets/brand-mark.svg",
+    "reusedUnchanged": true,
+    "sha256": "1fdc9c3f71a2db2b573010d37d0a62b524ca949b382cd5f66ceb4cc8ae3d7336"
+  },
+  {
+    "file": "brand-mark.png",
+    "source": "成品/首页/首页/assets/brand-mark.png",
+    "reusedUnchanged": true,
+    "sha256": "f3b0f16f17dd578a7fd37ba618ed892af80f8a1a0cc905a912f5c6ed412069f0"
+  },
+  {
+    "file": "fonts/NotoSansSC-VF.ttf",
+    "source": "成品/首页/首页/assets/fonts/NotoSansSC-VF.ttf",
+    "reusedUnchanged": true,
+    "sha256": "763146584cf0710223441356b4395e279021b0806c196614377a7a0174ae074a"
+  },
+  {
+    "file": "fonts/OFL.txt",
+    "source": "成品/首页/首页/assets/fonts/OFL.txt",
+    "reusedUnchanged": true,
+    "sha256": "760eb2367844e6c3f700cc04ebf39ceb9a1a9678d8dd4633cb72184d1926ef19"
+  },
+  {
+    "file": "origin-station.svg",
+    "source": "成品/用户/交成功页_导航统一/assets/origin-station.svg",
+    "reusedUnchanged": true,
+    "sha256": "329e5adb229666dd9a85b7b784830b8c501343dc8081124dc94ccc7f3f87a425"
+  },
+  {
+    "file": "origin-station.png",
+    "source": "成品/用户/交成功页_导航统一/assets/origin-station.png",
+    "reusedUnchanged": true,
+    "sha256": "7aad9d555c06a245b5466c0d3ec5742c3dc714c090e59fe50185d6a0e0286457"
+  },
+  {
+    "file": "destination-pad.svg",
+    "source": "成品/用户/交成功页_导航统一/assets/destination-pad.svg",
+    "reusedUnchanged": true,
+    "sha256": "72930664a5dae51fe27eb5713aad8f91e2827cd71f64de73e9b63ea8a2e6a0d4"
+  },
+  {
+    "file": "destination-pad.png",
+    "source": "成品/用户/交成功页_导航统一/assets/destination-pad.png",
+    "reusedUnchanged": true,
+    "sha256": "f872d60d40683fb0965571c94fbb880f2fd08fb89e22827081da4511d94001d6"
+  },
+  {
+    "file": "map-drone.svg",
+    "source": "成品/用户/交成功页_导航统一/assets/map-drone.svg",
+    "reusedUnchanged": true,
+    "sha256": "21d6c36a27d790c94dadb9c5d7cae6e2ebc49b076917dbcbb272442591d797c9"
+  },
+  {
+    "file": "map-drone.png",
+    "source": "成品/用户/交成功页_导航统一/assets/map-drone.png",
+    "reusedUnchanged": true,
+    "sha256": "041c11a988800ef1ac3bc93ae9f2bdf6be3a787be5136947611a99f6a7b64c33"
+  },
+  {
+    "file": "avatar-user.png",
+    "source": "成品/用户/交成功页_导航统一/assets/avatar-user.png",
+    "reusedUnchanged": true,
+    "sha256": "5289097013294792e41ccb8345df22fd05177724bf963a59ff12554f2de25874"
+  },
+  {
+    "file": "avatar-rebuilt-prompt.txt",
+    "source": "成品/用户/交成功页_导航统一/assets/avatar-rebuilt-prompt.txt",
+    "reusedUnchanged": true,
+    "sha256": "4df1f2c2ae7f7beef1ceeeb0e3a45f63dbaf5f700b41f34d0c0e06371d1bae2a"
+  },
+  {
+    "file": "logout.svg",
+    "source": "成品/用户/用户个人中心/assets/logout.svg",
+    "reusedUnchanged": true,
+    "sha256": "4354571b5b461b94c2da15ab463cb44f74f6d34d42a6bf61434f22205ad3fe1c"
+  },
+  {
+    "file": "logout.png",
+    "source": "成品/用户/用户个人中心/assets/logout.png",
+    "reusedUnchanged": true,
+    "sha256": "f3f042bfc2bc73b87475321439b59674d53321945d451bfb19efe5f5ccfc7c0a"
+  },
+  {
+    "file": "chevron-down.svg",
+    "source": "成品/用户/用户个人中心/assets/chevron-down.svg",
+    "reusedUnchanged": true,
+    "sha256": "d8c2026b35a0773a3a00c94709a17bc7eea71fb57db64d5ad01f7cc37a727a29"
+  },
+  {
+    "file": "chevron-down.png",
+    "source": "成品/用户/用户个人中心/assets/chevron-down.png",
+    "reusedUnchanged": true,
+    "sha256": "4515f44ed3329848b970039cc47856225619a34d1a8bd0259d61529723119a4c"
+  },
+  {
+    "file": "service-station.svg",
+    "source": "成品/首页/首页/assets/service-station.svg",
+    "reusedUnchanged": true,
+    "sha256": "3da4aa0046ed749275175eb74ff340bfa1e7d1d71028474d99d766e035e790f9"
+  },
+  {
+    "file": "service-station.png",
+    "source": "成品/首页/首页/assets/service-station.png",
+    "reusedUnchanged": true,
+    "sha256": "e3df364210e7b763391de657ef7d854f997b30e2b33245e389fdf937665f57de"
+  },
+  {
+    "id": "instruction-shield",
+    "svg": "instruction-shield.svg",
+    "png": "instruction-shield.png",
+    "source": "按本次参考图的可辨轮廓、颜色和线条绘制；SVG 无位图嵌入",
+    "svgSize": [40, 40],
+    "pngSize": [240, 240],
+    "transparent": true
+  },
+  {
+    "id": "instruction-operator",
+    "svg": "instruction-operator.svg",
+    "png": "instruction-operator.png",
+    "source": "按本次参考图的可辨轮廓、颜色和线条绘制；SVG 无位图嵌入",
+    "svgSize": [40, 40],
+    "pngSize": [240, 240],
+    "transparent": true
+  },
+  {
+    "id": "instruction-inspection",
+    "svg": "instruction-inspection.svg",
+    "png": "instruction-inspection.png",
+    "source": "按本次参考图的可辨轮廓、颜色和线条绘制；SVG 无位图嵌入",
+    "svgSize": [40, 40],
+    "pngSize": [240, 240],
+    "transparent": true
+  },
+  {
+    "id": "instruction-sync",
+    "svg": "instruction-sync.svg",
+    "png": "instruction-sync.png",
+    "source": "按本次参考图的可辨轮廓、颜色和线条绘制；SVG 无位图嵌入",
+    "svgSize": [40, 40],
+    "pngSize": [240, 240],
+    "transparent": true
+  },
+  {
+    "id": "info",
+    "svg": "info.svg",
+    "png": "info.png",
+    "source": "按本次参考图的可辨轮廓、颜色和线条绘制；SVG 无位图嵌入",
+    "svgSize": [24, 24],
+    "pngSize": [144, 144],
+    "transparent": true
+  },
+  {
+    "id": "quantity-minus",
+    "svg": "quantity-minus.svg",
+    "png": "quantity-minus.png",
+    "source": "按本次参考图的可辨轮廓、颜色和线条绘制；SVG 无位图嵌入",
+    "svgSize": [24, 24],
+    "pngSize": [144, 144],
+    "transparent": true
+  },
+  {
+    "id": "quantity-plus",
+    "svg": "quantity-plus.svg",
+    "png": "quantity-plus.png",
+    "source": "按本次参考图的可辨轮廓、颜色和线条绘制；SVG 无位图嵌入",
+    "svgSize": [24, 24],
+    "pngSize": [144, 144],
+    "transparent": true
+  },
+  {
+    "id": "distance-arrow",
+    "svg": "distance-arrow.svg",
+    "png": "distance-arrow.png",
+    "source": "按本次参考图的可辨轮廓、颜色和线条绘制；SVG 无位图嵌入",
+    "svgSize": [150, 26],
+    "pngSize": [900, 156],
+    "transparent": true
+  },
+  {
+    "id": "route-line",
+    "svg": "route-line.svg",
+    "png": "route-line.png",
+    "source": "按本次参考图的可辨轮廓、颜色和线条绘制；SVG 无位图嵌入",
+    "svgSize": [565, 352],
+    "pngSize": [3390, 2112],
+    "transparent": true
+  },
+  {
+    "id": "legend-origin",
+    "svg": "legend-origin.svg",
+    "png": "legend-origin.png",
+    "source": "按本次参考图的可辨轮廓、颜色和线条绘制；SVG 无位图嵌入",
+    "svgSize": [24, 24],
+    "pngSize": [144, 144],
+    "transparent": true
+  },
+  {
+    "id": "legend-destination",
+    "svg": "legend-destination.svg",
+    "png": "legend-destination.png",
+    "source": "按本次参考图的可辨轮廓、颜色和线条绘制；SVG 无位图嵌入",
+    "svgSize": [24, 24],
+    "pngSize": [144, 144],
+    "transparent": true
+  },
+  {
+    "id": "legend-route",
+    "svg": "legend-route.svg",
+    "png": "legend-route.png",
+    "source": "按本次参考图的可辨轮廓、颜色和线条绘制；SVG 无位图嵌入",
+    "svgSize": [28, 12],
+    "pngSize": [168, 72],
+    "transparent": true
+  },
+  {
+    "id": "selector-pad",
+    "svg": "selector-pad.svg",
+    "png": "selector-pad.png",
+    "source": "按本次参考图的可辨轮廓、颜色和线条绘制；SVG 无位图嵌入",
+    "svgSize": [62, 46],
+    "pngSize": [372, 276],
+    "transparent": true
+  },
+  {
+    "file": "route-map-background.png",
+    "size": [1589, 990],
+    "tool": "内置 image_gen",
+    "source": "依据 export/用户/云翼乡递_我要寄件页_导航统一.png 的地图区域重建纯底图",
+    "prompt": "route-map-background-prompt.txt",
+    "note": "不含站点、路线、图例或文字；非原始地图母版，山形、道路及微小建筑细节有差异。"
+  },
+  {
+    "id": "avatar-provenance",
+    "size": [512, 512],
+    "alpha": true,
+    "note": "复用既有写实重建头像，保留真实透明通道；不是本参考图原始头像母版。"
+  }
+]

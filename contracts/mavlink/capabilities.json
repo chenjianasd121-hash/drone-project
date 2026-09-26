@@ -1,0 +1,79 @@
+{
+  "schema_version": "1.0.0",
+  "flight_controller": "DUP_MINI",
+  "protocol_reference": "https://mavlink.io/en/",
+  "allowed_statuses": [
+    "CONFIRMED",
+    "CANDIDATE",
+    "SIMULATOR_VERIFIED",
+    "HARDWARE_VERIFIED",
+    "NOT_SUPPORTED",
+    "UNKNOWN"
+  ],
+  "safety": {
+    "allow_actuation_default": false,
+    "unknown_capability_behavior": "NOT_SUPPORTED",
+    "ack_is_completion": false
+  },
+  "transport": {
+    "runtime": "TTL_UART",
+    "configuration": "TYPE_C_QGC",
+    "telem_port": null,
+    "baud_rate": null,
+    "ttl_voltage_v": null,
+    "mavlink_version": null,
+    "dialect": "common"
+  },
+  "capabilities": {
+    "connect": {
+      "status": "CONFIRMED",
+      "candidate_messages": ["HEARTBEAT"]
+    },
+    "telemetry": {
+      "status": "CANDIDATE",
+      "candidate_messages": [
+        "HEARTBEAT",
+        "SYS_STATUS",
+        "BATTERY_STATUS",
+        "GLOBAL_POSITION_INT",
+        "GPS_RAW_INT",
+        "ATTITUDE"
+      ]
+    },
+    "arm": {
+      "status": "CANDIDATE",
+      "candidate_commands": ["MAV_CMD_COMPONENT_ARM_DISARM"]
+    },
+    "takeoff": {
+      "status": "CANDIDATE",
+      "candidate_commands": ["MAV_CMD_NAV_TAKEOFF"]
+    },
+    "goto_position": {
+      "status": "CANDIDATE",
+      "candidate_protocols": ["MISSION_PROTOCOL", "SET_POSITION_TARGET_GLOBAL_INT"]
+    },
+    "move_relative": {
+      "status": "UNKNOWN",
+      "candidate_messages": ["SET_POSITION_TARGET_LOCAL_NED"]
+    },
+    "hover": {
+      "status": "UNKNOWN",
+      "candidate_messages": []
+    },
+    "return_home": {
+      "status": "CANDIDATE",
+      "candidate_commands": ["MAV_CMD_NAV_RETURN_TO_LAUNCH"]
+    },
+    "land": {
+      "status": "CANDIDATE",
+      "candidate_commands": ["MAV_CMD_NAV_LAND"]
+    },
+    "release_payload": {
+      "status": "CONFIRMED",
+      "candidate_commands": ["MAV_CMD_DO_SET_SERVO", "MAV_CMD_DO_SET_ACTUATOR"],
+      "pwm_channel": null,
+      "release_pwm_us": null,
+      "reset_pwm_us": null
+    }
+  }
+}

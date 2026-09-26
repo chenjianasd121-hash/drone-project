@@ -1,0 +1,168 @@
+{
+  "reference": "export/运营/云翼乡递_运营工作台_消息通知抽屉.png",
+  "reused": [
+    {
+      "file": "brand-navigation.svg",
+      "source": "..\\订单调度_无弹窗完整页\\assets\\brand-navigation.svg",
+      "sha256": "5813c9277a34a76f5fe57424783251ae431a291de61e32a053ead2612b3a6268"
+    },
+    {
+      "file": "brand-navigation.png",
+      "source": "..\\订单调度_无弹窗完整页\\assets\\brand-navigation.png",
+      "sha256": "5936ddded3454f5bc20fbbb5ace6a7db9b31a949ba08c173da67cd44431d956d"
+    },
+    {
+      "file": "brand-mark.svg",
+      "source": "..\\订单调度_无弹窗完整页\\assets\\brand-mark.svg",
+      "sha256": "1fdc9c3f71a2db2b573010d37d0a62b524ca949b382cd5f66ceb4cc8ae3d7336"
+    },
+    {
+      "file": "brand-mark.png",
+      "source": "..\\订单调度_无弹窗完整页\\assets\\brand-mark.png",
+      "sha256": "f3b0f16f17dd578a7fd37ba618ed892af80f8a1a0cc905a912f5c6ed412069f0"
+    },
+    {
+      "file": "notification-bell.svg",
+      "source": "..\\订单调度_无弹窗完整页\\assets\\notification-bell.svg",
+      "sha256": "d55aecc6de95411e93597affabeb0c0b0a0fe64b2928da943ce641d95cc5ed6d"
+    },
+    {
+      "file": "notification-bell.png",
+      "source": "..\\订单调度_无弹窗完整页\\assets\\notification-bell.png",
+      "sha256": "acbcc3a1e3dbd30ac2a8e955f14f2a8efe81cdf60ecf39e101538541e720c210"
+    },
+    {
+      "file": "operator-avatar.png",
+      "source": "..\\订单调度_无弹窗完整页\\assets\\operator-avatar.png",
+      "sha256": "353df005a54e34e1273822c7f43c86475819bacd2ba515fc6dd3095e1b094181"
+    },
+    {
+      "file": "drone-device.png",
+      "source": "..\\订单调度_无弹窗完整页\\assets\\drone-device.png",
+      "sha256": "d08691cb004bc32d7f6c72c5cb6f28af8aa26383a4f1c77b5fb02d6b9cc9093c"
+    },
+    {
+      "file": "fonts/NotoSansSC-VF.ttf",
+      "source": "..\\订单调度_无弹窗完整页\\assets\\fonts\\NotoSansSC-VF.ttf",
+      "sha256": "763146584cf0710223441356b4395e279021b0806c196614377a7a0174ae074a"
+    },
+    {
+      "file": "fonts/OFL.txt",
+      "source": "..\\订单调度_无弹窗完整页\\assets\\fonts\\OFL.txt",
+      "sha256": "760eb2367844e6c3f700cc04ebf39ceb9a1a9678d8dd4633cb72184d1926ef19"
+    },
+    {
+      "file": "chevron-right.svg",
+      "source": "..\\..\\..\\dashboard-recreation\\assets\\chevron-right.svg",
+      "sha256": "2504413f3e68bbad2ba7cc4ab6bc67c7b70d4edb3d2f6c8bf97e1fe0bbfe1019"
+    },
+    {
+      "file": "chevron-right.png",
+      "source": "..\\..\\..\\dashboard-recreation\\assets\\chevron-right.png",
+      "sha256": "ae66bc1f64a01075717a23f272e7739c00ac2cf707aa5c794bbf69171a132016"
+    },
+    {
+      "file": "map-locate.svg",
+      "source": "..\\..\\..\\dashboard-recreation\\assets\\map-locate.svg",
+      "sha256": "22a1e2ac0debe2f70ec344d5f4b1e1caa6de585ceb79b7f844ac98e6de4b1a94"
+    },
+    {
+      "file": "map-locate.png",
+      "source": "..\\..\\..\\dashboard-recreation\\assets\\map-locate.png",
+      "sha256": "708854065a3e8ee54e5acc9d2c0b6919357e53ce0320aa9387030d71ea6507c2"
+    }
+  ],
+  "adapted": [
+    {
+      "file": "stat-delivery.svg",
+      "source": "dashboard-recreation/assets/stat-delivery.svg",
+      "change": "复用既有矢量轮廓，按本图调整局部配色。"
+    },
+    {
+      "file": "stat-online.svg",
+      "source": "dashboard-recreation/assets/stat-online.svg",
+      "change": "复用既有矢量轮廓，按本图调整局部配色。"
+    },
+    {
+      "file": "stat-alert.svg",
+      "source": "dashboard-recreation/assets/stat-alert.svg",
+      "change": "复用既有矢量轮廓，按本图调整局部配色。"
+    },
+    {
+      "file": "map-station.svg",
+      "source": "dashboard-recreation/assets/map-station.svg",
+      "change": "复用既有矢量轮廓，按本图调整局部配色。"
+    },
+    {
+      "file": "map-drone.svg",
+      "source": "dashboard-recreation/assets/map-drone.svg",
+      "change": "复用既有矢量轮廓，按本图调整局部配色。"
+    },
+    {
+      "file": "legend-station.svg",
+      "source": "dashboard-recreation/assets/legend-station.svg",
+      "change": "复用既有矢量轮廓，按本图调整局部配色。"
+    },
+    {
+      "file": "legend-pin.svg",
+      "source": "dashboard-recreation/assets/legend-pin.svg",
+      "change": "复用既有矢量轮廓，按本图调整局部配色。"
+    },
+    {
+      "file": "legend-drone.svg",
+      "source": "dashboard-recreation/assets/legend-drone.svg",
+      "change": "复用既有矢量轮廓，按本图调整局部配色。"
+    },
+    {
+      "file": "event-takeoff.svg",
+      "source": "dashboard-recreation/assets/event-takeoff.svg",
+      "change": "复用既有矢量轮廓，按本图调整局部配色。"
+    },
+    {
+      "file": "event-info.svg",
+      "source": "dashboard-recreation/assets/event-info.svg",
+      "change": "复用既有矢量轮廓，按本图调整局部配色。"
+    },
+    {
+      "file": "event-alert.svg",
+      "source": "dashboard-recreation/assets/event-alert.svg",
+      "change": "复用既有矢量轮廓，按本图调整局部配色。"
+    },
+    {
+      "file": "event-delivered.svg",
+      "source": "dashboard-recreation/assets/event-delivered.svg",
+      "change": "依据本图将原信封符号改绘为白色小剪贴板与完成标记，圆形背景保留。"
+    },
+    {
+      "file": "event-check.svg",
+      "source": "dashboard-recreation/assets/event-check.svg",
+      "change": "复用既有矢量轮廓，按本图调整局部配色。"
+    },
+    {
+      "file": "map-pin.svg",
+      "source": "dashboard-recreation/assets/map-pin.svg",
+      "change": "沿用既有定位轮廓，蓝色调整为本图配色。"
+    }
+  ],
+  "redrawn": [
+    "notice-warning",
+    "notice-order",
+    "notice-pin",
+    "notice-heart",
+    "notice-mission",
+    "notice-complete",
+    "settings",
+    "close",
+    "plus",
+    "minus",
+    "stat-orders",
+    "uav-offline",
+    "flight-routes"
+  ],
+  "generated": {
+    "file": "map-background.png",
+    "tool": "内置 image_gen",
+    "prompt": "map-background-prompt.txt",
+    "limitation": "地图底图细小路网和建筑为重建，非原始高清母版。"
+  }
+}

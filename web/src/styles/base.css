@@ -1,0 +1,280 @@
+html,
+body,
+#app {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100%;
+  width: 100%;
+}
+html {
+  font-size: 16px;
+  color-scheme: light;
+}
+body {
+  background: #fafcfd;
+}
+
+/* Keep the pointer affordance consistent across prototype and feature styles. */
+:where(
+  button:not(:disabled):not([aria-disabled='true']),
+  a[href],
+  [role='button']:not([aria-disabled='true']),
+  input[type='button']:not(:disabled),
+  input[type='reset']:not(:disabled),
+  input[type='submit']:not(:disabled)
+) {
+  cursor: pointer !important;
+}
+
+:where(
+  button:disabled,
+  button[aria-disabled='true'],
+  [role='button'][aria-disabled='true'],
+  input[type='button']:disabled,
+  input[type='reset']:disabled,
+  input[type='submit']:disabled
+) {
+  cursor: not-allowed !important;
+}
+
+.prototype-page {
+  width: 100%;
+  min-height: 100vh;
+  min-width: 0;
+  --u: 1px;
+  --m: 1px;
+  --d: 1px;
+  --prototype-rem: 10px;
+}
+.prototype-page *,
+.prototype-page *::before,
+.prototype-page *::after {
+  box-sizing: border-box;
+  letter-spacing: 0;
+}
+.prototype-page button:not(:disabled) {
+  cursor: pointer;
+}
+.prototype-page .table-scroll {
+  max-width: 100%;
+  min-width: 0;
+}
+.prototype-page [inert] {
+  pointer-events: none;
+}
+.prototype-page .prototype-control {
+  min-width: 0;
+}
+.prototype-page .prototype-check,
+.prototype-page .prototype-radio {
+  width: auto;
+  height: auto;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  margin: 0;
+}
+.prototype-page .prototype-switch {
+  width: auto;
+  height: auto;
+  border: 0;
+  background: none;
+  border-radius: 0;
+  padding: 0;
+}
+.prototype-page .prototype-switch::before,
+.prototype-page .prototype-switch::after {
+  display: none;
+}
+.prototype-page .prototype-pagination {
+  justify-content: flex-end;
+  max-width: 100%;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.prototype-page .prototype-table {
+  width: 100%;
+  min-width: 0;
+}
+.prototype-page .prototype-table table {
+  min-width: 0;
+}
+.prototype-page .prototype-cell {
+  min-width: 0;
+}
+.prototype-page .prototype-cell button {
+  vertical-align: middle;
+}
+.prototype-page .prototype-cell img {
+  max-width: 100%;
+}
+.prototype-page .record-disabled .prototype-cell .tag.normal {
+  color: #9b6671;
+  background: #fff1f1;
+}
+.not-found {
+  display: grid;
+  min-height: 100vh;
+  place-content: center;
+  justify-items: center;
+  gap: 24px;
+  font:
+    16px 'Microsoft YaHei',
+    sans-serif;
+  color: #303947;
+}
+.not-found h1 {
+  font-size: 24px;
+}
+
+/* Retain the desktop layout, with fixed type sizes and a fluid workspace. */
+@media (min-width: 901px) {
+  .prototype-page {
+    --u: 1px !important;
+    --m: 1px !important;
+    --d: 1px !important;
+    --prototype-rem: 10px !important;
+  }
+  .prototype-page.theme-d0bfefe324,
+  .prototype-page.theme-a73a3f90e6,
+  .prototype-page.theme-1cf18e077b {
+    --u: 0.9375px !important;
+  }
+  .prototype-page.theme-18ec11f4a8,
+  .prototype-page.theme-893bd834db {
+    --u: 0.703125px !important;
+  }
+  .prototype-page.theme-bb273944de {
+    --u: 0.78px !important;
+  }
+}
+.prototype-labeled-control {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.prototype-page .role-card {
+  min-width: 0;
+}
+.prototype-page .role-card .role-name,
+.prototype-page .role-card .role-top {
+  min-width: 0;
+  flex-wrap: wrap;
+}
+.prototype-page .sidebar {
+  max-height: 100vh;
+  overflow-y: auto;
+}
+.prototype-page.dialog-surface {
+  min-height: 0;
+  width: auto;
+  background: transparent;
+}
+.prototype-modal.el-dialog {
+  padding: 0;
+  margin: 20px auto;
+  background: none;
+  box-shadow: none;
+  width: fit-content;
+  max-width: calc(100vw - 40px);
+}
+.prototype-modal > .el-dialog__header {
+  display: none;
+}
+.prototype-modal > .el-dialog__body {
+  padding: 0;
+}
+.prototype-modal .prototype-page.dialog-surface .prototype-dialog-outer {
+  position: static;
+  display: block;
+  padding: 0;
+  margin: 0;
+  height: auto;
+  min-height: 0;
+  width: auto;
+  background: none;
+  overflow: visible;
+  inset: auto;
+  transform: none;
+}
+.prototype-modal .prototype-page.dialog-surface .prototype-dialog {
+  position: relative;
+  inset: auto;
+  transform: none;
+  margin: 0;
+  max-height: calc(100vh - 40px);
+  max-width: calc(100vw - 40px);
+  overflow: auto;
+}
+.prototype-page .prototype-dialog:focus {
+  outline: none;
+}
+.prototype-modal.prototype-drawer {
+  position: fixed;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  margin: 0;
+  height: 100vh;
+  max-width: 95vw;
+}
+.prototype-modal.prototype-drawer.el-dialog {
+  width: min(410px, 95vw);
+}
+.prototype-drawer .prototype-dialog {
+  width: min(580px, 95vw);
+  height: 100vh;
+  max-height: 100vh;
+}
+.prototype-modal.prototype-drawer .prototype-page .prototype-dialog.review-drawer {
+  width: 100%;
+  max-width: 100%;
+  background: #fff;
+  height: 100vh;
+  max-height: 100vh;
+  top: 0;
+  left: 0;
+  right: auto;
+  transform: none;
+}
+.prototype-modal.prototype-drawer .prototype-page.dialog-surface {
+  width: 100%;
+  min-width: 0;
+}
+.prototype-overlay.overlay-a73a3f90e6 {
+  background: rgba(49, 61, 87, 0.17);
+}
+.prototype-overlay.overlay-a73a3f90e6.enable-success {
+  background: rgba(71, 88, 121, 0.1);
+}
+.prototype-overlay.overlay-371d0fafb1 {
+  background: radial-gradient(ellipse at center, rgba(44, 52, 71, 0.25), rgba(53, 65, 88, 0.13));
+}
+.prototype-overlay.overlay-15a7671f56 {
+  background: rgba(60, 72, 92, 0.26);
+}
+.prototype-overlay.overlay-15a7671f56.success-page {
+  background: rgba(83, 106, 138, 0.15);
+}
+.prototype-overlay.overlay-15a7671f56.restore-page {
+  background: rgba(56, 57, 68, 0.24);
+}
+.prototype-overlay.overlay-15a4c80c2f {
+  background: rgba(24, 32, 44, 0.19);
+}
+.prototype-overlay.overlay-6609a2a9c4 {
+  background: transparent;
+}
+.prototype-overlay.overlay-17949b2f8c {
+  background: rgba(30, 32, 36, 0.22);
+}
+.prototype-overlay.overlay-fe12fdfb49 {
+  background: rgba(24, 27, 34, 0.15);
+}
+.prototype-overlay.overlay-4b36146972 {
+  background: #0005;
+}
+.prototype-overlay.overlay-893bd834db {
+  background: #17263e21;
+}
