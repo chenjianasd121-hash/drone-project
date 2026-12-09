@@ -32,7 +32,7 @@
 
 ## 本地开发
 
-准备 JDK 17、Maven、MySQL、Node.js 20.19 或以上、npm 10 或以上。运行 Agent 和仓库校验脚本需要 Python 3.10 或以上；启动仓库提供的 EMQX Compose 服务需要 Docker。以下示例按 PowerShell 编写。
+准备 JDK 17、Maven、MySQL、Python 3.10 或以上、Node.js 20.19 或以上及 npm 10 或以上。Maven 构建后端时会调用 Python 生成 Java 契约。启动仓库提供的 EMQX Compose 服务需要 Docker。以下示例按 PowerShell 编写。Windows 上克隆时可用 `git -c core.autocrlf=false clone https://github.com/chenjianasd121-hash/drone-project.git`，保留契约文件与 SQL 脚本的 LF 换行，以便复现文件校验结果。
 
 ### 1. 准备数据库和后端
 
@@ -46,7 +46,7 @@ $env:CLOUDWING_JWT_SECRET = "replace-with-your-own-long-local-secret"
 $env:CLOUDWING_MIGRATE = "true"
 $env:CLOUDWING_MQTT_ENABLED = "false"
 cd server
-mvn spring-boot:run
+mvn -s settings.xml spring-boot:run
 ```
 
 后端默认监听 `127.0.0.1:8080`。上述设置适合先启动界面与业务 API。模拟配送联调需要启用 MQTT，并使用模拟设备身份。
@@ -69,13 +69,22 @@ npm run dev
 
 ## 检查与测试
 
-从仓库根目录执行契约和验收场景检查。
+从仓库根目录可分别检查 API 契约、消息契约、状态机和验收场景。
 
 ```powershell
-python scripts/verify.py --check all
+python scripts/verify.py --check api-contract
+python scripts/verify.py --check message-contract
+python scripts/verify.py --check state-machine
 python scripts/smoke.py --contract-only
 ```
 
-- 在 `web/` 运行 `npm run type-check`、`npm run test:contract` 和 `npm run test:unit`，分别检查类型、接口契约和单元测试。端到端测试见 [前端验证说明](web/docs/verification.md)。
-- Agent 的 [模块检查清单](agent/module-check.json) 包含生成物、静态检查、pytest 和软件流程测试。MQTT 集成测试需要本地 Broker。
+- 在 `web/` 运行 `npm run type-check` 和 `npm run test:unit` 检查类型和单元测试。运行 `node scripts/generate-api.mjs --check` 检查 OpenAPI 生成物。端到端测试命令见 [前端验证说明](web/docs/verification.md)。
+- 在 `agent/` 创建虚拟环境并安装 `.[dev]` 后，可运行 `python scripts/agent_smoke.py`，验证软件模拟配送流程。其他检查见 [Agent 模块检查清单](agent/module-check.json)。MQTT 集成测试需要本地 Broker。
 - 联调时可以创建一笔模拟订单，验证确认、分配、执行和投件的状态回显。再检查重复投件拦截、Agent 断线重连以及异常处置，覆盖订单状态之外的常见边界场景。
+
+### 本地验证结果与当前限制
+
+- Windows 本地验证中，前端类型检查、开发服务器首页请求和 100 项单元测试通过。MySQL 上顺利执行 Flyway 的 6 项迁移，后端验证码接口返回 HTTP 200。
+- Agent 的 6 项软件模拟场景通过。运行排除 EMQX 的 pytest 时，183 项通过，9 项 MAVLink UDP 测试在 Windows 上出现超时或端口绑定失败。
+- `npm run build` 需要当前仓库缺失的 `web/public/delivery-assets/home/hero-background.png`。`npm run test:contract` 的 OpenAPI 生成物检查通过，后续素材检查因缺少 `ui/` 下的原始设计文件而失败。
+- `python scripts/verify.py --check all` 需要当前缺失的 `docs/TDD.md`、`docs/后端开发规范.md` 和 `docs/接口文档-v0.1.md`。独立的迁移策略校验还需要在 [迁移策略](contracts/database/compatibility.json) 中补齐后续 SQL 脚本的校验值，从 V4 开始。真实 EMQX 联调与实机验证需要各自的运行环境。
